@@ -8,10 +8,10 @@ The goal: AI-upscaled maps for Final Fantasy XI that aren't included in Remapste
 
 ## How it works
 1. `maps.py extract` turns the map DATs into PNGs.
-2. `labels.py` erases the text, because AI upscalers misshape small letters.
+2. `pasteicons.py` and `labels.py` erase the icons and the text, because AI upscalers misshape small shapes and letters.
 3. `seedvr2.py` enlarges the maps 4x with SeedVR2 7B, running locally in ComfyUI.
 4. `labels.py` draws the text again as real text, at full size.
-5. Planned: paste upscaled icons over the small ones (`iconsheet.py` makes the icon sheet).
+5. `pasteicons.py` pastes upscaled icons over the small ones (`iconsheet.py` makes the sheet to upscale).
 6. `maps.py build` turns the results into DATs.
 
 The commands and findings are in [WORKFLOW.md](WORKFLOW.md).
