@@ -37,7 +37,7 @@
 1. How do the installed maps look in-game? Asked to check: North Gustaberg [S], Fei'Yin, Eastern Altepa Desert, the Bastok region map, Chocobo Circuit (small names), King Ranperre's Tomb or Kazham (size), and on each the map size and the position marker. Told: restart the game if an old map still shows.
 2. Remove the 5 rejected test maps from the overlay for now, so that XIVision's normal maps show (Ranguemont Pass, Western Altepa Desert, Den of Rancor, Rabao, Windurst Waters [S])? Offered; they stay unless the owner says so.
 3. Write the next batch of labels (recommended), or upscale the 15 maps first?
-4. What is the released mod called, and do the 9 sharp maps from XICombinedMaps go in? They are other people's work, unchanged.
+4. What is the released mod called? The 9 sharp maps go in with credit (decided 2026-12-27; credits in `README.md`).
 
 **Distribution:** a separate map mod of the owner's own, not part of XIVision or another pack (set by the owner on 2026-12-27). `XIVision-HD` is only the local test overlay's name. See `TASKS.md`, step 5.
 
