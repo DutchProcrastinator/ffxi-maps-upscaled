@@ -1,0 +1,27 @@
+# Game images and everything made from them: never commit
+/in/
+/in-all/
+/clean/
+/out/
+/dat/
+/compare-*/
+/fitted/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.dat
+*.DAT
+*.dds
+# Models
+*.safetensors
+*.pth
+__pycache__/
+.venv/
+.DS_Store
+*.swp
+.env
+.env.local
+.vscode/
+.idea/
+.claude/settings.local.json
