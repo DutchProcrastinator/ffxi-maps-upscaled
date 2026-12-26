@@ -4,42 +4,48 @@ How a map goes from 512x512 to 2048x2048, and what was learned on the way. Run e
 
 - `DRIVE_C`: the `drive_c` folder of the Wine prefix with the game and Windower.
 - `PY`: ComfyUI's Python, `~/ComfyUI-Installs/*/ComfyUI/.venv/bin/python` (has NumPy and SciPy).
+- `COMBINED`: the `2048x2048` folder of the unpacked XICombinedMaps (`xicombined/`, local only).
 - `M`: a map name, such as `rom_285_40` for `ROM/285/40.DAT`.
 
 ## Steps
-0. `"$PY" -B maps.py extract DRIVE_C in [dat...]`: DATs to PNGs, for example `rom/285/40.dat`. Without names: all 180 maps.
-1. `python3 -B seedvr2.py in out/seedvr2-7b`: plain upscale. Needs ComfyUI (below).
-2. `"$PY" -B labels.py fit in/$M.png labels/$M.json fitted/$M.json`: match font, size, position and color of each label.
-3. `"$PY" -B pasteicons.py erase in/$M.png placed/$M.json noicons/$M.png`: remove the small icons.
-4. `"$PY" -B labels.py clean noicons/$M.png fitted/$M.json clean/$M.png`: erase the labels and smooth the palette dithering.
-5. `python3 -B seedvr2.py clean out/seedvr2-7b-noicons`: upscale the clean map.
-6. `"$PY" -B labels.py draw out/seedvr2-7b-noicons/$M.png fitted/$M.json out/labeled/$M.png noicons/$M.png out/seedvr2-7b/$M.png`: draw the labels at full size. Arrows, lines, crosses and the border come from the plain upscale, because smoothing damages them.
-7. `"$PY" -B pasteicons.py paste out/labeled/$M.png placed/$M.json out/icons/$M.png in/$M.png`: paste the upscaled icons.
-8. `"$PY" -B maps.py build DRIVE_C in out/icons <temporary folder>`: PNGs to DATs.
-9. Rename each DAT into place in XIPivot's `data/DATs/XIVision-HD`, listed before `XIVision` in `data/settings.xml`. This is safe while the game runs; reopen the map to see it.
+1. `"$PY" -B maplist.py DRIVE_C COMBINED`: write the list, `maps.json` and `MAPS.md`. Only needed again when a map pack or the game changes.
+2. `"$PY" -B maps.py extract DRIVE_C COMBINED`: every source map to `src/`, the game's version to `game/`.
+3. `"$PY" -B detect.py`: find XIVision's labels and icons. Look at `review/$M.png`, fill in the texts from `review/$M.json`, and save the result as `labels/$M.json` and `placed/$M.json` (formats below).
+4. `./comfy.sh`: start ComfyUI. Leave it running in its own terminal; stop it with Ctrl+C.
+5. `"$PY" -B run.py`: do everything that can be done, into `done/`. `run.py plan` shows the progress; `run.py --limit 10` or `run.py $M` does a part. It can be stopped and started again.
+6. `"$PY" -B maps.py build DRIVE_C done <temporary folder>`: PNGs to DATs. `maps.py ready COMBINED <temporary folder>` adds the 9 maps that are already sharp.
+7. Rename each DAT into place in XIPivot's `data/DATs/XIVision-HD`, listed before `XIVision` in `data/settings.xml`. This is safe while the game runs; reopen the map to see it.
 
-Create the output folders of `labels.py` and `pasteicons.py` first.
+One upscale takes about 16 seconds; a labeled map needs two. All 201 of the game's own maps: about an hour. All 171 labeled maps: about an hour and a half, once their labels are written.
 
-`seedvr2.py` skips finished maps: delete the old output to redo one. Two upscales take about 35 seconds per map.
+### What run.py does with a labeled map
+1. `seedvr2.py src out/seedvr2-7b`: plain upscale.
+2. `labels.py fit`: match font, size, position and color of each label (`fitted/`).
+3. `pasteicons.py erase`: remove the small icons (`noicons/`).
+4. `labels.py clean`: erase the labels and smooth the palette dithering (`clean/`).
+5. `seedvr2.py clean out/seedvr2-7b-noicons`: upscale the clean map.
+6. `labels.py draw`: draw the labels at full size (`out/labeled/`). Arrows, lines, crosses and the border come from the plain upscale, because smoothing damages them.
+7. `pasteicons.py paste`: paste the upscaled icons (`done/`).
 
-## ComfyUI
-`seedvr2.py` expects ComfyUI on port 8199. A separate temporary one leaves your own settings alone. In the installed ComfyUI folder:
+A labeled map without `labels/$M.json` only gets its plain upscale, not a result. The game's own maps are finished after the plain upscale.
 
-```bash
-T=$(mktemp -d); mkdir $T/{in,out,user,temp}
-printf 'shared:\n  base_path: %s/ComfyUI-Shared/models\n  vae: vae\n  diffusion_models: diffusion_models\n' "$HOME" > $T/paths.yaml
-.venv/bin/python main.py --listen 127.0.0.1 --port 8199 --disable-auto-launch --disable-all-custom-nodes --disable-api-nodes --extra-model-paths-config $T/paths.yaml --input-directory $T/in --output-directory $T/out --user-directory $T/user --temp-directory $T/temp --database-url sqlite:///:memory:
-```
+## Sources
+- The game's file tables (`VTABLE`, `FTABLE`) decide which DATs are in use. The packs' `ROM2` to `ROM5` maps are old copies: the game has the same map ids under `ROM/` and no longer uses the old paths.
+- XICombinedMaps contains Remapster's maps, 9 sharp maps that Remapster lacks (King Ranperre's Tomb, Outer Horutoto Ruins, Kazham), and 171 maps of 512x512. Of those, 169 equal XIVision's. The other two (`rom_258_126`, `rom_258_127`, Abyssea) have more labels, so they are used from there. Its conquest map (`ROM/17/23`) is a red "Quality Test" and is not used.
+- XIVision's 12 palette maps (`rom_17_*`, `rom_18_*`) have mixed-up colors. `maps.py` repairs them: the game's clean map, plus only the pixels that XIVision added. Some thin gray labels stay a little broken, and those texts are redrawn anyway.
+- `rom_18_114` and `rom_18_121` show another floor's map in XIVision (the same picture as `rom_18_20` and `rom_18_37`); kept that way.
+- 20 of XIVision's maps, such as Rabao, equal the game's own: they have no added labels, so `detect.py` finds nothing there.
+- The packs' `Default-MAPS` equals the game's maps wherever both exist.
 
-- Models: `diffusion_models/seedvr2_7b_int8_convrot.safetensors` and `vae/seedvr2_ema_vae_fp16.safetensors`.
-- The "Tiled VAE decoding" out-of-memory warning is harmless.
-- Color setting `wavelet`; the default `lab` turned blue labels purple.
+## Detection
+- Checked against the hand-placed North Gustaberg [S]: 8 of its 13 icons found, each within 1.5 pixels. Missed: icons touching a line or the coast, the X marks and the emblem. Look-alikes can get a wrong name (`tiny-blue` for `quest-blue`), and paper cracks can show up as an icon.
+- It only finds what XIVision added. The game's own brown names and titles must be added by hand.
 
 ## Labels
 - `labels/<map>.json`: a list of `[style, text, x0, y0, x1, y1]`, in pixels of the original, box around the ink. Styles: `sans`, `bold`, `serif`, `italic`.
 - XIVision's own labels are Tahoma, 10 pixels. The game's old-style names are close to P052, not identical.
 - `EDGE` in `labels.py` must stay above the coastlines' contrast. Smoothing only away from edges gives whiskers along the coast.
-- Tested on North Gustaberg [S] only. Other maps may need a different `EDGE`, font size or `FRAME` (border width).
+- Tested on North Gustaberg [S] and Fei'Yin (`rom_18_37`) only; Fei'Yin's bold labels are a slightly different font than the original's. Other maps may need a different `EDGE`, font size or `FRAME` (border width).
 - Known flaws there: slightly softer coastlines, and the worn "15" on the right border looks like "19".
 
 ## Icons
@@ -56,7 +62,6 @@ printf 'shared:\n  base_path: %s/ComfyUI-Shared/models\n  vae: vae\n  diffusion_
 ## Map files
 - `ffximap.py` reads 8-bit palette and DXT3 maps and writes DXT3. `ROM/242/60` to `62.DAT` are unsupported; they are not among the 180.
 - The record after the image also stores the size. Left at 512x512, the game draws the map 4x too large. `encode()` changes it; apart from the image, the output equals Remapster's byte for byte (checked on `ROM/282/123.DAT`).
-- Many `rom_17_*` and `rom_18_*` maps have dark speckles in XIVision's own files. The game's own versions of the three compared (`ROM/18/11`, `15`, `21`) are clean.
 
 ## Tried and dropped
 - Real-ESRGAN: misshapen letters and smeared paper.

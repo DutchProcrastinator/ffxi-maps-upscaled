@@ -8,4 +8,9 @@
 - [2026-12-26] Icons are upscaled once, on one sheet, and pasted into all maps — the owner upscales the sheet.
 - [2026-12-26] The upscaled sheet of 1920x2056 is used as it is, scaled up 1.17x to 4x — its layout matches the original, so making it again is not needed.
 - [2026-12-26] Game images are not committed — only the tools, label texts and icon positions are.
+- [2026-12-26] Source order, set by the owner: Remapster (not redone), then labeled maps, then other maps, then the game's own maps.
+- [2026-12-26] The list covers every map the game uses, not only those in XIVision — 201 maps have no labeled version.
+- [2026-12-26] Nine sharp maps from XICombinedMaps are installed as they are, not upscaled.
+- [2026-12-26] Damaged XIVision maps are repaired from the game's clean maps — keeps the labels.
+- [2026-12-26] Labels and icons are located by comparing XIVision with the game's map — no OCR needed for positions.
 - [2026-12-26] Own repository, split off from `ffxi-on-linux` — it is a project with its own goal.

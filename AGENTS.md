@@ -19,6 +19,7 @@ Read `HANDOFF.md`, `TASKS.md` and `DECISIONS.md` before exploring or editing. Re
 `PY` is a Python with Pillow, NumPy and SciPy (ComfyUI's works).
 - `"$PY" -B -c "import ast,glob; [ast.parse(open(f).read()) for f in glob.glob('*.py')]"`
 - `"$PY" -B iconsheet.py icons/clusters.json` must leave `icons/icons.json` unchanged in Git (needs the maps in `in-all/`).
+- `"$PY" -B run.py plan` shows the progress.
 - `maps.py build` checks each DAT by reading it back.
 
 ## Wrap-up

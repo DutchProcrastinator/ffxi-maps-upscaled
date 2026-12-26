@@ -1,4 +1,4 @@
-"""seedvr2.py IN OUT [COLOR]   4x upscale of every PNG in IN with SeedVR2 7B, through a running ComfyUI. Skips finished maps."""
+"""seedvr2.py IN OUT [COLOR [map...]]   4x upscale of every PNG in IN (or only the maps named) with SeedVR2 7B, through a running ComfyUI. Skips finished maps."""
 import json,os,sys,time,urllib.parse,urllib.request as R,uuid
 inp,out=sys.argv[1:3]; color=sys.argv[3] if len(sys.argv)>3 else 'wavelet'; url='http://127.0.0.1:8199'  # COLOR: wavelet (keeps label colors), lab (turns blue purple), adain or none
 def post(p,data,ct): return json.load(R.urlopen(R.Request(url+p,data,{'Content-Type':ct})))
@@ -20,7 +20,7 @@ def graph(name,color):
 os.makedirs(out,exist_ok=True)
 for f in sorted(os.listdir(inp)):
     dst=os.path.join(out,f)
-    if not f.endswith('.png') or os.path.exists(dst): continue
+    if not f.endswith('.png') or (sys.argv[4:] and f[:-4] not in sys.argv[4:]) or os.path.exists(dst): continue
     t=time.time(); i=post('/prompt',json.dumps({'prompt':graph(upload(os.path.join(inp,f)),color)}).encode(),'application/json')['prompt_id']
     while not (h:=json.load(R.urlopen(f'{url}/history/{i}')).get(i)): time.sleep(.5)
     if h['status']['status_str']!='success': sys.exit(f'{f}: {json.dumps(h["status"])[-1500:]}')

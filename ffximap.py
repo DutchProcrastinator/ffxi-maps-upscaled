@@ -1,7 +1,7 @@
 """Read and write the map texture in an FFXI menumap DAT."""
 import io,re,struct
 from PIL import Image
-HDR=re.compile(rb'm_.{3}_\d\d\x28\0\0\0',re.S)
+HDR=re.compile(rb'(?:m_.{3}_\d\d|m_ex\d_rg|conquest)\x28\0\0\0',re.S)     # the last two: world maps
 def find(b):
     m=HDR.search(b); i=m.end()-4            # i: start of BITMAPINFOHEADER
     w,h=struct.unpack_from('<ii',b,i+4)

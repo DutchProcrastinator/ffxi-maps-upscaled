@@ -1,20 +1,18 @@
 # HANDOFF.md
 
-## Completed (2026-12-26)
-- Project split off from `ffxi-on-linux`: tools and local images moved here, notes written.
-- The owner's upscaled icon sheet is in `icons/icons-upscaled.jpeg` (local only). Its layout is good; size and weak icons are in `WORKFLOW.md`, Icons.
-- `pasteicons.py` written; North Gustaberg [S] has the upscaled icons in `out/icons/`. Checked by eye, not installed in the game.
+## Resume here
+**Goal:** sharp 2048x2048 versions of every map that Remapster lacks. Source order set by the owner: Remapster (not redone), labeled maps, other maps, the game's own maps.
 
-## Current State
-- Public repository, branch `main`. Images, maps and DATs are local only (`.gitignore`).
-- All 180 original maps are in `in-all/`. `in/` holds North Gustaberg [S] `rom_285_40` and 5 test maps: Ranguemont Pass `rom_17_111`, Western Altepa Desert `rom_282_127`, Den of Rancor `rom_283_15`, Rabao `rom_283_68`, Windurst Waters [S] `rom_285_48`.
-- Installed in the game's `XIVision-HD` overlay: North Gustaberg [S] with redrawn labels but the old icons, and the 5 test maps still as rejected Real-ESRGAN versions.
-- The 5 test maps also exist as plain SeedVR2 upscales in `out/seedvr2-7b/`, not installed.
-- Nothing runs in the background.
+**State (2026-12-26)**
+- `MAPS.md`: 9 maps to install as they are, 171 labeled maps and 201 of the game's own maps to upscale.
+- All tools are written and tested end to end on 4 maps (in `done/`, local only). Building DATs was tested on all 372 maps. Nothing new was installed in the game.
+- `src/`, `game/` and `review/` are filled. ComfyUI on port 8199 is stopped.
+- Labels written: `rom_285_40` and `rom_18_37`. 169 labeled maps still need theirs.
+- Installed in the game's `XIVision-HD` overlay: North Gustaberg [S] with redrawn labels but the old icons, and 5 test maps as rejected Real-ESRGAN versions.
+
+**Next step:** see `TASKS.md`; commands in `WORKFLOW.md`, Steps.
 
 ## Open questions for the owner
-1. Is North Gustaberg [S] with redrawn labels good in-game?
-2. Use the game's own maps as the base for the damaged ones? XIVision's labels and markers must then be added again.
-
-## Next Step
-- If the owner likes the icons on North Gustaberg [S]: install it (`WORKFLOW.md`, steps 8 and 9), then do Rabao. Files: `placed/rom_283_68.json` (new), `labels/rom_283_68.json` (new), `pasteicons.py`.
+1. Start the run of the game's own maps, or first look at the test maps?
+2. Install the 9 sharp maps and the finished test maps?
+3. Is the Bastok emblem in North Gustaberg [S] fine, or should it be softened?
