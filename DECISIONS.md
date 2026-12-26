@@ -1,7 +1,8 @@
 # DECISIONS.md — Architecture Decision Log
 
+- [2026-12-27] The mod is called `ffxi-maps-upscaled`, like the repository — set by the owner. The local test overlay was renamed from `XIVision-HD` to match.
 - [2026-12-27] The 9 sharp maps from XICombinedMaps go into the released mod, unchanged and with credit — set by the owner. The credit line on the maps names the makers: Remapster (6) and Moops Remapster Labeled (3).
-- [2026-12-27] The maps will be distributed as a separate map mod of the owner's own, not as part of XIVision, `XIVision-HD` or another pack — set by the owner. `XIVision-HD` is only the name of the local test overlay.
+- [2026-12-27] The maps will be distributed as a separate map mod of the owner's own, not as part of XIVision or another pack — set by the owner.
 - [2026-12-27] Smooth the colored specks on 14 low-color maps before upscaling — chosen by the owner from a side-by-side comparison. The specks are in the game's images, but upscaling made them sharp and bright.
 - [2026-12-27] Pasted emblems are softened (blur of 2 pixels, 75% strength) — chosen by the owner; the sharp version stood out from the paper.
 - [2026-12-26] Only maps that Remapster doesn't include — Remapster's are already 2048x2048.

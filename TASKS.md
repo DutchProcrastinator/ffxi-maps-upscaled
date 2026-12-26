@@ -8,13 +8,13 @@
 2. Upscale `rom_283_35` to `rom_283_49` (labels written) and compare them with the originals.
 3. Write the label texts of the 153 remaining labeled maps from `review/`, in batches.
 4. Redraw icons that upscaled badly; plain dots, squares and rings can be drawn as shapes.
-5. Before the release as a separate map mod: choose its name and rename the `XIVision-HD` test overlay to match and ship the credits from `README.md` with it. The 9 sharp maps go in, with credit. No permission was found for the borrowed maps: XICombinedMaps has no license either, and XIVision's repository has no license and credits unnamed community authors.
+5. Before the release as a separate map mod: replace the 5 rejected test maps and ship the credits from `README.md` with it. The 9 sharp maps go in, with credit. No permission was found for the borrowed maps: XICombinedMaps has no license either, and XIVision's repository has no license and credits unnamed community authors.
 
 ## Active Bugs / Blockers
 - None known.
 
 ## Recently Completed
-- [2026-12-27] Installed 213 maps in the `XIVision-HD` overlay: 204 upscaled and 9 sharp ones. Not seen in-game.
+- [2026-12-27] Installed 213 maps in the `ffxi-maps-upscaled` overlay (then called `XIVision-HD`): 204 upscaled and 9 sharp ones. Not seen in-game.
 - [2026-12-27] Colored specks smoothed on 14 maps (`specks.py`) and the Bastok emblem on North Gustaberg [S] softened. Not seen in-game.
 - [2026-12-27] Label texts and icons of 15 maps: Ve'Lugannon Palace and The Shrine of Ru'Avitau. Not upscaled.
 - [2026-12-27] All 201 of the game's own maps upscaled and compared with the originals. Not seen in-game.

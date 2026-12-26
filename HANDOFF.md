@@ -20,7 +20,7 @@
 **State**
 - `src/`, `game/`, `review/` and `xicombined/` (the unpacked zip) are filled, local only.
 - Labels written: `rom_285_40`, `rom_18_37`, `rom_282_122` (finished) and `rom_283_35` to `rom_283_49` (not upscaled). The other 153 labeled maps need theirs.
-- In the game's `XIVision-HD` overlay now: 5 test maps as rejected Real-ESRGAN versions. Installed on 2026-12-27: the 204 maps in `done/` and the 9 sharp ones, each identical to its build. The one replaced file (`ROM/285/40.DAT`) is kept in `dat/replaced-2026-12-27/`; the 5 rejected test maps (`ROM/17/111`, `282/127`, `283/15`, `283/68`, `285/48`) are still there until their labeled versions are done.
+- In the game's `ffxi-maps-upscaled` overlay now (called `XIVision-HD` until 2026-12-27; not started in-game since the rename): 5 test maps as rejected Real-ESRGAN versions. Installed on 2026-12-27: the 204 maps in `done/` and the 9 sharp ones, each identical to its build. The one replaced file (`ROM/285/40.DAT`) is kept in `dat/replaced-2026-12-27/`; the 5 rejected test maps (`ROM/17/111`, `282/127`, `283/15`, `283/68`, `285/48`) are still there until their labeled versions are done.
 - ComfyUI is stopped; nothing runs in the background.
 
 **Findings that matter next**
@@ -37,9 +37,8 @@
 1. How do the installed maps look in-game? Asked to check: North Gustaberg [S], Fei'Yin, Eastern Altepa Desert, the Bastok region map, Chocobo Circuit (small names), King Ranperre's Tomb or Kazham (size), and on each the map size and the position marker. Told: restart the game if an old map still shows.
 2. Remove the 5 rejected test maps from the overlay for now, so that XIVision's normal maps show (Ranguemont Pass, Western Altepa Desert, Den of Rancor, Rabao, Windurst Waters [S])? Offered; they stay unless the owner says so.
 3. Write the next batch of labels (recommended), or upscale the 15 maps first?
-4. What is the released mod called? The 9 sharp maps go in with credit (decided 2026-12-27; credits in `README.md`).
 
-**Distribution:** a separate map mod of the owner's own, not part of XIVision or another pack (set by the owner on 2026-12-27). `XIVision-HD` is only the local test overlay's name. See `TASKS.md`, step 5.
+**Distribution:** a separate map mod of the owner's own, not part of XIVision or another pack (set by the owner on 2026-12-27). It is called `ffxi-maps-upscaled`, like the repository and the overlay. The 9 sharp maps go in with credit (`README.md`, Credits). See `TASKS.md`, step 5.
 
 **From the last conversation (2026-12-27)**
 - The owner wants a progress update every 10 minutes or so during long runs, and to know the VRAM and RAM use beforehand (measured: `WORKFLOW.md`, Memory use).
@@ -47,7 +46,7 @@
 - To redo a finished map, remove its file from both `out/seedvr2-7b/` and `done/`, or `run.py` skips it.
 - The owner wants the label writing done separately, in batches, without the full upscaling run.
 - For choices about looks, the owner wants side-by-side example images to compare, with the original included.
-- To install later batches: `maps.py build DRIVE_C done <folder> <maps>`, check that Remapster and XiView don't have the same paths (they go first), copy each file into `XIVision-HD` as `.part` and rename it, then compare checksums. XIPivot's settings already list the overlay.
+- To install later batches: `maps.py build DRIVE_C done <folder> <maps>`, check that Remapster and XiView don't have the same paths (they go first), copy each file into `ffxi-maps-upscaled` as `.part` and rename it, then compare checksums. XIPivot's settings already list the overlay.
 - Fast way for a batch: view the review images two to a sheet (crop 150,120 to 1440,1350 of the 3x image); score all labels of all maps with `labels.fit1` in one pool of 12 processes (55 labels: 2 seconds, with `OPENBLAS_NUM_THREADS=1`) instead of `labels.py fit` map by map; save the files; run `run.before(map)` in 6 threads (15 maps: 6 seconds); look at `clean/`.
 - Keep commands short: run independent slow parts at the same time, without skipping checks.
 
