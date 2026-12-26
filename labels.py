@@ -84,11 +84,14 @@ def clean(img,labels):
         for c in sorted({c+e for c in grid for e in(-1,0,1)}):
             seg=M[:,c]
             if not seg.any() or M[:,c-3:c+4].all(): continue
+            line=np.median((S[:,c]-(S[:,c-3]+S[:,c-2]+S[:,c+2]+S[:,c+3])/4)[~seg])
             lab,n=N.label(seg)
             for i in range(1,n+1):
                 r=np.flatnonzero(lab==i); lo,hi=max(r[0]-14,0),r[-1]+15; rows=[q for q in range(lo,hi) if not M[q,c-3:c+4].any()]
                 if len(rows)<8: continue
                 side=(R[rows,c-3]+R[rows,c-2]+R[rows,c+2]+R[rows,c+3])/4; dd=R[rows,c]-side
+                ok=dd.sum(-1)>line*2.5-40; dd=dd[ok]          # much darker than the grid line: an arrow or label line on top of it
+                if len(dd)<4: continue
                 if np.median(dd.sum(-1))<-6 and (dd.sum(-1)<0).mean()>.7: A[r,c]=A[r,c]+np.median(dd,0)
     # Dithering alternates per pixel; a small blur removes it, except at strong marks such as icons and arrows.
     # Half-treated coastlines get whiskers from SeedVR2, so EDGE must stay above their contrast.

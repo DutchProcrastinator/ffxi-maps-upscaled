@@ -18,6 +18,26 @@ How a map goes from 512x512 to 2048x2048, and what was learned on the way. Run e
 
 One upscale takes about 16 seconds; a labeled map needs two. All 201 of the game's own maps: about an hour. All 171 labeled maps: about an hour and a half, once their labels are written.
 
+### Measured times
+Eastern Altepa Desert (`rom_282_122`, 14 labels, 5 icons), 2026-12-26, each step run on its own:
+
+| Step | Seconds |
+|---|---|
+| Start ComfyUI (once) | 4.1 |
+| `maps.py extract` | 0.5 |
+| `detect.py` | 0.7 |
+| Write labels and icons, first version (Claude) | 27 |
+| Plain upscale, including loading the model | 18.1 |
+| `labels.py fit` | 0.9 |
+| `pasteicons.py erase` | 0.3 |
+| `labels.py clean` | 0.9 |
+| Clean upscale | 16.2 |
+| `labels.py draw` | 2.9 |
+| `pasteicons.py paste` | 1.1 |
+| `maps.py build` | 0.6 |
+
+About 42 seconds of computing, of which 34 on the two upscales. Checking and correcting the result comes on top and was not timed separately.
+
 ### What run.py does with a labeled map
 1. `seedvr2.py src out/seedvr2-7b`: plain upscale.
 2. `labels.py fit`: match font, size, position and color of each label (`fitted/`).
@@ -46,6 +66,8 @@ A labeled map without `labels/$M.json` only gets its plain upscale, not a result
 - XIVision's own labels are Tahoma, 10 pixels. The game's old-style names are close to P052, not identical.
 - `EDGE` in `labels.py` must stay above the coastlines' contrast. Smoothing only away from edges gives whiskers along the coast.
 - Tested on North Gustaberg [S] and Fei'Yin (`rom_18_37`) only; Fei'Yin's bold labels are a slightly different font than the original's. Other maps may need a different `EDGE`, font size or `FRAME` (border width).
+- Leave texts in other fonts out of `labels/`, such as the credits at the bottom and the red names with a white outline: they come out well from the plain upscale. A `match` below about 0.6 from `labels.py fit` on such a text is a sign of this.
+- `clean` ignores samples much darker than the grid line when it restores the grid behind a label; otherwise a label's own leader line gets drawn through the text.
 - Known flaws there: slightly softer coastlines, and the worn "15" on the right border looks like "19".
 
 ## Icons
@@ -54,6 +76,7 @@ A labeled map without `labels/$M.json` only gets its plain upscale, not a result
 - Upscaled badly, by eye: `red-1` (spikes), the soft rings and `dot-orange-outlined` (ragged edges), `gem-start` and `gem-nm` (still pixels), `cross-gate`, `triangle-yellow`, `door-orange-v` and `crystal-purple` (leftovers beside the icon).
 - `placed/<map>.json`: a list of `[name, center x, center y, [x0, y0, x1, y1]]`, in pixels of the original; the box is the area to erase. North Gustaberg [S] was placed by hand, from the pixels.
 - The sheet's crosses don't match the thin X marks of North Gustaberg [S], so those come from the plain upscale.
+- Leave small black dots at the end of a label line out of `placed/`: `dot-black-small` pastes ragged and erasing it cuts the line. The plain upscale draws them well.
 - For the blue quest star use `quest-blue`: `quest-star` was cut from a spot where the creek hides half of it.
 - Not on the sheet, to be drawn separately: arrows, label lines, letters, large colored areas and mob circles.
 - The numbers in Arrapago Remnants' yellow room tiles are unreadable in the originals.
