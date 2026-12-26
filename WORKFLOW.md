@@ -18,6 +18,9 @@ How a map goes from 512x512 to 2048x2048, and what was learned on the way. Run e
 
 One upscale takes about 16 seconds; a labeled map needs two. All 201 of the game's own maps: about an hour. All 171 labeled maps: about an hour and a half, once their labels are written.
 
+### Memory use
+Measured during the run of the game's own maps, on a 24 GB graphics card: ComfyUI takes 2 to 16 GB of VRAM, changing within each map, and 2.5 GB of RAM with short peaks of 10 to 11 GB. The graphics card is 90 to 100% busy.
+
 ### Measured times
 Eastern Altepa Desert (`rom_282_122`, 14 labels, 5 icons), 2026-12-26, each step run on its own:
 

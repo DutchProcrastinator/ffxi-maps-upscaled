@@ -2,19 +2,23 @@
 
 ## Resume here
 
-**Goal:** sharp 2048x2048 versions of every map that Remapster lacks. The owner's source order: Remapster (don't redo those), labeled maps, other maps, and the game's own maps if there is no other source. The last request was to make the list and prepare all tools; both are finished.
+**Goal:** sharp 2048x2048 versions of every map that Remapster lacks. The owner's source order: Remapster (don't redo those), labeled maps, other maps, and the game's own maps if there is no other source. The run of the game's own maps is finished (201 of 201 in `done/`); the 168 labeled maps are next.
+
+**Done (2026-12-27)**
+- All 201 of the game's own maps are upscaled, 16 seconds each. Every one was compared with its original by numbers (size, brightness, shifted or changed areas) and seen as a thumbnail; 14 were looked at enlarged. None seen in-game.
+- Colored specks on (at most) the 19 low-color city maps and charts (`rom_18_63` to `rom_18_97`, `rom_18_122` to `rom_18_124`), worst on the Sky chart `rom_18_123`, are in the game's own images; upscaling makes them sharper. The burnt hole on `rom_285_45` is original too.
 
 **Done (2026-12-26)**
 - `MAPS.md` / `maps.json`: 9 sharp maps from XICombinedMaps to install as they are, 171 labeled maps and 201 of the game's own maps to upscale. 61 placeholders skipped.
 - Tools written: `maplist.py`, `maps.py` (extract, repair, build, ready), `detect.py`, `run.py`, `comfy.sh`. Commands in `WORKFLOW.md`, Steps.
 - Tested end to end on 5 maps, in `done/` (local only): `rom_285_40` (pixel-identical to the earlier `out/icons/`), `rom_18_37`, `rom_284_96`, `rom_18_53`, and `rom_282_122` (Eastern Altepa Desert, timed: 42 seconds of computing, see `WORKFLOW.md`). Three were looked at closely by eye (`rom_18_37`, `rom_284_96`, `rom_282_122`); none seen in-game.
 - DAT encoding tested on all 372 maps. The temporary test DATs were deleted; build them again before installing.
-- Committed and pushed.
+- `labels.py clean` fixed: a label's leader line was drawn through the text ("Quicksand Caves 1"). The two older labeled maps change by at most 1/255 in 70 pixels; their `done/` files were not remade.
 
 **State**
 - `src/`, `game/`, `review/` and `xicombined/` (the unpacked zip) are filled, local only.
 - Labels written: `rom_285_40`, `rom_18_37`, `rom_282_122`. The other 168 labeled maps need theirs.
-- In the game's `XIVision-HD` overlay now: North Gustaberg [S] with redrawn labels but the old icons, and 5 test maps as rejected Real-ESRGAN versions. Nothing was installed this session.
+- In the game's `XIVision-HD` overlay now: North Gustaberg [S] with redrawn labels but the old icons, and 5 test maps as rejected Real-ESRGAN versions. None of the maps in `done/` are installed.
 - ComfyUI is stopped; nothing runs in the background.
 
 **Findings that matter next**
@@ -23,9 +27,14 @@
 - Without a labels file, the game's own maps get a plain upscale, so small names may come out slightly misshapen. The owner was told this.
 - No OCR is installed. The plan told to the owner: Claude reads the texts from `review/*.png` in batches.
 
+- `DRIVE_C` is outside the home folder; its path is in the docs of the sister project `../ffxi-on-linux` (search for `drive_c`). Searching the home folder for it takes over 40 seconds and finds nothing.
+- Way of working that went well for labels: read `review/$M.png` (3x, so divide by 3), measure tight ink boxes from the pixels, write both files, run `run.py $M`, then compare enlarged crops of `src/` and `done/` side by side. Missed by `detect.py` on `rom_282_122`: icon `black-1`; wrong: `tiny-dark-green` on a letter p.
+- What to leave out of `labels/` and `placed/` (credits, outlined red names, small black dots) is in `WORKFLOW.md`.
+- Expected time: labeled maps 1.5 to 2 hours of computing plus at least 1.25 hours of writing labels, and checking on top.
+
 **Open questions for the owner**
-1. Start the run of the 201 game maps (about an hour), or write labels first? Asked, not answered.
-2. Install the 9 sharp maps and the 5 finished ones? Offered, not answered.
+1. Install the 9 sharp maps and the 204 finished ones? Offered, not answered.
+2. Smooth the colored specks on the low-color maps and upscale those again (about 5 minutes of computing)?
 3. Is the Bastok emblem in North Gustaberg [S] fine, or should it be softened?
 
-**Next step:** on a yes to 1, start `./comfy.sh` in the background, then `"$PY" -B run.py` in the background. It goes through all maps in list order: labeled maps without a labels file get a plain upscale first (about 45 minutes extra), which is needed later anyway. To do only the game's maps, pass their names from `maps.json` (`source` is `game`). Otherwise write `labels/` and `placed/` for a first batch from `review/`.
+**Next step:** on a yes to 1, build the DATs and install them (`WORKFLOW.md`, Steps 6 and 7), then have the owner check a few in-game. After that, write `labels/` and `placed/` for a first batch from `review/`.

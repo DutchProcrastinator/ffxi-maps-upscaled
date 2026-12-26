@@ -1,11 +1,11 @@
 # TASKS.md — Project State & Continuity Tracker
 
 ## Current Focus
-- The tools are ready for all 372 maps in `MAPS.md`; the big runs have not started.
+- 204 of the 372 maps in `MAPS.md` are upscaled: all 201 of the game's own and 3 labeled ones. The other 168 need their label texts.
 
 ## Immediate Next Steps
-1. Install the 9 sharp maps and the finished test maps (needs the owner's yes), then check them in-game.
-2. Upscale the game's own maps: `run.py`, about an hour.
+1. Install the 9 sharp maps and the 204 finished maps (needs the owner's yes), then check them in-game.
+2. Optional: smooth the colored specks on the (at most) 19 low-color maps (`rom_18_63` to `rom_18_97`, `rom_18_122` to `rom_18_124`) and upscale them again.
 3. Write the label texts of the 168 remaining labeled maps from `review/`, in batches, and run each batch.
 4. Redraw icons that upscaled badly; plain dots, squares and rings can be drawn as shapes.
 
@@ -13,6 +13,7 @@
 - None known.
 
 ## Recently Completed
+- [2026-12-27] All 201 of the game's own maps upscaled and compared with the originals. Not seen in-game.
 - [2026-12-26] Timed test map Eastern Altepa Desert `rom_282_122`: 42 seconds of computing, see `WORKFLOW.md`, Measured times. Checked by eye, not in-game. Fixed a line drawn through labels (`labels.py clean`).
 - [2026-12-26] List of all maps with the best source (`maplist.py`, `MAPS.md`), repair of 12 damaged maps, label and icon detection, one-command run (`run.py`, `comfy.sh`).
 - [2026-12-26] Test maps done: North Gustaberg [S] (equal to the earlier result), Fei'Yin `rom_18_37`, Chocobo Circuit `rom_284_96`, Ship bound for Selbina `rom_18_53`. Checked by eye, not in-game.
