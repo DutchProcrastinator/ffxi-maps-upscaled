@@ -33,9 +33,9 @@ Only the tools are here. The maps and icons are game images and are not included
 - [XIVision](https://github.com/Mr-Sithel/XIVision), by Mr-Sithel, and the community members who made the labeled maps it collects: the source of the other labeled maps.
 - Square Enix: Final Fantasy XI and its original maps.
 
-These makers are not involved in this project. The GPL-3.0 license covers the tools in this repository, not the maps.
+These makers are not involved in this project. The GPL-3.0-or-later license covers the tools in this repository, not the maps.
 
 ## Project notes
 `AGENTS.md` (rules), `TASKS.md` (to do), `DECISIONS.md` (choices), `HANDOFF.md` (where work stopped).
 
-License: GPL-3.0
+License: GPL-3.0-or-later

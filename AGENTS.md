@@ -11,6 +11,7 @@ Read `HANDOFF.md`, `TASKS.md` and `DECISIONS.md` before exploring or editing. Re
 - Only make maps that Remapster lacks; `maps.py` filters on this.
 - Labels, icons and positions must stay as in the original. Compare every result with it.
 - Mark what is not tested in-game as such.
+- Credit the makers of borrowed maps in `README.md` (Credits); the released mod includes those credits.
 - Ask before downloading models or OCR software.
 - Install a map by renaming the new file into place, never by writing into the old one: the game may be running.
 - Keep this file under 60 lines.
