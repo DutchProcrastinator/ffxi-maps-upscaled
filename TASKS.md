@@ -1,18 +1,20 @@
 # TASKS.md — Project State & Continuity Tracker
 
 ## Current Focus
-- 204 of the 372 maps in `MAPS.md` are upscaled: all 201 of the game's own and 3 labeled ones. The other 168 need their label texts.
+- 204 of the 372 maps in `MAPS.md` are upscaled: all 201 of the game's own and 3 labeled ones. 15 more have their label texts and wait for upscaling; the other 153 still need theirs.
 
 ## Immediate Next Steps
 1. Install the 9 sharp maps and the 204 finished maps (needs the owner's yes), then check them in-game.
 2. Optional: smooth the colored specks on the (at most) 19 low-color maps (`rom_18_63` to `rom_18_97`, `rom_18_122` to `rom_18_124`) and upscale them again.
-3. Write the label texts of the 168 remaining labeled maps from `review/`, in batches, and run each batch.
-4. Redraw icons that upscaled badly; plain dots, squares and rings can be drawn as shapes.
+3. Upscale `rom_283_35` to `rom_283_49` (labels written) and compare them with the originals.
+4. Write the label texts of the 153 remaining labeled maps from `review/`, in batches.
+5. Redraw icons that upscaled badly; plain dots, squares and rings can be drawn as shapes.
 
 ## Active Bugs / Blockers
 - None known.
 
 ## Recently Completed
+- [2026-12-27] Label texts and icons of 15 maps: Ve'Lugannon Palace and The Shrine of Ru'Avitau. Not upscaled.
 - [2026-12-27] All 201 of the game's own maps upscaled and compared with the originals. Not seen in-game.
 - [2026-12-26] Timed test map Eastern Altepa Desert `rom_282_122`: 42 seconds of computing, see `WORKFLOW.md`, Measured times. Checked by eye, not in-game. Fixed a line drawn through labels (`labels.py clean`).
 - [2026-12-26] List of all maps with the best source (`maplist.py`, `MAPS.md`), repair of 12 damaged maps, label and icon detection, one-command run (`run.py`, `comfy.sh`).

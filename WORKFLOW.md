@@ -73,11 +73,16 @@ A labeled map without `labels/$M.json` only gets its plain upscale, not a result
 - `clean` ignores samples much darker than the grid line when it restores the grid behind a label; otherwise a label's own leader line gets drawn through the text.
 - Known flaws there: slightly softer coastlines, and the worn "15" on the right border looks like "19".
 
+- The game's brown names have the same size on every map, so measure one and reuse it. With the top left of the ink at x, y: "Ru'Aun" is `[x, y, x+44, y+10]`, "Gardens" below it `[x+1, y+17, x+49, y+27]`; a banner title is 10 high. Automatic ink boxes catch grid lines and the banner; `fit` then gives a match below 0.5.
+- Pink names without an outline fit as `bold` (match 0.74 to 0.82). Leave the outlined small capitals (Byakko, Kirin) and single letters (A to H, a to q) out: they are a different font or size.
+- `fit`, `erase` and `clean` need no ComfyUI: `run.before(map)` does all three, to check labels before upscaling.
+
 ## Icons
 - `"$PY" -B iconsheet.py icons/clusters.json` makes `icons/icons.png` (560x600, 184 icons at original size, cells of 40 pixels, paper color RGB 222,196,136), `icons/icons.json` (cell, box, source map and source box) and `icons/preview.png` (with names). It needs all maps in `in-all/`.
 - `icons/icons-upscaled.jpeg`: the owner's upscaled sheet, 1920x2056 (3.43x; 4x would be 2240x2400). Measured against the original: 183 of 184 icons are within 1 original pixel (up to 4 pixels on the finished map), 135 within half a pixel. Paste each icon by its own measured center, not by the cell position. `square-gray-blue` is off by 1.3.
 - Upscaled badly, by eye: `red-1` (spikes), the soft rings and `dot-orange-outlined` (ragged edges), `gem-start` and `gem-nm` (still pixels), `cross-gate`, `triangle-yellow`, `door-orange-v` and `crystal-purple` (leftovers beside the icon).
 - `placed/<map>.json`: a list of `[name, center x, center y, [x0, y0, x1, y1]]`, in pixels of the original; the box is the area to erase. North Gustaberg [S] was placed by hand, from the pixels.
+- `detect.py` calls the round white 6, 7 and 9 `white-empty`, the letter H `ladder-5`, and misses the blue dots, which are not on the sheet. Its erase boxes for round numbers are too wide next to a name or arrow and leave smudges: use the center plus and minus 7.
 - The sheet's crosses don't match the thin X marks of North Gustaberg [S], so those come from the plain upscale.
 - Leave small black dots at the end of a label line out of `placed/`: `dot-black-small` pastes ragged and erasing it cuts the line. The plain upscale draws them well.
 - For the blue quest star use `quest-blue`: `quest-star` was cut from a spot where the creek hides half of it.
