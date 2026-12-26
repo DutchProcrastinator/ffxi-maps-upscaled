@@ -8,6 +8,7 @@
 2. Upscale `rom_283_35` to `rom_283_49` (labels written) and compare them with the originals.
 3. Write the label texts of the 153 remaining labeled maps from `review/`, in batches.
 4. Redraw icons that upscaled badly; plain dots, squares and rings can be drawn as shapes.
+5. Before the release as a separate map mod: choose its name and rename the `XIVision-HD` test overlay to match; decide whether the 9 sharp maps from XICombinedMaps, which are not this project's work, go in; write the credits. XIVision's repository has no license and credits unnamed community authors.
 
 ## Active Bugs / Blockers
 - None known.

@@ -6,6 +6,8 @@ The goal: AI-upscaled maps for Final Fantasy XI that aren't included in Remapste
 
 **Status: work in progress.** The tools for the whole list are ready. All 201 of the game's own maps and 3 of the 171 labeled maps are upscaled and installed, but not checked in-game yet. North Gustaberg [S] was tried in-game: its size is right; its redrawn labels are not confirmed in-game yet.
 
+The finished maps are meant to be released as a separate map mod, not as part of XIVision or another map pack. Many of them build on the labeled maps that XIVision collected from the community.
+
 ## How it works
 1. `maplist.py` lists the maps the game uses and picks the best source for each.
 2. `maps.py extract` turns them into PNGs, and repairs damaged ones.

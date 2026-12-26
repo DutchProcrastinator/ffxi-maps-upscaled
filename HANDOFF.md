@@ -14,7 +14,7 @@
 - `MAPS.md` / `maps.json`: 9 sharp maps from XICombinedMaps to install as they are, 171 labeled maps and 201 of the game's own maps to upscale. 61 placeholders skipped.
 - Tools written: `maplist.py`, `maps.py` (extract, repair, build, ready), `detect.py`, `run.py`, `comfy.sh`. Commands in `WORKFLOW.md`, Steps.
 - Tested end to end on 5 maps, in `done/` (local only): `rom_285_40` (pixel-identical to the earlier `out/icons/`, except the emblem since 2026-12-27), `rom_18_37`, `rom_284_96`, `rom_18_53`, and `rom_282_122` (Eastern Altepa Desert, timed: 42 seconds of computing, see `WORKFLOW.md`). Three were looked at closely by eye (`rom_18_37`, `rom_284_96`, `rom_282_122`); none seen in-game.
-- DAT encoding tested on all 372 maps. The temporary test DATs were deleted; build them again before installing.
+- DAT encoding tested on all 372 maps. The installed maps' DATs are in `dat/install-2026-12-27/` (853 MB, local only, can be deleted).
 - `labels.py clean` fixed: a label's leader line was drawn through the text ("Quicksand Caves 1"). The two older labeled maps change by at most 1/255 in 70 pixels; their `done/` files were not remade.
 
 **State**
@@ -32,18 +32,23 @@
 - `DRIVE_C` is outside the home folder; its path is in the docs of the sister project `../ffxi-on-linux` (search for `drive_c`). Searching the home folder for it takes over 40 seconds and finds nothing.
 - Way of working that went well for labels: read `review/$M.png` (3x, so divide by 3), measure tight ink boxes from the pixels, write both files, run `run.py $M`, then compare enlarged crops of `src/` and `done/` side by side. Missed by `detect.py` on `rom_282_122`: icon `black-1`; wrong: `tiny-dark-green` on a letter p.
 - What to leave out of `labels/` and `placed/` (credits, outlined red names, small black dots) is in `WORKFLOW.md`.
-- Expected time: labeled maps 1.5 to 2 hours of computing plus at least 1.25 hours of writing labels, and checking on top.
 
 **Open questions for the owner**
-1. How do the installed maps look in-game?
+1. How do the installed maps look in-game? Asked to check: North Gustaberg [S], Fei'Yin, Eastern Altepa Desert, the Bastok region map, Chocobo Circuit (small names), King Ranperre's Tomb or Kazham (size), and on each the map size and the position marker. Told: restart the game if an old map still shows.
+2. Remove the 5 rejected test maps from the overlay for now, so that XIVision's normal maps show (Ranguemont Pass, Western Altepa Desert, Den of Rancor, Rabao, Windurst Waters [S])? Offered; they stay unless the owner says so.
+3. Write the next batch of labels (recommended), or upscale the 15 maps first?
+4. What is the released mod called, and do the 9 sharp maps from XICombinedMaps go in? They are other people's work, unchanged.
+
+**Distribution:** a separate map mod of the owner's own, not part of XIVision or another pack (set by the owner on 2026-12-27). `XIVision-HD` is only the local test overlay's name. See `TASKS.md`, step 5.
 
 **From the last conversation (2026-12-27)**
 - The owner wants a progress update every 10 minutes or so during long runs, and to know the VRAM and RAM use beforehand (measured: `WORKFLOW.md`, Memory use).
 - Estimate given for all remaining work: 4.5 to 7 hours, or 3 to 5 with upscaling during the label writing. The 153 maps left have about 2,440 detected labels, 16 each; the 15 done had about 4 each.
 - To redo a finished map, remove its file from both `out/seedvr2-7b/` and `done/`, or `run.py` skips it.
 - The owner wants the label writing done separately, in batches, without the full upscaling run.
-- Asked last, not answered: write the next batch of labels (recommended), or upscale the 15 maps first?
+- For choices about looks, the owner wants side-by-side example images to compare, with the original included.
+- To install later batches: `maps.py build DRIVE_C done <folder> <maps>`, check that Remapster and XiView don't have the same paths (they go first), copy each file into `XIVision-HD` as `.part` and rename it, then compare checksums. XIPivot's settings already list the overlay.
 - Fast way for a batch: view the review images two to a sheet (crop 150,120 to 1440,1350 of the 3x image); score all labels of all maps with `labels.fit1` in one pool of 12 processes (55 labels: 2 seconds, with `OPENBLAS_NUM_THREADS=1`) instead of `labels.py fit` map by map; save the files; run `run.before(map)` in 6 threads (15 maps: 6 seconds); look at `clean/`.
 - Keep commands short: run independent slow parts at the same time, without skipping checks.
 
-**Next step:** ask which of the two comes first, unless the owner already said. Labels: start with `review/rom_283_50.png` and `.json` (Ifrit's Cauldron, `rom_283_50` to `57`, then Quicksand Caves, `rom_283_58` to `63`), using `WORKFLOW.md`, Labels and Icons. Upscaling: `./comfy.sh` in its own terminal, then `"$PY" -B run.py rom_283_35 ... rom_283_49`, and compare `done/` with `src/`. If the owner finds a problem in-game, fix that first.
+**Next step:** ask open questions 1 and 3, unless the owner already said. Labels: start with `review/rom_283_50.png` and `.json` (Ifrit's Cauldron, `rom_283_50` to `57`, then Quicksand Caves, `rom_283_58` to `63`), using `WORKFLOW.md`, Labels and Icons. Upscaling: `./comfy.sh` in its own terminal, then `"$PY" -B run.py rom_283_35 ... rom_283_49`, and compare `done/` with `src/`. If the owner finds a problem in-game, fix that first.
