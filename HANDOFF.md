@@ -20,7 +20,7 @@
 **State**
 - `src/`, `game/`, `review/` and `xicombined/` (the unpacked zip) are filled, local only.
 - Labels written: `rom_285_40`, `rom_18_37`, `rom_282_122` (finished) and `rom_283_35` to `rom_283_49` (not upscaled). The other 153 labeled maps need theirs.
-- In the game's `XIVision-HD` overlay now: North Gustaberg [S] with redrawn labels but the old icons, and 5 test maps as rejected Real-ESRGAN versions. None of the maps in `done/` are installed.
+- In the game's `XIVision-HD` overlay now: 5 test maps as rejected Real-ESRGAN versions. Installed on 2026-12-27: the 204 maps in `done/` and the 9 sharp ones, each identical to its build. The one replaced file (`ROM/285/40.DAT`) is kept in `dat/replaced-2026-12-27/`; the 5 rejected test maps (`ROM/17/111`, `282/127`, `283/15`, `283/68`, `285/48`) are still there until their labeled versions are done.
 - ComfyUI is stopped; nothing runs in the background.
 
 **Findings that matter next**
@@ -35,11 +35,10 @@
 - Expected time: labeled maps 1.5 to 2 hours of computing plus at least 1.25 hours of writing labels, and checking on top.
 
 **Open questions for the owner**
-1. Install the 9 sharp maps and the 204 finished ones? Offered, not answered.
+1. How do the installed maps look in-game?
 
 **From the last conversation (2026-12-27)**
 - The owner wants a progress update every 10 minutes or so during long runs, and to know the VRAM and RAM use beforehand (measured: `WORKFLOW.md`, Memory use).
-- Recommended to the owner: install the finished maps before doing the labeled ones, to judge them in-game. Not answered.
 - Estimate given for all remaining work: 4.5 to 7 hours, or 3 to 5 with upscaling during the label writing. The 153 maps left have about 2,440 detected labels, 16 each; the 15 done had about 4 each.
 - To redo a finished map, remove its file from both `out/seedvr2-7b/` and `done/`, or `run.py` skips it.
 - The owner wants the label writing done separately, in batches, without the full upscaling run.
@@ -47,4 +46,4 @@
 - Fast way for a batch: view the review images two to a sheet (crop 150,120 to 1440,1350 of the 3x image); score all labels of all maps with `labels.fit1` in one pool of 12 processes (55 labels: 2 seconds, with `OPENBLAS_NUM_THREADS=1`) instead of `labels.py fit` map by map; save the files; run `run.before(map)` in 6 threads (15 maps: 6 seconds); look at `clean/`.
 - Keep commands short: run independent slow parts at the same time, without skipping checks.
 
-**Next step:** ask which of the two comes first, unless the owner already said. Labels: start with `review/rom_283_50.png` and `.json` (Ifrit's Cauldron, `rom_283_50` to `57`, then Quicksand Caves, `rom_283_58` to `63`), using `WORKFLOW.md`, Labels and Icons. Upscaling: `./comfy.sh` in its own terminal, then `"$PY" -B run.py rom_283_35 ... rom_283_49`, and compare `done/` with `src/`. On a yes to question 1: `WORKFLOW.md`, Steps 6 and 7, then have the owner check a few in-game.
+**Next step:** ask which of the two comes first, unless the owner already said. Labels: start with `review/rom_283_50.png` and `.json` (Ifrit's Cauldron, `rom_283_50` to `57`, then Quicksand Caves, `rom_283_58` to `63`), using `WORKFLOW.md`, Labels and Icons. Upscaling: `./comfy.sh` in its own terminal, then `"$PY" -B run.py rom_283_35 ... rom_283_49`, and compare `done/` with `src/`. If the owner finds a problem in-game, fix that first.

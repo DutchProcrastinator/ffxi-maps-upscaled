@@ -14,7 +14,7 @@ How a map goes from 512x512 to 2048x2048, and what was learned on the way. Run e
 4. `./comfy.sh`: start ComfyUI. Leave it running in its own terminal; stop it with Ctrl+C.
 5. `"$PY" -B run.py`: do everything that can be done, into `done/`. `run.py plan` shows the progress; `run.py --limit 10` or `run.py $M` does a part. It can be stopped and started again.
 6. `"$PY" -B maps.py build DRIVE_C done <temporary folder>`: PNGs to DATs. `maps.py ready COMBINED <temporary folder>` adds the 9 maps that are already sharp.
-7. Rename each DAT into place in XIPivot's `data/DATs/XIVision-HD`, listed before `XIVision` in `data/settings.xml`. This is safe while the game runs; reopen the map to see it.
+7. Rename each DAT into place in XIPivot's `data/DATs/XIVision-HD`, listed before `XIVision` in `data/settings.xml`. This is safe while the game runs; reopen the map to see it. Not tested: whether a running game picks up files that are new in the overlay, or needs a restart first.
 
 One upscale takes about 16 seconds; a labeled map needs two. All 201 of the game's own maps: about an hour. All 171 labeled maps: about an hour and a half, once their labels are written.
 

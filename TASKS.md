@@ -4,7 +4,7 @@
 - 204 of the 372 maps in `MAPS.md` are upscaled: all 201 of the game's own and 3 labeled ones. 15 more have their label texts and wait for upscaling; the other 153 still need theirs.
 
 ## Immediate Next Steps
-1. Install the 9 sharp maps and the 204 finished maps (needs the owner's yes), then check them in-game.
+1. The owner checks a few of the 213 installed maps in-game.
 2. Upscale `rom_283_35` to `rom_283_49` (labels written) and compare them with the originals.
 3. Write the label texts of the 153 remaining labeled maps from `review/`, in batches.
 4. Redraw icons that upscaled badly; plain dots, squares and rings can be drawn as shapes.
@@ -13,6 +13,7 @@
 - None known.
 
 ## Recently Completed
+- [2026-12-27] Installed 213 maps in the `XIVision-HD` overlay: 204 upscaled and 9 sharp ones. Not seen in-game.
 - [2026-12-27] Colored specks smoothed on 14 maps (`specks.py`) and the Bastok emblem on North Gustaberg [S] softened. Not seen in-game.
 - [2026-12-27] Label texts and icons of 15 maps: Ve'Lugannon Palace and The Shrine of Ru'Avitau. Not upscaled.
 - [2026-12-27] All 201 of the game's own maps upscaled and compared with the originals. Not seen in-game.
