@@ -1,5 +1,7 @@
 # DECISIONS.md — Architecture Decision Log
 
+- [2026-12-27] Smooth the colored specks on 14 low-color maps before upscaling — chosen by the owner from a side-by-side comparison. The specks are in the game's images, but upscaling made them sharp and bright.
+- [2026-12-27] Pasted emblems are softened (blur of 2 pixels, 75% strength) — chosen by the owner; the sharp version stood out from the paper.
 - [2026-12-26] Only maps that Remapster doesn't include — Remapster's are already 2048x2048.
 - [2026-12-26] XIVision's maps are the source — they are labeled, and 180 of them match a game file and have no Remapster version.
 - [2026-12-26] Output is 2048x2048 DXT3, laid out like Remapster's files — known to work in the game.

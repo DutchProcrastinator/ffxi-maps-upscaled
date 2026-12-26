@@ -50,6 +50,10 @@ About 42 seconds of computing, of which 34 on the two upscales. Checking and cor
 6. `labels.py draw`: draw the labels at full size (`out/labeled/`). Arrows, lines, crosses and the border come from the plain upscale, because smoothing damages them.
 7. `pasteicons.py paste`: paste the upscaled icons (`done/`).
 
+### Colored specks
+Fourteen low-color maps (`MAPS` in `specks.py`) have colored specks from palette dithering. `run.py` smooths these with `specks.py` first (`smooth/`) and upscales that. The colors are averaged (blur of 3 pixels), the brightness is only half smoothed. Tried and dropped: a median filter on the colors (leaves blobs), brightness untouched (dotted lines, light dots) and brightness fully smoothed (soft lines).
+Known flaws: some thin lines still look dotted when enlarged, there are small light dots in places, and the Sky chart keeps faint green patches.
+
 A labeled map without `labels/$M.json` only gets its plain upscale, not a result. The game's own maps are finished after the plain upscale.
 
 ## Sources

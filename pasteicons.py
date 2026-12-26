@@ -23,7 +23,7 @@ def icon(sheet,j):
     k=sheet.width/560; x0,y0,x1,y1=j['box']; r=[x0-PAD,y0-PAD,x1+PAD,y1+PAD]; w,h=(r[2]-r[0])*S,(r[3]-r[1])*S
     c=np.asarray(sheet.resize((w,h),Image.LANCZOS,box=[v*k for v in r]),np.float32)
     rim=np.concatenate([c[:3].reshape(-1,3),c[-3:].reshape(-1,3),c[:,:3].reshape(-1,3),c[:,-3:].reshape(-1,3)]); bg=np.median(rim,0)
-    if j['name'].startswith('emblem'): return c-bg,None,(w/2,h/2)
+    if j['name'].startswith('emblem'): return .75*N.gaussian_filter(c-bg,(2,2,0)),None,(w/2,h/2)      # softened, to blend in with the paper
     d=np.abs(c-bg).max(-1); lab,n=N.label(d>60); size=np.bincount(lab.ravel()); size[0]=0; core=lab==size.argmax()     # drops loose specks
     core=N.binary_fill_holes(core); near=N.binary_dilation(core,iterations=1); inside=N.binary_erosion(core,iterations=2)
     al=np.clip((d-25)/75,0,1)*near; al[inside]=1

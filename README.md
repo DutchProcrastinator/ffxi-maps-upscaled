@@ -10,7 +10,7 @@ The goal: AI-upscaled maps for Final Fantasy XI that aren't included in Remapste
 1. `maplist.py` lists the maps the game uses and picks the best source for each.
 2. `maps.py extract` turns them into PNGs, and repairs damaged ones.
 3. `detect.py` finds the labels and icons; the texts are filled in by hand.
-4. `run.py` does the rest: erase icons and text (AI upscalers misshape them), enlarge 4x with SeedVR2 7B in a local ComfyUI (`comfy.sh`), draw the text again as real text, and paste sharp icons.
+4. `run.py` does the rest: smooth colored specks (`specks.py`), erase icons and text (AI upscalers misshape them), enlarge 4x with SeedVR2 7B in a local ComfyUI (`comfy.sh`), draw the text again as real text, and paste sharp icons.
 5. `maps.py build` turns the results into DATs.
 
 The commands and findings are in [WORKFLOW.md](WORKFLOW.md).

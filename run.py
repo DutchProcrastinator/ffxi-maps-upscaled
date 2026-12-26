@@ -5,6 +5,7 @@ A labeled map needs labels/<map>.json (and placed/<map>.json for its icons); wit
 The game's own maps need no labels file: their plain upscale is the result, unless there is one."""
 import sys,os,json,shutil,subprocess
 from concurrent.futures import ThreadPoolExecutor
+from specks import MAPS as SPECKS
 PLAIN,CLEAN='out/seedvr2-7b','out/seedvr2-7b-noicons'; here=lambda *p:all(os.path.exists(q) for q in p)
 def sh(*a): subprocess.run([sys.executable,'-B',*a],check=True,stdout=subprocess.DEVNULL)
 def fresh(out,*src): return here(out) and all(os.path.getmtime(out)>=os.path.getmtime(s) for s in src)
@@ -37,6 +38,8 @@ if __name__=='__main__':
     ms=[e['map'] for e in q]; lab=[m for m in ms if here(f'labels/{m}.json')]
     up=lambda i,o,n:n and subprocess.run([sys.executable,'-B','seedvr2.py',i,o,'wavelet',*n],check=True)
     with ThreadPoolExecutor(2) as ex: list(ex.map(before,lab))
+    sp=[m for m in ms if m in SPECKS and not here(f'{PLAIN}/{m}.png')]
+    if sp: sh('specks.py','src','smooth',*sp); up('smooth',PLAIN,sp)      # low-color maps: smooth the colored specks first
     up('src',PLAIN,ms); up('clean',CLEAN,lab)
     with ThreadPoolExecutor(4) as ex: list(ex.map(after,lab))
     for e in q:
