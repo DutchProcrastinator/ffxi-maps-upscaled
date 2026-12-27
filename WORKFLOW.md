@@ -88,6 +88,7 @@ A labeled map without `labels/$M.json` only gets its plain upscale, not a result
 - Pink names without an outline fit as `bold` (match 0.74 to 0.82). Leave the outlined small capitals (Byakko, Kirin) and single letters (A to H, a to q) out: they are a different font or size.
 - `fit`, `erase` and `clean` need no ComfyUI: `run.before(map)` does all three, to check labels before upscaling.
 
+- A single small `l` can turn into an arrow in the upscale (`rom_283_44`, `46`). There it is a `bold` label with a set color, twice with a small shift to get the full height.
 - Circled numbers (as in "Yhoator Jungle ②") are not in Tahoma: write the text without the number and leave that to the plain upscale. The same goes for the bold P in "Drop P" and "Land P".
 
 ## Icons
