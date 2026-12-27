@@ -5,17 +5,17 @@
 ## Resume here
 Written 2026-12-27, after a test and a bug found by it.
 
-**Reader bug, fixed:** palette maps were read 4 bytes too early (wrong colors, drawing 4 of 512 pixels too far right). The 37 maps made that way are redone and compared with their originals: no shift left, colors right. DATs are in `dat/build-palette-2026-12-27/`. 11 of them are also in the set of 168 (`dat/build-2026-12-27/`), updated there; the other 26 replace wrong maps that are installed now. The old results are in `out/old-palette-bug/` (can be deleted).
+**Reader bug, fixed:** palette maps were read 4 bytes too early (wrong colors, drawing 4 of 512 pixels too far right). The 37 maps made that way are redone and compared with their originals: no shift left, colors right. DATs are in `dat/build-palette-2026-12-27/`. All 37 are installed. The old results are in `out/old-palette-bug/` (can be deleted).
 
 **Test, waiting for the owner's verdict:** Windurst Waters [S] (`rom_285_48`) on Remapster's drawing, with the [S] map's labels and icon: `review/remapster-base/side-by-side.png`, made by `test_48.py` in the same folder (local only). 35 of the 38 [S] maps have a present-day Remapster map with the same drawing (match 0.94 or higher); not Grauberg [S] and Fort Karugo-Narugo [S] (2). Remapster's own labels, icons and label lines have to be erased by hand-written areas on each map.
 
-**Open questions:** install the 26 corrected maps and the 168? Don't install before a yes. Use Remapster's drawings for the 35 [S] maps? Its terms were not checked, and the mod is to be released.
+**Open questions:** use Remapster's drawings for the 35 [S] maps? Its terms were not checked, and the mod is to be released.
 
 ## Current state (2026-12-27)
 - All 372 maps are in `done/`. The last 145 were compared with the originals: by numbers for every map, icon and label, and by eye for the worst ones and in an overview.
 - Icons on 65 maps were corrected and those maps upscaled again (`WORKFLOW.md`, Icons).
-- 168 labeled maps are built and read back in `dat/build-2026-12-27/`, but not installed: `rom_283_35` to `57` and the last 145.
-- The overlay `ffxi-maps-upscaled` holds 218 files: 204 upscaled maps, the 9 sharp ones, and 5 rejected Real-ESRGAN tests (`ROM/17/111`, `282/127`, `283/15`, `283/68`, `285/48`). All 5 are replaced by installing the 168.
+- All 381 maps (372 upscaled, 9 sharp) are installed in the overlay `ffxi-maps-upscaled`, checked by checksum. The last 194 (168 labeled, 26 corrected) were installed on 2026-12-27; the 31 files they replaced are in `dat/replaced-by-194-2026-12-27/`. The rejected Real-ESRGAN tests are gone from the overlay.
+- XIPivot's active overlays are now `remapster,XiView,ffxi-maps-upscaled`; XIVision was taken out at the owner's request. Its folder is still there, because `maplist.py` and `maps.py extract` read it. Undo: `settings.xml.bak-2026-12-27` next to `settings.xml`.
 - Not tested in-game: every installed map and the renamed overlay.
 - `dat/install-2026-12-27/` (853 MB) can be deleted. ComfyUI is stopped.
 - No permission was found for the borrowed maps: XIVision and XICombinedMaps have no license, Moophorizon's page is gone, and Remapster's terms were not checked.
@@ -26,7 +26,7 @@ Written 2026-12-27, after a test and a bug found by it.
 - The pink mob circles on `rom_283_48` and `49` are smooth instead of checkered.
 
 ## Next step
-Install the 168: check that Remapster and XiView lack the same paths, copy each file into the overlay as `.part`, rename it, compare checksums. Keep a copy of the 5 replaced test maps.
+The owner checks maps in-game (list below). Then prepare the release.
 
 ## Open questions for the owner
 How do the installed maps look in-game? Asked to check: no overlay error at launch, North Gustaberg [S], Fei'Yin, Eastern Altepa Desert, the Bastok region map, Chocobo Circuit (small names), King Ranperre's Tomb or Kazham (size), and the map size and position marker on each.

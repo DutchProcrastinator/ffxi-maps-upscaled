@@ -1,17 +1,17 @@
 # TASKS.md — Project State & Continuity Tracker
 
 ## Current Focus
-- All 372 maps in `MAPS.md` are upscaled and compared with the originals. Next: install the last 168 and check in-game.
+- All 372 maps in `MAPS.md` are upscaled and compared with the originals. All are installed. Next: check in-game.
 
 ## Immediate Next Steps
-1. Install the 168 maps built in `dat/build-2026-12-27/` (see `HANDOFF.md`).
-2. The owner checks a few maps in-game.
-3. Before the release as a separate map mod: make sure the 5 rejected test maps are replaced (they are among the 168) and ship the credits from `README.md` with it. The 9 sharp maps go in, with credit. No permission was found for the borrowed maps: XICombinedMaps has no license either, and XIVision's repository has no license and credits unnamed community authors.
+1. The owner checks a few maps in-game (see `HANDOFF.md`).
+2. Before the release as a separate map mod: ship the credits from `README.md` with it. The 9 sharp maps go in, with credit. No permission was found for the borrowed maps: XICombinedMaps has no license either, and XIVision's repository has no license and credits unnamed community authors.
 
 ## Active Bugs / Blockers
-- 26 installed maps are still the wrong versions, made with the reader bug (colors, 4 pixels shift). The new ones are ready, see `HANDOFF.md`.
+- None known.
 
 ## Recently Completed
+- [2026-12-27] Installed the last 194 maps (168 labeled, 26 corrected) and turned off the XIVision overlay. All 381 maps are installed. Not seen in-game.
 - [2026-12-27] Redid the 37 palette maps after fixing the reader. Compared with the originals by numbers and by eye. Not installed, not seen in-game.
 - [2026-12-27] Upscaled the last 168 labeled maps and corrected icons on 65 of them. Not installed, not seen in-game.
 - [2026-12-27] Label texts and icons of the 8 maps of Ifrit's Cauldron. Not upscaled.
