@@ -3,6 +3,7 @@
 **Goal:** sharp 2048x2048 versions of every map that Remapster lacks, released as a separate map mod called `ffxi-maps-upscaled`.
 
 ## Completed (2026-12-27)
+- Added before/after images to `README.md`, made by `compare.py` in `docs/images/` (the only game images allowed in Git).
 - Investigated a report that North Gustaberg [S] (`rom_285_40`) is off at the Bastok Markets [S] exit. Not caused by upscaling; the owner chose to leave it as is. Only docs changed: `HANDOFF.md`, `DECISIONS.md`, `TASKS.md`, `README.md`.
 - Earlier that day: all 381 maps (372 upscaled, 9 sharp) installed in the overlay and released as v1.0.0 (zip, `INSTALL.md`, credits; local copy in `dat/release-v1.0.0/`).
 

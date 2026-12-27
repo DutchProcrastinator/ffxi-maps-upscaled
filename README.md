@@ -10,6 +10,33 @@ AI-upscaled maps for Final Fantasy XI that aren't included in Remapster.
 
 This is a separate map mod, not a part of XIVision or another map pack. Many of the maps build on the labeled maps that XIVision collected from the community.
 
+## Comparisons
+Left: the original of 512x512, enlarged to the same size. Right: the map from this project. Click an image to see it larger.
+
+**Eastern Altepa Desert** (labeled map)
+![Eastern Altepa Desert: original on the left, upscaled on the right](docs/images/eastern-altepa-desert.jpg)
+
+**Windurst Waters [S]** (labeled map)
+![Windurst Waters [S]: original on the left, upscaled on the right](docs/images/windurst-waters-s.jpg)
+
+**North Gustaberg [S]** (labeled map)
+![North Gustaberg [S]: original on the left, upscaled on the right](docs/images/north-gustaberg-s.jpg)
+
+**Bastok** (the game's own map)
+![Bastok: original on the left, upscaled on the right](docs/images/bastok.jpg)
+
+**Chocobo Circuit** (the game's own map)
+![Chocobo Circuit: original on the left, upscaled on the right](docs/images/chocobo-circuit.jpg)
+
+<details>
+<summary>A whole map: Sauromugue Champaign [S], shown at half size</summary>
+
+![The whole upscaled map of Sauromugue Champaign [S]](docs/images/sauromugue-champaign-s.jpg)
+
+</details>
+
+These are the map images themselves, not in-game screenshots. `compare.py` makes them.
+
 ## How it works
 1. `maplist.py` lists the maps the game uses and picks the best source for each.
 2. `maps.py extract` turns them into PNGs.
@@ -27,7 +54,7 @@ To use the maps, see [INSTALL.md](INSTALL.md). This is only for making them your
 - The fonts Tahoma (Wine's version works) and P052, and `fc-match`
 
 ## No maps in the repository itself
-The repository holds only the tools; the finished maps are in the [releases](https://github.com/DutchProcrastinator/ffxi-maps-upscaled/releases). The tools read the original maps and icons from your own installation.
+The repository holds only the tools and the few example images above; the finished maps are in the [releases](https://github.com/DutchProcrastinator/ffxi-maps-upscaled/releases). The tools read the original maps and icons from your own installation.
 
 ## Credits
 - [Remapster](https://remapster.com/) ([Reddit thread](https://www.reddit.com/r/ffxi/comments/gmxv3a/introducing_the_ffxi_remapster_project/)): six sharp maps included unchanged, King Ranperre's Tomb (4), Amaryllis Tower in the Horutoto Ruins, and Kazham.

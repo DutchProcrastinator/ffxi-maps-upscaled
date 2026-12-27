@@ -11,6 +11,7 @@
 - None known.
 
 ## Recently Completed
+- [2026-12-27] Added before/after images to `README.md` (`compare.py`, `docs/images/`). No in-game screenshots yet.
 - [2026-12-27] Checked North Gustaberg [S] after an in-game report: the mismatch at the Bastok exit is in the game's own map. Left as is.
 - [2026-12-27] Released v1.0.0 on GitHub with install instructions (`INSTALL.md`). Not seen in-game.
 - [2026-12-27] Installed the last 194 maps (168 labeled, 26 corrected) and turned off the XIVision overlay. All 381 maps are installed. Not seen in-game.
