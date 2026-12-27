@@ -22,6 +22,8 @@ Written 2026-12-27, after a test and a bug found by it.
 - Release v1.0.0 is on GitHub: one zip with all 381 maps, `INSTALL.md` and the credits. Local copy in `dat/release-v1.0.0/`.
 
 ## Known small flaws
+- North Gustaberg [S] (`rom_285_40`), seen in-game: at the Bastok Markets [S] exit the player marker is outside the land. The marker is right (checked with LandSandBoat's coordinates); the game's map doesn't draw the last stretch, and XIVision's arrow starts about 12 original pixels northeast of the exit. Left as is.
+- 16 of XIVision's [S] maps are 1 original pixel (4 of ours) higher than the game's: `rom_285_34`, `35`, `40`, `41`, `42`, `44`, `48`, `50`, `53`, `54`, `55`, `73` to `77`. Left as is.
 - Where a text crosses a thin line, the line can fade (`rom_282_127`, "Revelation Rock").
 - "??? Quest:" on `rom_285_41` has one color; the original has a brown "???".
 - The pink mob circles on `rom_283_48` and `49` are smooth instead of checkered.

@@ -1,5 +1,6 @@
 # DECISIONS.md — Architecture Decision Log
 
+- [2026-12-27] North Gustaberg [S] stays as it is, and so does the 1-pixel shift in 16 of XIVision's [S] maps — set by the owner. The mismatch at the Bastok exit is in the game's own map, not from upscaling.
 - [2026-12-27] Released before every map is checked in-game; the owner tests the maps while playing — set by the owner. The maps are only in the GitHub release, never in Git.
 - [2026-12-27] Only Remapster and `ffxi-maps-upscaled` are active as map packs; XIVision is off — set by the owner.
 - [2026-12-27] No more repair of "damaged" XIVision maps and no smoothing of colored specks (`specks.py` removed); this replaces both decisions below — the damage and the specks came from a bug in our own reader.
