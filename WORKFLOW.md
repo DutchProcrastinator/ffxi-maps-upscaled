@@ -16,6 +16,9 @@ How a map goes from 512x512 to 2048x2048, and what was learned on the way. Run e
 6. `"$PY" -B maps.py build DRIVE_C done <temporary folder>`: PNGs to DATs. `maps.py ready COMBINED <temporary folder>` adds the 9 maps that are already sharp.
 7. Rename each DAT into place in XIPivot's `data/DATs/ffxi-maps-upscaled`, listed in `data/settings.xml` (before `XIVision`, if that is active). This is safe while the game runs; reopen the map to see it. Not tested: whether a running game picks up files that are new in the overlay, or needs a restart first.
 
+### Release
+Copy the overlay's `ROM` folder to `dat/release-<version>/ffxi-maps-upscaled/`, with `README.txt` made from `INSTALL.md` and the credits in `README.md`. Pack it with `7z a -tzip -mx=5 -mmt=on` (11 seconds, 576 MB; `zip -9` takes far longer), change the version in `INSTALL.md`, and add the zip to a GitHub release.
+
 One upscale takes about 16 seconds; a labeled map needs two. All 201 of the game's own maps: about an hour. All 171 labeled maps: about an hour and a half, once their labels are written.
 
 ### Memory use

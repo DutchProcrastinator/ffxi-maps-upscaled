@@ -9,7 +9,7 @@ Written 2026-12-27, after a test and a bug found by it.
 
 **Test, waiting for the owner's verdict:** Windurst Waters [S] (`rom_285_48`) on Remapster's drawing, with the [S] map's labels and icon: `review/remapster-base/side-by-side.png`, made by `test_48.py` in the same folder (local only). 35 of the 38 [S] maps have a present-day Remapster map with the same drawing (match 0.94 or higher); not Grauberg [S] and Fort Karugo-Narugo [S] (2). Remapster's own labels, icons and label lines have to be erased by hand-written areas on each map.
 
-**Open questions:** use Remapster's drawings for the 35 [S] maps? Its terms were not checked, and the mod is to be released.
+**Open questions:** use Remapster's drawings for the 35 [S] maps? Remapster asks for credit; it says nothing about changed maps.
 
 ## Current state (2026-12-27)
 - All 372 maps are in `done/`. The last 145 were compared with the originals: by numbers for every map, icon and label, and by eye for the worst ones and in an overview.
@@ -18,7 +18,8 @@ Written 2026-12-27, after a test and a bug found by it.
 - XIPivot's active overlays are now `remapster,XiView,ffxi-maps-upscaled`; XIVision was taken out at the owner's request. Its folder is still there, because `maplist.py` and `maps.py extract` read it. Undo: `settings.xml.bak-2026-12-27` next to `settings.xml`.
 - Not tested in-game: every installed map and the renamed overlay.
 - `dat/install-2026-12-27/` (853 MB) can be deleted. ComfyUI is stopped.
-- No permission was found for the borrowed maps: XIVision and XICombinedMaps have no license, Moophorizon's page is gone, and Remapster's terms were not checked.
+- No permission was found for the borrowed maps: XIVision and XICombinedMaps have no license, Moophorizon's page is gone, and Remapster only asks for credit with a link to its site and Reddit thread (its About page, read 2026-12-27; nothing about bundling).
+- Release v1.0.0 is on GitHub: one zip with all 381 maps, `INSTALL.md` and the credits. Local copy in `dat/release-v1.0.0/`.
 
 ## Known small flaws
 - Where a text crosses a thin line, the line can fade (`rom_282_127`, "Revelation Rock").
@@ -26,10 +27,10 @@ Written 2026-12-27, after a test and a bug found by it.
 - The pink mob circles on `rom_283_48` and `49` are smooth instead of checkered.
 
 ## Next step
-The owner checks maps in-game (list below). Then prepare the release.
+Fix maps that the owner reports while playing; the owner won't check every map separately. A fix means a new release: `WORKFLOW.md`, Release.
 
 ## Open questions for the owner
-How do the installed maps look in-game? Asked to check: no overlay error at launch, North Gustaberg [S], Fei'Yin, Eastern Altepa Desert, the Bastok region map, Chocobo Circuit (small names), King Ranperre's Tomb or Kazham (size), and the map size and position marker on each.
+How do the installed maps look in-game? The owner tests them while playing. Worth a look: no overlay error at launch, North Gustaberg [S], Fei'Yin, Eastern Altepa Desert, the Bastok region map, Chocobo Circuit (small names), King Ranperre's Tomb or Kazham (size), and the map size and position marker on each.
 
 ## Working notes
 - `DRIVE_C`: its path is in the docs of `../ffxi-on-linux` (search for `drive_c`); don't search the home folder.
