@@ -1,6 +1,6 @@
 # DECISIONS.md — Architecture Decision Log
 
-- [2026-12-27] The 35 [S] maps with the same drawing as a present-day map are rebuilt on Remapster's drawing — set by the owner. Installing and releasing them waits until the owner has seen them.
+- [2026-12-27] The 35 [S] maps with the same drawing as a present-day map are rebuilt on Remapster's drawing — set by the owner. Installed at the owner's word; not released yet.
 - [2026-12-27] A few before/after images are in Git, in `docs/images/`: parts of five maps and one whole map at half size — the owner asked for screenshots and comparisons in the repository. All other game images stay out.
 - [2026-12-27] North Gustaberg [S] stays as it is, and so does the 1-pixel shift in 16 of XIVision's [S] maps — set by the owner. The mismatch at the Bastok exit is in the game's own map, not from upscaling.
 - [2026-12-27] Released before every map is checked in-game; the owner tests the maps while playing — set by the owner. The maps are only in the GitHub release, never in Git.

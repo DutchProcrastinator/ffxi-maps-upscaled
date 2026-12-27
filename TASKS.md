@@ -4,7 +4,7 @@
 - All 372 maps in `MAPS.md` are upscaled and compared with the originals. All are installed. Released as v1.0.0. Next: fix what turns up in-game.
 
 ## Immediate Next Steps
-0. The owner looks at the 35 rebuilt [S] maps (`review/remapster-base/compare-1.jpg` to `9`) and decides on installing and releasing them.
+0. The owner tries the 35 rebuilt [S] maps in-game and decides on releasing them.
 1. The owner tests the maps while playing; fix the ones that look wrong and make a new release.
 2. No permission was found for the borrowed maps from XIVision and XICombinedMaps (no license): take a map out if its maker asks.
 
@@ -12,7 +12,7 @@
 - None known.
 
 ## Recently Completed
-- [2026-12-27] Rebuilt 35 [S] maps on Remapster's drawings (`remapster.py`). Compared with the originals by eye. Not installed, not released, not seen in-game.
+- [2026-12-27] Rebuilt 35 [S] maps on Remapster's drawings (`remapster.py`). Compared with the originals by eye. Installed the same day. Not released, not seen in-game.
 - [2026-12-27] Added before/after images to `README.md` (`compare.py`, `docs/images/`). No in-game screenshots yet.
 - [2026-12-27] Checked North Gustaberg [S] after an in-game report: the mismatch at the Bastok exit is in the game's own map. Left as is.
 - [2026-12-27] Released v1.0.0 on GitHub with install instructions (`INSTALL.md`). Not seen in-game.

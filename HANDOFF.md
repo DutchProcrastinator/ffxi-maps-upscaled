@@ -10,7 +10,7 @@
 
 ## Current state
 - No failing checks, no uncommitted changes. XIPivot's overlays: `remapster,XiView,ffxi-maps-upscaled`. XIVision is off, but keep its folder: `maplist.py` and `maps.py extract` read it. Undo: `settings.xml.bak-2026-12-27` next to `settings.xml`.
-- Seen in-game: only North Gustaberg [S]. The owner tests the rest while playing.
+- Seen in-game: only North Gustaberg [S], in its earlier version. The owner tests the rest while playing.
 - No permission was found for the borrowed maps; take a map out if its maker asks.
 - Can be deleted: `dat/install-2026-12-27/` (853 MB) and `out/old-palette-bug/`.
 
@@ -24,7 +24,7 @@
 ## Next step
 Fix maps the owner reports while playing, then make a new release. Files: `WORKFLOW.md` (Steps, Release), and `labels/<map>.json` and `placed/<map>.json` of the map.
 
-**Waiting for the owner:** install and release the 35 [S] maps rebuilt on Remapster's drawings? See `review/remapster-base/compare-1.jpg` to `compare-9.jpg` (original above, new below; local only) and the full maps in `new/` there. Remapster asks for credit and says nothing about changed maps. To install: `maps.py build DRIVE_C review/remapster-base/new <temporary folder>`, then rename into place. Before a release: change the credits in `README.md`, the example images of Windurst Waters [S], North Gustaberg [S] and Sauromugue Champaign [S], and the version.
+**Waiting for the owner:** release the 35 [S] maps rebuilt on Remapster's drawings? They are installed since 2026-12-27, not seen in-game. Comparisons: `review/remapster-base/compare-1.jpg` to `compare-9.jpg` (original above, new below; local only). Remapster asks for credit and says nothing about changed maps. To undo: copy these maps back from `dat/release-v1.0.0/` (the numbers are in `review/remapster-base/pairs.json`). Before a release: change the credits in `README.md`, the example images of Windurst Waters [S], North Gustaberg [S] and Sauromugue Champaign [S], and the version.
 
 ## Working notes
 - `DRIVE_C`: its path is in the docs of `../ffxi-on-linux` (search for `drive_c`); don't search the home folder.
