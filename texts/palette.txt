@@ -1,0 +1,104 @@
+# rom_17_111
+T RANGUEMONT PASS
+S Beaucedine Glacier
+S East Ronfaure
+s Waters of Oblivion
+s Tros
+s (Bard AF1)
+b Giant Scorpion @337,210
+b Bat Eye
+b Cave Scorpion @43,257
+s Door *2
+s (Exit only)
+s (Enter only)
+# rom_17_117
+T TORAIMARAI CANAL
+S Horutoto
+S Ruins
+s Full Moon Fountain
+s Door
+s ??? @389,246
+s Magic Sludge
+s (BLM AF 6)
+b Girtab
+s ??? for BLM AF 6
+# rom_18_20
+S La Theine
+S Plateau
+s La Theine Plateau
+s Strange
+s Apparatus
+T ORDELLE'S CAVES
+# rom_18_21
+S La Theine
+S Plateau
+s La Theine Plateau
+s Stalactite Dew
+s (PLD Job Quest)
+s ??? *2
+s Polevik
+s (PLD AF1)
+T ORDELLE'S CAVES
+# rom_18_22
+b Napalm
+b Morbolger
+s La Theine Plateau
+S La Theine
+S Plateau
+T ORDELLE'S CAVES
+# rom_18_37
+T FEI'YIN
+b Eastern Shadow
+b Northern Shadow
+b Western Shadow
+b Southern Shadow
+s Strange Apparatus
+s Miser Murphy
+s Spawn location
+s Qu'Bia Arena *2
+s (Exit)
+s ???
+s (WHM AF3)
+S Beaucedine Glacier
+# rom_18_38
+T FEI'YIN
+s Cloister of Frost
+s Rukususu
+b Capricious Cassie
+b Goliath
+# rom_18_48
+T TORAIMARAI CANAL
+S Windurst Walls
+s Door
+b Oni Carcass
+# rom_18_50
+T HORUTOTO RUINS
+S ~Amaryllis Tower~
+s Strange
+s Apparatus
+# rom_18_114
+S La Theine
+S Plateau
+s La Theine Plateau
+s Strange
+s Apparatus
+T ORDELLE'S CAVES
+# rom_18_115
+T HORUTOTO RUINS
+S ~Amaryllis Tower~
+s Strange
+s Apparatus
+# rom_18_121
+T FEI'YIN
+b Eastern Shadow
+b Northern Shadow
+b Western Shadow
+b Southern Shadow
+s Strange Apparatus
+s Miser Murphy
+s Spawn location
+s Qu'Bia Arena *2
+s (Exit)
+s ???
+s (WHM AF3)
+S Beaucedine Glacier

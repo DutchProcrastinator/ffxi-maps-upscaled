@@ -50,19 +50,11 @@ About 42 seconds of computing, of which 34 on the two upscales. Checking and cor
 6. `labels.py draw`: draw the labels at full size (`out/labeled/`). Arrows, lines, crosses and the border come from the plain upscale, because smoothing damages them.
 7. `pasteicons.py paste`: paste the upscaled icons (`done/`).
 
-### Black turned white
-`rom_17_111` came out with a white edge where the original is black: the `wavelet` color correction failed on its plain upscale. That one was made with `adain` (`seedvr2.py IN OUT adain`), which is right. No other map has this. After redoing that map, look at its edge.
-
-### Colored specks
-Fourteen low-color maps (`MAPS` in `specks.py`) have colored specks from palette dithering. `run.py` smooths these with `specks.py` first (`smooth/`) and upscales that. The colors are averaged (blur of 3 pixels), the brightness is only half smoothed. Tried and dropped: a median filter on the colors (leaves blobs), brightness untouched (dotted lines, light dots) and brightness fully smoothed (soft lines).
-Known flaws: some thin lines still look dotted when enlarged, there are small light dots in places, and the Sky chart keeps faint green patches.
-
 A labeled map without `labels/$M.json` only gets its plain upscale, not a result. The game's own maps, and the 20 of XIVision's that equal them, are finished after the plain upscale.
 
 ## Sources
 - The game's file tables (`VTABLE`, `FTABLE`) decide which DATs are in use. The packs' `ROM2` to `ROM5` maps are old copies: the game has the same map ids under `ROM/` and no longer uses the old paths.
 - XICombinedMaps contains Remapster's maps, 9 sharp maps that Remapster lacks (King Ranperre's Tomb, Outer Horutoto Ruins, Kazham), and 171 maps of 512x512. Of those, 169 equal XIVision's. The other two (`rom_258_126`, `rom_258_127`, Abyssea) have more labels, so they are used from there. Its conquest map (`ROM/17/23`) is a red "Quality Test" and is not used.
-- XIVision's 12 palette maps (`rom_17_*`, `rom_18_*`) have mixed-up colors. `maps.py` repairs them: the game's clean map, plus only the pixels that XIVision added. Some thin gray labels stay a little broken, and those texts are redrawn anyway.
 - `rom_18_114` and `rom_18_121` show another floor's map in XIVision (the same picture as `rom_18_20` and `rom_18_37`); kept that way.
 - 20 of XIVision's maps, such as Rabao, equal the game's own: they have no added labels, so `detect.py` finds nothing there.
 - The packs' `Default-MAPS` equals the game's maps wherever both exist.
@@ -84,8 +76,7 @@ A labeled map without `labels/$M.json` only gets its plain upscale, not a result
 - The larger text on the assault maps (Mamool Ja Training Grounds) comes out well from the plain upscale.
 
 ## Labels
-- `labels/<map>.json`: a list of `[style, text, x0, y0, x1, y1]`, in pixels of the original, box around the ink. Styles: `sans`, `bold`, `serif`, `italic`. An optional seventh item `[r, g, b]` sets the color, for the damaged maps where it can't be measured.
-- Texts guessed from damaged pixels: "Full Moon Fountain" and "??? for BLM AF 6" on `rom_17_117`.
+- `labels/<map>.json`: a list of `[style, text, x0, y0, x1, y1]`, in pixels of the original, box around the ink. Styles: `sans`, `bold`, `serif`, `italic`. An optional seventh item `[r, g, b]` sets the color, where it can't be measured.
 - XIVision's own labels are Tahoma, 10 pixels. The game's old-style names are close to P052, not identical.
 - `EDGE` in `labels.py` must stay above the coastlines' contrast. Smoothing only away from edges gives whiskers along the coast.
 - Tested on North Gustaberg [S] and Fei'Yin (`rom_18_37`) only; Fei'Yin's bold labels are a slightly different font than the original's. Other maps may need a different `EDGE`, font size or `FRAME` (border width).
@@ -117,7 +108,7 @@ A labeled map without `labels/$M.json` only gets its plain upscale, not a result
 - Many markers are only 3 to 8 pixels wide.
 
 ## Map files
-- In a palette map, a 4-byte field (always 10) comes before the palette. Until 2026-12-27 `ffximap.py` missed it, which gave wrong colors and a shift of 4 pixels. The parts here about colored specks and mixed-up colors describe results of that bug.
+- In a palette map, a 4-byte field (always 10) comes before the palette. Until 2026-12-27 `ffximap.py` missed it, which gave wrong colors and a shift of 4 pixels. The 37 maps made that way were redone the same day; their texts are in `texts/palette.txt`.
 - `ffximap.py` reads 8-bit palette and DXT3 maps and writes DXT3. `ROM/242/60` to `62.DAT` are unsupported; they are not among the 180.
 - The record after the image also stores the size. Left at 512x512, the game draws the map 4x too large. `encode()` changes it; apart from the image, the output equals Remapster's byte for byte (checked on `ROM/282/123.DAT`).
 

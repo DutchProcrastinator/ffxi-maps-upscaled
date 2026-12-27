@@ -9,11 +9,10 @@
 3. Before the release as a separate map mod: make sure the 5 rejected test maps are replaced (they are among the 168) and ship the credits from `README.md` with it. The 9 sharp maps go in, with credit. No permission was found for the borrowed maps: XICombinedMaps has no license either, and XIVision's repository has no license and credits unnamed community authors.
 
 ## Active Bugs / Blockers
-- 37 maps in `done/` were made from palette maps that `ffximap.py` read wrongly (fixed 2026-12-27; the maps are not redone). Extract, check label positions and upscale again:
-  - 25 of the game's own maps, all installed: `rom_17_107` to `110`, `rom_18_39`, `40`, `53` to `57`, `68`, `74`, `79`, `89` to `97`, `123`, `124`. Check whether `specks.py` is still needed.
-  - 12 labeled maps, 2 installed: `rom_17_111`, `117`, `rom_18_20`, `21`, `22`, `37`, `38`, `48`, `50`, `114`, `115`, `121`. `repair()` in `maps.py` and `BASE` in `maplist.py` are probably no longer needed; `labels/` and `placed/` were located on wrong images.
+- 26 installed maps are still the wrong versions, made with the reader bug (colors, 4 pixels shift). The new ones are ready, see `HANDOFF.md`.
 
 ## Recently Completed
+- [2026-12-27] Redid the 37 palette maps after fixing the reader. Compared with the originals by numbers and by eye. Not installed, not seen in-game.
 - [2026-12-27] Upscaled the last 168 labeled maps and corrected icons on 65 of them. Not installed, not seen in-game.
 - [2026-12-27] Label texts and icons of the 8 maps of Ifrit's Cauldron. Not upscaled.
 - [2026-12-27] Installed 213 maps in the `ffxi-maps-upscaled` overlay (then called `XIVision-HD`): 204 upscaled and 9 sharp ones. Not seen in-game.

@@ -1,6 +1,6 @@
 # DECISIONS.md — Architecture Decision Log
 
-- [2026-12-27] The decisions to repair "damaged" XIVision maps and to smooth colored specks rest on a reader bug, now fixed — look at them again when the 37 palette maps are redone.
+- [2026-12-27] No more repair of "damaged" XIVision maps and no smoothing of colored specks (`specks.py` removed); this replaces both decisions below — the damage and the specks came from a bug in our own reader.
 - [2026-12-27] An icon is only pasted from the sheet where it matches the original about as well as the plain upscale does; elsewhere the plain upscale's own icon stays — pasting gave wrong shapes (green dots without their black ring, squares for dots) and erased walls around icons.
 - [2026-12-27] The mod is called `ffxi-maps-upscaled`, like the repository — set by the owner. The local test overlay was renamed from `XIVision-HD` to match.
 - [2026-12-27] The 9 sharp maps from XICombinedMaps go into the released mod, unchanged and with credit — set by the owner. The credit line on the maps names the makers: Remapster (6) and Moops Remapster Labeled (3).

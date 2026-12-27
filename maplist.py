@@ -8,7 +8,7 @@ import ffximap as F
 GAME="/Program Files (x86)/PlayOnline/SquareEnix/FINAL FANTASY XI"; DATS="/Windower4/addons/XIPivot/data/DATs/"
 CITY=dict(san="San d'Oria",bas='Bastok',win='Windurst',jun='Jeuno',sky='Sky chart',conquest='World map (conquest)',ex3='World map (Aht Urhgan)',ex4='World map (Shadowreign)',ex5='World map (Adoulin)')
 PREFER={'rom_258_126','rom_258_127'}     # Abyssea maps with more labels in COMBINED than in XIVision
-# XIVision's palette maps are damaged. Repaired with the game's clean map; some of them show another floor's map, named here.
+# These show another floor's map in XIVision, named here; detect.py compares them with that one.
 BASE={'rom_18_114':'rom_18_20','rom_18_121':'rom_18_37'}
 def files(r): return {os.path.relpath(os.path.join(p,f),r).lower():os.path.join(p,f) for p,_,fs in os.walk(r) for f in fs if f.lower().endswith('.dat')}
 name=lambda k:k[:-4].replace('/','_')
@@ -44,7 +44,7 @@ if __name__=='__main__':
         label=CITY.get('conquest') if i=='conquest' else CITY[n] if n in CITY else Zn.get(int(n),'?') if n.isdigit() else '?'
         sharp=k in Z and F.find(open(Z[k],'rb').read())[1]==2048 and i!='conquest'      # its conquest map is a red "Quality Test"
         if sharp: src='combined-2048'
-        elif k in V: src='combined-512' if m in PREFER else 'xivision-repaired' if F.decode(open(V[k],'rb').read())[1]=='pal8' else 'xivision'
+        elif k in V: src='combined-512' if m in PREFER else 'xivision'
         else: src='game'
         e=dict(map=m,id=i,name=label,source=src)
         if m in BASE: e['base']=BASE[m]

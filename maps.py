@@ -1,27 +1,16 @@
 """maps.py extract DRIVE_C COMBINED [map...]        sources of the maps in maps.json -> src/*.png, the game's own version -> game/*.png
 maps.py build DRIVE_C UPSCALED OVERLAY [map...]     upscaled PNGs -> DATs in the folder OVERLAY
 maps.py ready COMBINED OVERLAY                      copy the maps that are already sharp"""
-import sys,os,json,numpy as np
+import sys,os,json
 from concurrent.futures import ProcessPoolExecutor
 from PIL import Image,ImageChops,ImageStat
-from scipy import ndimage as N
 import ffximap as F
 from maplist import files,GAME,DATS
 path=lambda m:m.replace('_','/')+'.dat'
 load=lambda p:F.decode(open(p,'rb').read())[0].convert('RGB')
-def repair(damaged,clean):
-    """XIVision's palette maps have mixed-up colors. Take the game's clean map, and from XIVision only what it added.
-    Each color of the clean map became one or a few other colors; pixels with a rare combination are labels and icons."""
-    x,g=np.asarray(damaged),np.asarray(clean); a,b=[np.unique(i.reshape(-1,3),axis=0,return_inverse=True)[1].ravel() for i in(g,x)]
-    P=np.zeros((a.max()+1,b.max()+1)); np.add.at(P,(a,b),1); share=(P/P.sum(1,keepdims=True))[a,b].reshape(x.shape[:2])
-    m=(share<.05)&(np.abs(x.astype(int)-g).max(-1)>24); l,n=N.label(m,np.ones((3,3))); size=np.bincount(l.ravel()); box=N.find_objects(l)
-    big=N.binary_dilation(np.isin(l,[i+1 for i,s in enumerate(box) if size[i+1]>=8 and s[0].stop-s[0].start>2]),iterations=8)      # loose specks are leftover damage
-    m&=(size[l]>=2)&big; m[:20]=m[-20:]=False; m[:,:20]=m[:,-20:]=False
-    return Image.fromarray(np.where(m[...,None],x,g))
 def extract(a):
     e,V,G,Z=a; k=path(e['map']); g=load(G[path(e.get('base',e['map']))]); s=e['source']
     im=g if s=='game' else load(Z[k]) if s=='combined-512' else load(V[k])
-    if s=='xivision-repaired': im=repair(im,g)
     im.save(f"src/{e['map']}.png"); g.save(f"game/{e['map']}.png")
 def build(a):
     org,big,m,dst=a; b=open(org,'rb').read(); im=Image.open(big).convert('RGB'); s=Image.open(f'src/{m}.png').convert('RGB')

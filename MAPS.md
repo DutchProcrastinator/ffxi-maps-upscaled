@@ -20,18 +20,18 @@ Made by `maplist.py`; don't edit by hand. 372 maps to upscale, 9 sharp ones to i
 
 | Map | Id | Area | Source |
 |---|---|---|---|
-| rom_17_111 | m_166_00 | Ranguemont Pass | xivision-repaired |
-| rom_17_117 | m_169_01 | Toraimarai Canal | xivision-repaired |
-| rom_18_20 | m_193_15 | Ordelle's Caves | xivision-repaired |
-| rom_18_21 | m_193_01 | Ordelle's Caves | xivision-repaired |
-| rom_18_22 | m_193_02 | Ordelle's Caves | xivision-repaired |
-| rom_18_37 | m_204_01 | Fei'Yin | xivision-repaired |
-| rom_18_38 | m_204_15 | Fei'Yin | xivision-repaired |
-| rom_18_48 | m_169_02 | Toraimarai Canal | xivision-repaired |
-| rom_18_50 | m_194_05 | Outer Horutoto Ruins | xivision-repaired |
-| rom_18_114 | m_193_14 | Ordelle's Caves | xivision-repaired |
-| rom_18_115 | m_194_14 | Outer Horutoto Ruins | xivision-repaired |
-| rom_18_121 | m_204_14 | Fei'Yin | xivision-repaired |
+| rom_17_111 | m_166_00 | Ranguemont Pass | xivision |
+| rom_17_117 | m_169_01 | Toraimarai Canal | xivision |
+| rom_18_20 | m_193_15 | Ordelle's Caves | xivision |
+| rom_18_21 | m_193_01 | Ordelle's Caves | xivision |
+| rom_18_22 | m_193_02 | Ordelle's Caves | xivision |
+| rom_18_37 | m_204_01 | Fei'Yin | xivision |
+| rom_18_38 | m_204_15 | Fei'Yin | xivision |
+| rom_18_48 | m_169_02 | Toraimarai Canal | xivision |
+| rom_18_50 | m_194_05 | Outer Horutoto Ruins | xivision |
+| rom_18_114 | m_193_14 | Ordelle's Caves | xivision |
+| rom_18_115 | m_194_14 | Outer Horutoto Ruins | xivision |
+| rom_18_121 | m_204_14 | Fei'Yin | xivision |
 | rom_258_126 | m_253_00 | Abyssea - Uleguerand | combined-512 |
 | rom_258_127 | m_254_00 | Abyssea - Grauberg | combined-512 |
 | rom_282_121 | m_113_00 | Cape Teriggan | xivision |
