@@ -6,7 +6,7 @@ AI-upscaled maps for Final Fantasy XI that aren't included in Remapster.
 
 [XIVision](https://github.com/Mr-Sithel/XIVision) has labeled maps of 512x512 pixels. Remapster has sharp maps of 2048x2048, but not for every area. This project enlarges the maps that Remapster lacks to 2048x2048, for use as an overlay in Windower's XIPivot add-on: 171 labeled maps, and 201 of the game's own maps that have no labeled version. The full list is in [MAPS.md](MAPS.md).
 
-**Status:** all 372 maps are upscaled and compared with the originals, and released together with 9 maps that were already sharp. Only North Gustaberg [S] was tried in-game so far: its size is right; its redrawn labels are not confirmed in-game yet. The other maps are being checked while playing. Problems found while playing can be reported as an [issue](https://github.com/DutchProcrastinator/ffxi-maps-upscaled/issues).
+**Status:** all 372 maps are upscaled and compared with the originals, and released together with 9 maps that were already sharp. Only North Gustaberg [S] was tried in-game so far: its size is right and its redrawn labels show up well. At its exit to Bastok Markets [S] your marker is outside the drawn land; that is in the game's own map too. The other maps are being checked while playing. Problems found while playing can be reported as an [issue](https://github.com/DutchProcrastinator/ffxi-maps-upscaled/issues).
 
 This is a separate map mod, not a part of XIVision or another map pack. Many of the maps build on the labeled maps that XIVision collected from the community.
 
