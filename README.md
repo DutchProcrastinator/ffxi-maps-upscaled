@@ -4,7 +4,7 @@ The goal: AI-upscaled maps for Final Fantasy XI that aren't included in Remapste
 
 [XIVision](https://github.com/Mr-Sithel/XIVision) has labeled maps of 512x512 pixels. Remapster has sharp maps of 2048x2048, but not for every area. This project enlarges the maps that Remapster lacks to 2048x2048, for use as an overlay in Windower's XIPivot add-on: 171 labeled maps, and 201 of the game's own maps that have no labeled version. The full list is in [MAPS.md](MAPS.md).
 
-**Status: work in progress.** The tools for the whole list are ready. All 201 of the game's own maps and 3 of the 171 labeled maps are upscaled and installed, but not checked in-game yet. North Gustaberg [S] was tried in-game: its size is right; its redrawn labels are not confirmed in-game yet.
+**Status: work in progress.** The tools for the whole list are ready. All 372 maps are upscaled and compared with the originals. 204 of them are installed; none of those are checked in-game yet. North Gustaberg [S] was tried in-game: its size is right; its redrawn labels are not confirmed in-game yet.
 
 The finished maps are meant to be released as a separate map mod, also called `ffxi-maps-upscaled`, not as part of XIVision or another map pack. Many of them build on the labeled maps that XIVision collected from the community.
 

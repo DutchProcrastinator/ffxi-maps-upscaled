@@ -1,5 +1,6 @@
 # DECISIONS.md — Architecture Decision Log
 
+- [2026-12-27] An icon is only pasted from the sheet where it matches the original about as well as the plain upscale does; elsewhere the plain upscale's own icon stays — pasting gave wrong shapes (green dots without their black ring, squares for dots) and erased walls around icons.
 - [2026-12-27] The mod is called `ffxi-maps-upscaled`, like the repository — set by the owner. The local test overlay was renamed from `XIVision-HD` to match.
 - [2026-12-27] The 9 sharp maps from XICombinedMaps go into the released mod, unchanged and with credit — set by the owner. The credit line on the maps names the makers: Remapster (6) and Moops Remapster Labeled (3).
 - [2026-12-27] The maps will be distributed as a separate map mod of the owner's own, not as part of XIVision or another pack — set by the owner.

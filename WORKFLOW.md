@@ -50,6 +50,9 @@ About 42 seconds of computing, of which 34 on the two upscales. Checking and cor
 6. `labels.py draw`: draw the labels at full size (`out/labeled/`). Arrows, lines, crosses and the border come from the plain upscale, because smoothing damages them.
 7. `pasteicons.py paste`: paste the upscaled icons (`done/`).
 
+### Black turned white
+`rom_17_111` came out with a white edge where the original is black: the `wavelet` color correction failed on its plain upscale. That one was made with `adain` (`seedvr2.py IN OUT adain`), which is right. No other map has this. After redoing that map, look at its edge.
+
 ### Colored specks
 Fourteen low-color maps (`MAPS` in `specks.py`) have colored specks from palette dithering. `run.py` smooths these with `specks.py` first (`smooth/`) and upscales that. The colors are averaged (blur of 3 pixels), the brightness is only half smoothed. Tried and dropped: a median filter on the colors (leaves blobs), brightness untouched (dotted lines, light dots) and brightness fully smoothed (soft lines).
 Known flaws: some thin lines still look dotted when enlarged, there are small light dots in places, and the Sky chart keeps faint green patches.
@@ -98,6 +101,8 @@ A labeled map without `labels/$M.json` only gets its plain upscale, not a result
 - Circled numbers (as in "Yhoator Jungle ②") are not in Tahoma: write the text without the number and leave that to the plain upscale. The same goes for the bold P in "Drop P" and "Land P".
 
 ## Icons
+- After detection, compare each icon in `done/` with `src/` and with the plain upscale (mean difference in its box, plus 2 pixels). If the result is 4 or more levels worse than the plain upscale, take the icon out of `placed/`. On 2026-12-27 this removed 191 icons from 65 maps. Always taken out: `dot-lime`, `square-glow`, `ring-white`, `ring-gray`, `cross-gate`, `square-gray-blue`, and `door-brown-h` (found inside text on Arrapago Remnants). Circled numbers stay, because the plain upscale garbles some.
+- `run.py` does not notice a changed `placed/` file: name the map and remove it from `done/` first.
 - `"$PY" -B iconsheet.py icons/clusters.json` makes `icons/icons.png` (560x600, 184 icons at original size, cells of 40 pixels, paper color RGB 222,196,136), `icons/icons.json` (cell, box, source map and source box) and `icons/preview.png` (with names). It needs all maps in `in-all/`.
 - `icons/icons-upscaled.jpeg`: the owner's upscaled sheet, 1920x2056 (3.43x; 4x would be 2240x2400). Measured against the original: 183 of 184 icons are within 1 original pixel (up to 4 pixels on the finished map), 135 within half a pixel. Paste each icon by its own measured center, not by the cell position. `square-gray-blue` is off by 1.3.
 - Upscaled badly, by eye: `red-1` (spikes), the soft rings and `dot-orange-outlined` (ragged edges), `gem-start` and `gem-nm` (still pixels), `cross-gate`, `triangle-yellow`, `door-orange-v` and `crystal-purple` (leftovers beside the icon).
