@@ -3,6 +3,7 @@
 **Goal:** sharp 2048x2048 versions of every map that Remapster lacks, released as a separate map mod called `ffxi-maps-upscaled`.
 
 ## Completed (2026-12-27)
+- Rebuilt the 35 [S] maps that share a drawing with a present-day map on Remapster's version (`pairs.py`, `paper.py`, `remapster.py`, `remapster.json`). Left as is: Grauberg [S] and Fort Karugo-Narugo [S], which have no such map.
 - Added before/after images to `README.md`, made by `compare.py` in `docs/images/` (the only game images allowed in Git).
 - Investigated a report that North Gustaberg [S] (`rom_285_40`) is off at the Bastok Markets [S] exit. Not caused by upscaling; the owner chose to leave it as is. Only docs changed: `HANDOFF.md`, `DECISIONS.md`, `TASKS.md`, `README.md`.
 - Earlier that day: all 381 maps (372 upscaled, 9 sharp) installed in the overlay and released as v1.0.0 (zip, `INSTALL.md`, credits; local copy in `dat/release-v1.0.0/`).
@@ -23,7 +24,7 @@
 ## Next step
 Fix maps the owner reports while playing, then make a new release. Files: `WORKFLOW.md` (Steps, Release), and `labels/<map>.json` and `placed/<map>.json` of the map.
 
-**Waiting for the owner:** use Remapster's drawings for the 35 [S] maps that have the same drawing (not Grauberg [S] and Fort Karugo-Narugo [S] (2))? Test on Windurst Waters [S]: `review/remapster-base/side-by-side.png`, made by `test_48.py` there (local only). Remapster's own labels, icons and lines must be erased by hand on each map. It asks for credit and says nothing about changed maps.
+**Waiting for the owner:** install and release the 35 [S] maps rebuilt on Remapster's drawings? See `review/remapster-base/compare-1.jpg` to `compare-9.jpg` (original above, new below; local only) and the full maps in `new/` there. Remapster asks for credit and says nothing about changed maps. To install: `maps.py build DRIVE_C review/remapster-base/new <temporary folder>`, then rename into place. Before a release: change the credits in `README.md`, the example images of Windurst Waters [S], North Gustaberg [S] and Sauromugue Champaign [S], and the version.
 
 ## Working notes
 - `DRIVE_C`: its path is in the docs of `../ffxi-on-linux` (search for `drive_c`); don't search the home folder.

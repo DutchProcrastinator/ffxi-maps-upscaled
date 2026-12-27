@@ -16,6 +16,19 @@ How a map goes from 512x512 to 2048x2048, and what was learned on the way. Run e
 6. `"$PY" -B maps.py build DRIVE_C done <temporary folder>`: PNGs to DATs. `maps.py ready COMBINED <temporary folder>` adds the 9 maps that are already sharp.
 7. Rename each DAT into place in XIPivot's `data/DATs/ffxi-maps-upscaled`, listed in `data/settings.xml` (before `XIVision`, if that is active). This is safe while the game runs; reopen the map to see it. Not tested: whether a running game picks up files that are new in the overlay, or needs a restart first.
 
+### [S] maps on Remapster's drawing
+35 of the [S] maps have the same drawing as a present-day map that Remapster has. They are rebuilt on it, instead of on the upscale:
+1. `"$PY" -B pairs.py DRIVE_C`: find the present-day map of each [S] map (by comparing the game's own versions) and write Remapster's version to `review/remapster-base/remap/`.
+2. `"$PY" -B paper.py DRIVE_C`: Remapster's empty paper, from what all its maps have in common.
+3. `"$PY" -B remapster.py build [map number...]`: erase the present-day labels and icons, put XIVision's labels, icons and lines on top, and add the [S] title. Results in `review/remapster-base/new/`. All maps: about 25 seconds.
+
+- What to erase, move or draw again is in `remapster.json`, by hand; the keys are explained at the top of `remapster.py`. `remapster.py view` shows the numbered parts and coordinates.
+- Windurst Waters [S] (`rom_285_48`) is not in it: that is the first test, made by a script that is only local.
+- Under an icon the ground is filled in and the hidden lines are drawn by hand after the [S] original, so those bits are approximate.
+- Extra rooms that the [S] original lacks are removed; Remapster's extra terrain detail stays. Title, compass and brown place names mostly keep Remapster's position.
+- Remapster's transparency goes from 0 to 128, not 255. The color outside the paper is arbitrary, so it is made black.
+- 16 of XIVision's maps are 1 original pixel too high; here that is corrected.
+
 ### Release
 Copy the overlay's `ROM` folder to `dat/release-<version>/ffxi-maps-upscaled/`, with `README.txt` made from `INSTALL.md` and the credits in `README.md`. Pack it with `7z a -tzip -mx=5 -mmt=on` (11 seconds, 576 MB; `zip -9` takes far longer), change the version in `INSTALL.md`, and add the zip to a GitHub release.
 
