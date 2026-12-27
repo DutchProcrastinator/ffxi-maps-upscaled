@@ -2,7 +2,7 @@
 labels.py clean IN.png FITTED.json CLEAN.png        erase the labels and smooth the palette dithering
 labels.py draw UPSCALED.png FITTED.json OUT.png IN.png PLAIN.png   draw the labels at full size; icons come from
                                                     PLAIN.png, the upscale of the untouched IN.png
-LABELS.json: [style, text, x0, y0, x1, y1] per label, in pixels of the original (box around the ink)."""
+LABELS.json: [style, text, x0, y0, x1, y1] per label, in pixels of the original (box around the ink); optionally the color as a seventh item, for damaged maps."""
 import os,sys,json,glob,subprocess
 from concurrent.futures import ProcessPoolExecutor
 import numpy as np
@@ -64,7 +64,9 @@ def fit1(job):
     return dict(style=style,text=text,font=f,track=tr,box=[round(float(v),2) for v in b],color=[round(v) for v in col],match=round(1-e,3))
 def fit(img,labels):
     a=np.asarray(img.convert('RGB'),np.float32)
-    with ProcessPoolExecutor(6) as ex: res=list(ex.map(fit1,[(a,l) for l in labels]))
+    with ProcessPoolExecutor(6) as ex: res=list(ex.map(fit1,[(a,l[:6]) for l in labels]))
+    for r,l in zip(res,labels):
+        if len(l)>6: r['color']=l[6]
     for l in res: print(l['match'],l['text'],l['font'].split('/')[-1],l['track'],l['box'],l['color'])
     return res
 def clean(img,labels):
@@ -87,7 +89,7 @@ def clean(img,labels):
             line=np.median((S[:,c]-(S[:,c-3]+S[:,c-2]+S[:,c+2]+S[:,c+3])/4)[~seg])
             lab,n=N.label(seg)
             for i in range(1,n+1):
-                r=np.flatnonzero(lab==i); lo,hi=max(r[0]-14,0),r[-1]+15; rows=[q for q in range(lo,hi) if not M[q,c-3:c+4].any()]
+                r=np.flatnonzero(lab==i); lo,hi=max(r[0]-14,0),r[-1]+15; rows=[q for q in range(lo,min(hi,len(M))) if not M[q,c-3:c+4].any()]
                 if len(rows)<8: continue
                 side=(R[rows,c-3]+R[rows,c-2]+R[rows,c+2]+R[rows,c+3])/4; dd=R[rows,c]-side
                 ok=dd.sum(-1)>line*2.5-40; dd=dd[ok]          # much darker than the grid line: an arrow or label line on top of it

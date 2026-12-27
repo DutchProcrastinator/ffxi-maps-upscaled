@@ -10,7 +10,7 @@ How a map goes from 512x512 to 2048x2048, and what was learned on the way. Run e
 ## Steps
 1. `"$PY" -B maplist.py DRIVE_C COMBINED`: write the list, `maps.json` and `MAPS.md`. Only needed again when a map pack or the game changes.
 2. `"$PY" -B maps.py extract DRIVE_C COMBINED`: every source map to `src/`, the game's version to `game/`.
-3. `"$PY" -B detect.py`: find XIVision's labels and icons. Look at `review/$M.png`, fill in the texts from `review/$M.json`, and save the result as `labels/$M.json` and `placed/$M.json` (formats below).
+3. `"$PY" -B detect.py`: find XIVision's labels and icons. Look at `review/$M.png` and type the texts into a list; `"$PY" -B locate.py LIST` finds them on the maps and writes `labels/$M.json` and `placed/$M.json` (formats below).
 4. `./comfy.sh`: start ComfyUI. Leave it running in its own terminal; stop it with Ctrl+C.
 5. `"$PY" -B run.py`: do everything that can be done, into `done/`. `run.py plan` shows the progress; `run.py --limit 10` or `run.py $M` does a part. It can be stopped and started again.
 6. `"$PY" -B maps.py build DRIVE_C done <temporary folder>`: PNGs to DATs. `maps.py ready COMBINED <temporary folder>` adds the 9 maps that are already sharp.
@@ -54,7 +54,7 @@ About 42 seconds of computing, of which 34 on the two upscales. Checking and cor
 Fourteen low-color maps (`MAPS` in `specks.py`) have colored specks from palette dithering. `run.py` smooths these with `specks.py` first (`smooth/`) and upscales that. The colors are averaged (blur of 3 pixels), the brightness is only half smoothed. Tried and dropped: a median filter on the colors (leaves blobs), brightness untouched (dotted lines, light dots) and brightness fully smoothed (soft lines).
 Known flaws: some thin lines still look dotted when enlarged, there are small light dots in places, and the Sky chart keeps faint green patches.
 
-A labeled map without `labels/$M.json` only gets its plain upscale, not a result. The game's own maps are finished after the plain upscale.
+A labeled map without `labels/$M.json` only gets its plain upscale, not a result. The game's own maps, and the 20 of XIVision's that equal them, are finished after the plain upscale.
 
 ## Sources
 - The game's file tables (`VTABLE`, `FTABLE`) decide which DATs are in use. The packs' `ROM2` to `ROM5` maps are old copies: the game has the same map ids under `ROM/` and no longer uses the old paths.
@@ -68,8 +68,15 @@ A labeled map without `labels/$M.json` only gets its plain upscale, not a result
 - Checked against the hand-placed North Gustaberg [S]: 8 of its 13 icons found, each within 1.5 pixels. Missed: icons touching a line or the coast, the X marks and the emblem. Look-alikes can get a wrong name (`tiny-blue` for `quest-blue`), and paper cracks can show up as an icon.
 - It only finds what XIVision added. The game's own brown names and titles must be added by hand.
 
+## Finding typed texts (`locate.py`)
+- The list's format is at the top of `locate.py`. It searches each text over the whole map, about 1 second per map, so no positions need measuring. It also finds the game's brown names.
+- It overwrites `labels/` and `placed/` of the maps in the list: corrections made by hand (colors, removed labels) are lost. Give map names to redo only those, and never the same map in two runs at once.
+- Names that differ in one or two characters (Banishing Gate #1, #2, #3) score the same everywhere and can end up in each other's place. It swaps them if that scores better and prints `check by eye`; give them a position with `@x,y` if they are wrong.
+- Always compare a preview with the original: a wrong place can still score 0.6 to 0.8.
+
 ## Labels
-- `labels/<map>.json`: a list of `[style, text, x0, y0, x1, y1]`, in pixels of the original, box around the ink. Styles: `sans`, `bold`, `serif`, `italic`.
+- `labels/<map>.json`: a list of `[style, text, x0, y0, x1, y1]`, in pixels of the original, box around the ink. Styles: `sans`, `bold`, `serif`, `italic`. An optional seventh item `[r, g, b]` sets the color, for the damaged maps where it can't be measured.
+- Texts guessed from damaged pixels: "Full Moon Fountain" and "??? for BLM AF 6" on `rom_17_117`.
 - XIVision's own labels are Tahoma, 10 pixels. The game's old-style names are close to P052, not identical.
 - `EDGE` in `labels.py` must stay above the coastlines' contrast. Smoothing only away from edges gives whiskers along the coast.
 - Tested on North Gustaberg [S] and Fei'Yin (`rom_18_37`) only; Fei'Yin's bold labels are a slightly different font than the original's. Other maps may need a different `EDGE`, font size or `FRAME` (border width).
