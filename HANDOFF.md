@@ -2,6 +2,15 @@
 
 **Goal:** sharp 2048x2048 versions of every map that Remapster lacks, released as a separate map mod called `ffxi-maps-upscaled`, not part of XIVision or another pack.
 
+## Resume here
+Written 2026-12-27, after a test and a bug found by it.
+
+**Reader bug, fixed in `ffximap.py`:** palette maps were read 4 bytes too early. Colors came from the neighboring palette entry (the "damaged" maps and most of the "colored specks") and the drawing sat 4 of 512 pixels too far right. 37 finished maps were made from wrong images and must be redone (list in `TASKS.md`); 27 of them are installed. The code fix is checked by eye and by numbers; no map has been redone.
+
+**Test, waiting for the owner's verdict:** Windurst Waters [S] (`rom_285_48`) on Remapster's drawing, with the [S] map's labels and icon: `review/remapster-base/side-by-side.png`, made by `test_48.py` in the same folder (local only). 35 of the 38 [S] maps have a present-day Remapster map with the same drawing (match 0.94 or higher); not Grauberg [S] and Fort Karugo-Narugo [S] (2). Remapster's own labels, icons and label lines have to be erased by hand-written areas on each map.
+
+**Open questions:** use Remapster's drawings for the 35 maps? Its terms were not checked, and the mod is to be released. Redo the 37 maps? Install the 168? Don't install before a yes; 10 of the 168 are among the 37.
+
 ## Current state (2026-12-27)
 - All 372 maps are in `done/`. The last 145 were compared with the originals: by numbers for every map, icon and label, and by eye for the worst ones and in an overview.
 - Icons on 65 maps were corrected and those maps upscaled again (`WORKFLOW.md`, Icons). `rom_17_111` has a plain upscale made with `adain` (`WORKFLOW.md`, Black turned white).

@@ -117,6 +117,7 @@ A labeled map without `labels/$M.json` only gets its plain upscale, not a result
 - Many markers are only 3 to 8 pixels wide.
 
 ## Map files
+- In a palette map, a 4-byte field (always 10) comes before the palette. Until 2026-12-27 `ffximap.py` missed it, which gave wrong colors and a shift of 4 pixels. The parts here about colored specks and mixed-up colors describe results of that bug.
 - `ffximap.py` reads 8-bit palette and DXT3 maps and writes DXT3. `ROM/242/60` to `62.DAT` are unsupported; they are not among the 180.
 - The record after the image also stores the size. Left at 512x512, the game draws the map 4x too large. `encode()` changes it; apart from the image, the output equals Remapster's byte for byte (checked on `ROM/282/123.DAT`).
 

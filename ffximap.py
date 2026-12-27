@@ -12,6 +12,7 @@ def decode(b):
         size,=struct.unpack_from('<I',b,o+4)
         dds=struct.pack('<4s7I44x',b'DDS ',124,0x81007,h,w,size,0,0)+struct.pack('<2I4s5I',32,4,b'DXT3',0,0,0,0,0)+struct.pack('<5I',0x1000,0,0,0,0)
         return Image.open(io.BytesIO(dds+b[o+12:o+12+size])).convert('RGBA'),'dxt3'
+    o+=4      # a 4-byte field (always 10) comes before the palette
     im=Image.frombytes('P',(w,h),b[o+1024:o+1024+w*h])
     im.putpalette(b''.join(bytes((b[j+2],b[j+1],b[j],b[j+3])) for j in range(o,o+1024,4)),'RGBA')
     return im.convert('RGBA').transpose(Image.FLIP_TOP_BOTTOM),'pal8'

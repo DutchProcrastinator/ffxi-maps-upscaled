@@ -9,7 +9,9 @@
 3. Before the release as a separate map mod: make sure the 5 rejected test maps are replaced (they are among the 168) and ship the credits from `README.md` with it. The 9 sharp maps go in, with credit. No permission was found for the borrowed maps: XICombinedMaps has no license either, and XIVision's repository has no license and credits unnamed community authors.
 
 ## Active Bugs / Blockers
-- None known.
+- 37 maps in `done/` were made from palette maps that `ffximap.py` read wrongly (fixed 2026-12-27; the maps are not redone). Extract, check label positions and upscale again:
+  - 25 of the game's own maps, all installed: `rom_17_107` to `110`, `rom_18_39`, `40`, `53` to `57`, `68`, `74`, `79`, `89` to `97`, `123`, `124`. Check whether `specks.py` is still needed.
+  - 12 labeled maps, 2 installed: `rom_17_111`, `117`, `rom_18_20`, `21`, `22`, `37`, `38`, `48`, `50`, `114`, `115`, `121`. `repair()` in `maps.py` and `BASE` in `maplist.py` are probably no longer needed; `labels/` and `placed/` were located on wrong images.
 
 ## Recently Completed
 - [2026-12-27] Upscaled the last 168 labeled maps and corrected icons on 65 of them. Not installed, not seen in-game.
