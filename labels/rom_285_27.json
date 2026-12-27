@@ -1,3 +1,17 @@
 [
-["serif", "SILVER SEA REMNANTS", 175, 60, 341, 69]
+["serif", "SILVER SEA REMNANTS", 175, 60, 341, 69],
+["arial8", "Teleport to 2F", 77.6, 125.6, 126.5, 133.4, [4, 1, 1]],
+["arial8", "Fomor (random cell types)", 77.6, 150.6, 170.3, 158.4, [4, 1, 1]],
+["arial8", "START", 244.6, 176.8, 270.0, 182.9, [4, 1, 1]],
+["arial8", "6 fomor always link; defeat all to", 123.3, 348.6, 236.8, 356.4, [4, 1, 1]],
+["arial8", "pop Hammerblow Majanun NM", 123.3, 357.5, 232.9, 365.4, [4, 1, 1]],
+["arial8", "8 fomor will link like normal Fomor", 290.0, 348.6, 410.9, 354.9, [4, 1, 1]],
+["arial8", "2x Hume MNK", 290.3, 357.7, 342.3, 363.8, [4, 1, 1]],
+["arial8", "(Weapon x3, STR x2 & Magic x3, Feet x2)", 290.3, 367.8, 439.5, 375.6, [4, 1, 1]],
+["arial8", "2x Elvaan COR", 290.3, 377.7, 345.1, 384.0, [4, 1, 1]],
+["arial8", "(Ability x3, Feet x2 & HP x3, MND x3)", 290.3, 386.6, 423.0, 394.5, [4, 1, 1]],
+["arial8", "2x Hume RNG", 290.3, 396.7, 341.8, 402.8, [4, 1, 1]],
+["arial8", "(SJ x3, Head/Neck x2 & VIT x3, Ring/Earring x2)", 290.3, 405.8, 462.2, 413.7, [4, 1, 1]],
+["arial8", "2x Mithra RDM", 290.3, 415.7, 343.1, 422.0, [4, 1, 1]],
+["arial8", "(Ranged x3, Waist x2 & Body x3, MP x2)", 290.3, 425.6, 434.3, 433.5, [4, 1, 1]]
 ]

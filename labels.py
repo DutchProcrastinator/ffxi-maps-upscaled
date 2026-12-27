@@ -10,12 +10,15 @@ from PIL import Image,ImageDraw,ImageFont
 from scipy import ndimage as N, optimize as O
 def fonts(style):
     if style in('sans','bold'): return ['/usr/share/wine/fonts/tahoma.ttf']      # XIVision's own labels: Tahoma, 10 pixels
+    if style in ARIAL: return fc('Liberation Sans:style='+ARIAL[style][1])       # Arial's metrics; Remnants maps and Windurst Waters [S]
     return fc('P052:style=Italic') if style=='italic' else fc('P052:style=Regular')
 SANS=10
+ARIAL=dict(arial5b=(5.35,'Bold'),arial7=(6.75,'Regular'),arial7b=(6.75,'Bold'),arial8=(8,'Regular'),arial8i=(8,'Italic'))      # style: size in pixels, variant
+PX=dict(sans=SANS,bold=SANS,**{k:v[0] for k,v in ARIAL.items()})       # styles of a fixed size
 FRAME=16      # width of the border with the grid letters, also taken from the plain upscale
 EDGE=float(os.environ.get('EDGE',32))
 def fc(*p): return list(dict.fromkeys(subprocess.check_output(['fc-match','-f','%{file}|%{index}',x],text=True) for x in p))
-WEIGHT=dict(sans=3,bold=5,serif=2,italic=2)     # stroke added around the letters, at 160 pixels: the original's are heavier
+WEIGHT=dict(sans=3,bold=5,serif=2,italic=2,**{k:4 for k in ARIAL})     # stroke added around the letters, at 160 pixels: the original's are heavier
 def ink(font,text,track,stroke=0,size=160):
     """Glyph coverage cropped to the ink, `track` is extra letter spacing in units of the font size."""
     p,_,i=font.partition('|'); f=ImageFont.truetype(p,size,index=int(i or 0)&0xffff)
@@ -35,30 +38,30 @@ def place(g,box,shape,s=1):
     t=g2.transform((W*ss,H*ss),Image.AFFINE,(a,0,-(x0-X0)*ss*a,0,b,-(y0-Y0)*ss*b),Image.BILINEAR)
     out=np.zeros((h,w),np.float32); out[Y0:Y0+H,X0:X0+W]=np.asarray(t.reduce(ss),np.float32)/255
     return out
-def natural(g,x,y): return (x,y,x+g.width*SANS/160,y+g.height*SANS/160)
+def natural(g,x,y,px=SANS): return (x,y,x+g.width*px/160,y+g.height*px/160)
 def fit1(job):
     a,(style,text,*box)=job; x0,y0,x1,y1=box
     sl=np.s_[max(int(y0)-4,0):int(y1)+5,max(int(x0)-4,0):int(x1)+5]; ox,oy=sl[1].start,sl[0].start; c=a[sl]
     bg=np.stack([N.gaussian_filter(N.percentile_filter(c[...,i],70,9),2) for i in range(3)],-1); d=bg-c; tgt=d.sum(-1); best=None
-    if style in('sans','bold') and np.median(c[tgt>np.percentile(tgt,90)],0)[0]>200: tgt=d[...,1]+d[...,2]      # red label
-    tt=tgt-tgt.mean(); sans=style in('sans','bold')
+    if style in PX and np.median(c[tgt>np.percentile(tgt,90)],0)[0]>200: tgt=d[...,1]+d[...,2]      # red label
+    tt=tgt-tgt.mean(); sans=style in PX; fine=1000 if style in ARIAL else 100      # long lines need finer spacing
     for f in fonts(style):
         cache={}
         def glyph(tr):
-            tr=round(tr*100)/100
+            tr=round(tr*fine)/fine
             if tr not in cache: cache[tr]=ink(f,text,tr,WEIGHT[style])
             return cache[tr]
         def cost(p):
             if abs(p[-1])>.3: return 1
-            g=glyph(p[-1]); b=natural(g,*p[:2]) if sans else p[:4]
+            g=glyph(p[-1]); b=natural(g,*p[:2],PX[style]) if sans else p[:4]
             if b[2]-b[0]<5 or b[3]-b[1]<3: return 1
             m=N.gaussian_filter(place(g,(b[0]-ox,b[1]-oy,b[2]-ox,b[3]-oy),tgt.shape),.35); mm=m-m.mean()
             return 1-(mm*tt).sum()/np.sqrt((mm**2).sum()*(tt**2).sum()+1e-9)
-        for tr in((.0,.05,.1) if sans else (-.02,.04)):
-            p0=np.array([x0,y0,tr] if sans else [*box,tr]); step=[1.2]*(len(p0)-1)+[.04]
+        for tr in((.0,) if style in ARIAL else (.0,.05,.1) if sans else (-.02,.04)):
+            p0=np.array([x0,y0,tr] if sans else [*box,tr]); step=[1.2]*(len(p0)-1)+[.005 if style in ARIAL else .04]
             r=O.minimize(cost,p0,method='Nelder-Mead',options=dict(initial_simplex=np.vstack([p0,p0+np.diag(step)]),maxiter=200,xatol=.02,fatol=1e-4))
             if best is None or r.fun<best[0]: best=(r.fun,f,r.x)
-    e,f,p=best; tr=round(p[-1]*100)/100; g=ink(f,text,tr,WEIGHT[style]); b=natural(g,*p[:2]) if sans else p[:4]
+    e,f,p=best; tr=round(p[-1]*fine)/fine; g=ink(f,text,tr,WEIGHT[style]); b=natural(g,*p[:2],PX[style]) if sans else p[:4]
     m=place(g,(b[0]-ox,b[1]-oy,b[2]-ox,b[3]-oy),tgt.shape); core=m>.3
     dark=core&(tgt>=np.percentile(tgt[core],94 if sans else 80)); col=np.median(c[dark],0)      # the letters' most solid pixels
     return dict(style=style,text=text,font=f,track=tr,box=[round(float(v),2) for v in b],color=[round(v) for v in col],match=round(1-e,3))

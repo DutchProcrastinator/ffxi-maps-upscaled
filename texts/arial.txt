@@ -1,0 +1,455 @@
+# rom_285_15
+@ 51 117 arial7
+Area Notes
+<n>- Archaic Rampart spawns after defeating a random Lamia or Merrow on this floor.
+<n>- Archaic Rampart summons Sabotender Maestro.
+@ 67 181 arial7
+Northwest Quadrant
+Lamia Graverobber (BLM) -<g> Praecipitatio Cell, Spissatus Cell
+Lamia Dartist (RNG) -<g> Opacus Cell, Undulatus Cell
+Qutrub (DRK) -<g> Incus Cell, Castellanus Cell
+@ 276 181 arial7
+Northeast Quadrant
+Merrow Chantress (BRD) -<g> Praecipitatio Cell, Undulatus Cell
+Reserve Drauger (DRG, THF) -<g> Humilus Cell, Cirrocumulus Cell,
+<g>Pannus Cell, Nimbus Cell, Velum Cell
+Gespent (BLM) -<g> Virga Cell, Congestus Cell, Velum Cell
+@ 23 245 arial7
+Archaic Rampart -<g> Humilus Cell, Spissatus Cell,
+<g>Radiatus Cell
+Sabotender Maestro -<g> Pannus Cell, Nimbus Cell,
+<g>Mediocris Cell, Radiatus Cell
+@ 346 245 arial7
+Reserve Drauger
+Qutrub
+Gespent
+Lamia / Merrow
+Archaic Rampart
+@ 67 340 arial7
+Southwest Quadrant
+Lamia Dancer (SMN) -<g> Praecipitatio Cell, Spissatus Cell
+Lamia Fatedealer (COR) -<g> Opacus Cell, Undulatus Cell
+Qutrub (BLM) -<g> Incus Cell, Castellanus Cell
+@ 276 340 arial7
+Southeast Quadrant
+Merrow Shadowdancer (RDM) -<g> Praecipitatio Cell, Spissatus Cell
+Merrow Icedancer (COR) -<g> Opacus Cell, Undulatus Cell
+Merrow Kabukidancer (SAM) -<g> Opacus Cell, Spissatus Cell
+Reserve Drauger (BLM, DRK) -<g> Humilus Cell, Cirrocumulus Cell,
+<g>Pannus Cell, Nimbus Cell, Velum Cell
+@ 172 227 arial5b
+RNG
+@ 229 225 arial5b
+RNG
+@ 245 214 arial5b
+BRD
+@ 172 261 arial5b
+BLM
+@ 204 263 arial5b
+BLM
+@ 240 263 arial5b
+BRD
+@ 284 267 arial5b
+BRD
+@ 172 291 arial5b
+COR
+@ 261 282 arial5b
+RDM
+@ 297 292 arial5b
+SAM
+@ 229 305 arial5b
+SMN
+@ 229 317 arial5b
+COR
+@ 172 325 arial5b
+SMN
+@ 242 329 arial5b
+RDM
+@ 267 327 arial5b
+COR
+# rom_285_16
+@ 51 117 arial7
+Area Notes
+<n>- All doors are sealed except the one used to get into the middle area.
+<n>- Qiqirn Astrologer spawns on a random side of the teleporter, in the long
+<n>hallway, once the door inwards is opened.
+@ 83 172 arial7
+Northwest Quadrant
+Lamia Graverobber (BLM) -<g> Praecipitatio Cell, Spissatus Cell
+Lamia Dartist (RNG) -<g> Opacus Cell, Undulatus Cell
+Qutrub (DRK) -<g> Incus Cell, Castellanus Cell
+@ 277 172 arial7
+Northeast Quadrant
+Merrow Chantress (BRD) -<g> Praecipitatio Cell, Undulatus Cell
+Reserve Drauger (DRG, THF) -<g> Humilus Cell, Cirrocumulus Cell,
+<g>Pannus Cell, Nimbus Cell, Velum Cell
+Gespent (BLM) -<g> Virga Cell, Congestus Cell, Velum Cell
+@ 23 209 arial7
+Qiqirn Astrologer (BLM) -<g> Praecipitatio Cell, Stratus Cell,
+<g>Velum Cell<r> (Steal: Duplicatus Cell)
+- Strategy -
+Qiqirn Astrologer will cast strong BLM spells which are hard
+to interrupt.  Between spells, he will run towards the
+teleporter, melee a couple hits, and then cast again.  After
+reaching the teleporter,<r> he will eventually cast Warp<k>, or first
+return to his original spawn point before doing so.  He has
+low HP and is very easy to kill quickly with sufficient
+damage.  1 MNK can usually take it out with Hundred Fists.
+It is reccomended to Steal from it before it Warps or dies.
+<n>Immune to: Stun, Silence
+<n>Resistant to: Sleep, Lullaby, Gravity, Bind
+<u>Treasured drops: Deimos's Cuirass
+@ 346 244 arial7
+Reserve Drauger
+Qutrub
+Gespent
+Lamia / Merrow
+Qiqirn Astrologer
+@ 83 326 arial7
+Southwest Quadrant
+Lamia Dancer (SMN) -<g> Praecipitatio Cell, Spissatus Cell
+Lamia Fatedealer (COR) -<g> Opacus Cell, Undulatus Cell
+Qutrub (BLM) -<g> Incus Cell, Castellanus Cell
+@ 277 326 arial7
+Southeast Quadrant
+Merrow Shadowdancer (RDM) -<g> Praecipitatio Cell, Spissatus Cell
+Merrow Kabukidancer (SAM) -<g> Opacus Cell, Spissatus Cell
+Reserve Drauger (BLM, DRK) -<g> Humilus Cell, Cirrocumulus Cell,
+<g>Pannus Cell, Nimbus Cell, Velum Cell
+@ 218 212 arial5b
+BLM
+@ 217 237 arial5b
+RNG
+@ 267 224 arial5b
+BRD
+@ 299 224 arial5b
+BRD
+@ 201 287 arial5b
+COR
+@ 234 287 arial5b
+SMN
+@ 281 276 arial5b
+SAM
+@ 281 301 arial5b
+RDM
+# rom_285_17
+@ 51 117 arial7
+Area Notes
+<n>- Opposite door is sealed once one is opened.
+<n>- Qiqirn Treasure Hunter spawns in the teleporter room of the door you
+<n>open, and only spawns once it's opened.
+@ 208 156 arial7
+East / North Path
+Merrow Shadowdancer (RDM) -<g> Praecipitatio Cell, Spissatus Cell
+Merrow Kabukidancer (SAM) -<g> Opacus Cell, Spissatus Cell
+Merrow Icedancer (COR) -<g> Opacus Cell, Undulatus Cell
+Merrow Chantress (BRD) -<g> Praecipitatio Cell, Undulatus Cell
+Reserve Drauger (BLM, DRK, DRG, THF) -<g> Humilus Cell, Cirrocumulus Cell, Pannus Cell,
+<g>Nimbus Cell, Velum Cell
+Gespent (BLM) -<g> Virga Cell, Congestus Cell, Velum Cell
+Deviate Bhoot (BLM) -<g> Praecipitatio Cell, Opacus Cell, Congestus Cell
+@ 20 209 arial7
+Qiqirn Treasure Hunter (THF) -<g> Incus Cell, Fractus
+<g>Cell, Nimbus Cell<r> (Steal: Cumulus Cell)
+- Strategy -
+When attacked, Qiqirn Treasure Hunter will immedi-
+ately begin running towards the entrance teleporter
+and back again.  Occasionally, he will stop to attack the
+highest player on the hate list.  After a few moments of
+attacking, he will continue on his path.  This process is
+repeated until he dies or loses aggro.  It is easy to lose
+aggro on this NM because he is constantly running on
+a large path, so DOTs are reccomended.  Weapon
+skills should be used only when he stops to fight.
+<n>Immune to: Stun
+<n>Resistant to: Sleep, Lullaby, Gravity, Bind
+<u>Treasured drops: Macha's Coat
+@ 346 244 arial7
+Reserve Drauger
+Qutrub
+Gespent
+Lamia / Merrow
+Psycheflayer
+Deviate Bhoot
+Qiqirn Treasure Hunter
+@ 208 326 arial7
+West / South Path
+Lamia Dartist (RNG) -<g> Opacus Cell, Undulatus Cell
+Lamia Fatedealer (COR) -<g> Opacus Cell, Undulatus Cell
+Lamia Graverobber (BLM) -<g> Praecipitatio Cell, Spissatus Cell
+Lamia Dancer (SMN) -<g> Praecipitatio Cell, Spissatus Cell
+Qutrub (DRK, BLM) -<g> Incus Cell, Castellanus Cell
+Psycheflayer (BLM) -<g> Praecipitatio Cell, Opacus Cell, Spissatus Cell
+@ 250 230 arial5b
+COR
+@ 265 236 arial5b
+COR
+@ 192 258 arial5b
+RNG
+@ 277 258 arial5b
+BRD
+@ 197 279 arial5b
+COR
+@ 298 276 arial5b
+SAM
+@ 279 289 arial5b
+RDM
+@ 205 311 arial5b
+BLM
+@ 227 318 arial5b
+SMN
+# rom_285_18
+@ 51 117 arial7
+Area Notes
+<n>- Only one path can be taken per trip to Arrapago Remnants.
+<n>- Qiqirn Treasure Hunter spawns in the teleporter room once
+<n>the door is opened.
+<n>- The southern Archaic Rampart on the North path
+<n>can summon Demonic Rose as a Reinforcement.
+@ 208 148 arial7
+North Path
+Deviate Bhoot (BLM) -<g> Praecipitatio Cell, Opacus Cell, Congestus Cell
+Archaic Gear -<g> Duplicatus Cell, Stratus Cell
+Archaic Rampart -<g> Radiatus Cell, Humilus Cell, Spissatus Cell
+Migrant Russula -<g> Castellanus Cell, Spissatus Cell, Pileus Cell
+Demonic Rose -<g> Cumulus Cell, Stratus Cell
+@ 20 182 arial7
+Deviate Bhoot (BLM) -<g> Praecipitatio Cell, Opacus Cell,
+<g>Congestus Cell
+- Strategy -
+The NM Deviate Bhoot is one of the six Deviate Bhoots in the
+Northern-most room on the map.  It does not link with other
+Bhoots, but hits harder and has much more HP.  It uses
+normal Bhoot moves, plus "Perdition", an single target instant
+death TP move, only halted by forms of Stun.
+<u>Treasured drops: Deimos's Mask
+@ 20 257 arial7
+Qiqirn Treasure Hunter (THF) -<g> Incus Cell, Fractus Cell,
+<g>Nimbus Cell<r> (Steal: Cumulus Cell)
+- Strategy -
+When attacked, Qiqirn Treasure Hunter will immediately
+begin running towards the entrance teleporter and back
+again.  Occasionally, he will stop to attack the highest player
+on the hate list.  After a few moments of attacking, he will
+continue on his path.  This process is repeated until he dies
+or loses aggro.  Weapon skills should be used only when he
+stops to fight.
+<n>Immune to: Stun
+<n>Resistant to: Sleep, Lullaby, Gravity, Bind
+<u>Treasured drops: Macha's Coat
+@ 20 365 arial7
+Psycheflayer (BLM) -<g> Praecipitatio Cell, Opacus Cell,
+<g>Spissatus Cell
+- Strategy -
+The NM Psycheflayer is one of the six Psycheflayers in the
+Southern-most room on the map.  It does not link with other
+Psycheflayers, but hits harder and has more HP.  It uses
+normal Soulflayer moves, plus "Reprobation", a large area of
+effect Dispel-all move.  Reprobation's Dispel effect includes
+food effects.
+<u>Treasured drops: Macha's Crown
+@ 346 244 arial7
+Archaic Rampart
+Migrant Russula
+Nipper
+Deviate Bhoot
+Psycheflayer
+Archaic Gear
+Qiqirn Treasure Hunter
+@ 208 326 arial7
+South Path
+Psycheflayer (BLM) -<g> Praecipitatio Cell, Opacus Cell, Spissatus Cell
+Archaic Gear -<g> Duplicatus Cell, Stratus Cell
+Archaic Rampart -<g> Radiatus Cell, Humilus Cell, Spissatus Cell
+Nipper -<g> Fractus Cell, Congestus Cell
+# rom_285_19
+@ 51 117 arial7
+Area Notes
+<n>- Only one path can be taken per trip to Arrapago Remnants.
+<n>- Qiqirn Astrologer & Archaic Chariot spawn when the door to the teleporter is opened.
+@ 20 149 arial7
+Qiqirn Astrologer (BLM) -<g> Praecipitatio Cell, Stratus Cell,
+<g>Velum Cell<r> (Steal: Duplicatus Cell)
+- Strategy -
+Qiqirn Astrologer will cast strong BLM spells which are hard
+to interrupt.  Between spells, he will run towards the
+teleporter, melee a couple hits, and then cast again.  After
+reaching the teleporter,<r> he will eventually cast Warp<k>.  He has
+low HP and is very easy to kill quickly with sufficient damage.
+No 2HR abilities are usually needed for this Astrologer.  It is
+reccomended to Steal from it before it Warps or dies if there
+is still time left in your run.
+<n>Immune to: Stun, Silence
+<n>Resistant to: Sleep, Lullaby, Gravity, Bind
+<u>Treasured drops: Deimos's Cuirass
+@ 20 277 arial7
+Archaic Chariot -<g> Cumulus Cell, Virga Cell, Stratus Cell
+- Strategy -
+Archaic Chariot is just a normal chariot with Discharge (AoE
+Paralyze), Inertia Stream (AoE Bind), and Diffusion Ray
+(Conal Dispel).  Keep Elegy and Slow on it and any NIN or
+sub NIN can tank it just fine.  It has approximately 15,000 HP.
+<u>Treasured drops: Enlil's Kolluks, Hikazu Hakama, Freya's
+<u>Ledelsens
+@ 210 156 arial7
+North Path
+Archaic Gear -<g> Duplicatus Cell, Stratus Cell
+Archaic Gears -<g> Cumulus Cell, Undulatus Cell
+Archaic Rampart -<g> Radiatus Cell, Humilus Cell, Spissatus Cell
+Mourioche -<g> Mediocris Cell
+Goobbue Wanderer -<g> Pannus Cell, Fractus Cell
+@ 346 244 arial7
+Archaic Chariot
+Archaic Rampart
+Archaic Gear
+Archaic Gears
+Qiqirn Astrologer
+@ 210 318 arial7
+South Path
+Archaic Gear -<g> Duplicatus Cell, Stratus Cell
+Archaic Gears -<g> Cumulus Cell, Undulatus Cell
+Archaic Rampart -<g> Radiatus Cell, Humilus Cell, Spissatus Cell
+Devil Manta -<g> Cirrocumulus Cell, Stratus Cell
+Demonic Pugil -<g> (None)
+Orobon -<g> Cumulus Cell, Radiatus Cell
+# rom_285_20
+@ 51 117 arial7
+Area Notes
+<n>- Actual locations of the gear mobs on this floor may vary, as they wander around randomly.
+<n>- The door to the teleporter is locked until the large room is cleared of all monsters.
+<n>- When the door to the teleporter is opened, the Ramparts in each of the side rooms spawn.
+<n>- The Archaic Rampart on the West side summons Korrigans as Reinforcements.
+<n>- The Archaic Rampart on the East side summons Staggering Saplings as Reinforcements.
+@ 339 117 arial7
+Known Issues
+<r>- There are two Qiqirn Treasure
+<r>Hunters in the Data files that should
+<r>appear on this floor; however, they
+<r>have yet to be discovered.
+@ 346 215 arial7
+Archaic Rampart
+Archaic Gear
+Archaic Gears
+@ 210 277 arial7
+Cell Information
+Archaic Gear -<g> Duplicatus Cell, Stratus Cell
+Archaic Gears -<g> Cumulus Cell, Undulatus Cell
+Archaic Rampart -<g> Radiatus Cell, Humilus Cell, Spissatus Cell
+Seasonal Treant -<g> Pannus Cell, Fractus Cell, Velum Cell
+Korrigan -<g> Pannus Cell, Congestus Cell, Nimbus Cell
+Staggering Sapling -<g> Fractus Cell, Velum Cell, Pileus Cell
+# rom_285_21
+@ 51 117 arial7
+Area Notes
+<n>- This is the final floor of Arrapago Remnants.
+<n>- The only monster on this floor is Armored Chariot.
+@ 312 246 arial7
+Armored Chariot
+@ 22 277 arial7
+Armored Chariot
+- TP Abilities -
+<r>[Inertia Stream]<k> Area of effect Bind, plus moderate damage.  Wipes shadows.
+<r>[Discharge]<k> Area of effect Paralyze, plus moderate damage.  Wipes shadows.
+<r>[Diffusion Ray]<k> Conal Dispel, plus minimal damage. Only used when Armored Chariot is facing target.  If Utsusemi is up
+when this is used, it will only Dispel Utsusemi.
+<r>[Mortal Revolution]<k> Area of effect Stun, plus heavy damage.  Absorbed by shadows, but may absorb more than one.  If
+sufficient shadows aren't up when Mortal Revolution is used, it will do damage.
+~
+- Strategy -
+Boss chariots have around 50,000 HP.  It is reccomended not to allow too many melee damage dealers on chariots, as
+their TP moves can be nasty, especially when used in succession with one another.  Armored Chariot is the easiest of the
+four boss chariots.
+~
+Boss chariots drop two pieces of armor every time they are killed.  The armor you get is random among the pool of
+possible drops, and duplicates can occur.
+~
+<u>- Possible drops -
+<u>Ea's Tiara, Ea's Doublet, Tsukikazu Gote, Freyr's Trousers, Phobos's Sabatons, Bodb's Pigaches
+# rom_285_27
+@ 77 129 arial8
+Teleport to 2F
+@ 77 154 arial8
+Fomor (random cell types)
+@ 244 180 arial8
+START
+@ 123 352 arial8 9.6
+6 fomor always link; defeat all to
+pop Hammerblow Majanun NM
+@ 290 352 arial8 9.6
+8 fomor will link like normal Fomor
+2x Hume MNK
+(Weapon x3, STR x2 & Magic x3, Feet x2)
+2x Elvaan COR
+(Ability x3, Feet x2 & HP x3, MND x3)
+2x Hume RNG
+(SJ x3, Head/Neck x2 & VIT x3, Ring/Earring x2)
+2x Mithra RDM
+(Ranged x3, Waist x2 & Body x3, MP x2)
+# rom_285_28
+@ 77 123 arial8
+Teleport (from 1F)
+@ 78 143 arial8
+Teleport (to 3F)
+@ 176 123 arial8
+Heraldic Imp / Devilet
+@ 176 144 arial8
+Fomor
+@ 288 122 arial8
+Socket
+@ 58 200 arial8 9.6
+<i>Northwest Path
+Deadpan Devilet (Imp NM)
+10 cells - Defeating spawns:
+-Socket (Gakke ~ Cell duplicating NM)
+-Dekka (Imp NM)
+@ 333 311 arial8 9.6
+<i>Southeast Path
+Powderkeg Yanadahn (Fomor NM)
+pops after defeating the 16 Fomor
+# rom_285_29
+@ 81 123 arial8
+Teleport (from 2F)
+@ 81 146 arial8
+Teleport (to 4F)
+@ 176 118 arial8
+Devilet
+@ 175 137 arial8
+Archaic Gear
+@ 175 156 arial8
+Archaic Gears
+@ 263 117 arial8
+Slot
+@ 263 136 arial8
+Archaic Rampart
+@ 329 155 arial8 9.6
+<i>North Path
+Gyroscopic Gear NM pops after
+defeating the 8 Archaic Gear (N)
+Slot (Don Poroggo ~ Zhayolm Card NM)
+pops after defeating Devilet
+@ 354 240 arial8 9.6
+<i>East Path
+Gyroscopic Gears NM pops after
+defeating the 4 Archaic Gear (E)
+and 4 Archaic Gears (E)
+# rom_285_48
+@ 220 146 arial8
+<n>Mindala-Andola, C.C.
+@ 145 248 arial8
+<n>Adjutant
+@ 264 281 arial8
+<n>Llewellyn
+@ 115 317 arial8
+<n>Quartermaster
+@ 256 314 arial8
+<n>Emhi Tchaoryo
+@ 258 322 arial8
+<n>Dhea Prandoleh
+@ 251 330 arial8
+<n>Wenoah, C.A.
+@ 382 319 arial8
+<n>Yassi-Possi
+@ 382 329 arial8
+<n>(Delivery Box)
+@ 387 347 arial8
+<n>Pelftrix

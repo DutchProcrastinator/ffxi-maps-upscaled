@@ -1,3 +1,16 @@
 [
-["serif", "SILVER SEA REMNANTS", 175, 60, 341, 69]
+["serif", "SILVER SEA REMNANTS", 175, 60, 341, 69],
+["arial8", "Teleport (from 1F)", 78.0, 119.6, 141.3, 127.4, [4, 1, 1]],
+["arial8", "Teleport (to 3F)", 78.6, 139.6, 132.7, 147.4, [4, 1, 1]],
+["arial8", "Heraldic Imp / Devilet", 176.3, 119.6, 252.0, 127.4, [4, 1, 1]],
+["arial8", "Fomor", 176.6, 140.9, 199.4, 146.9, [4, 1, 1]],
+["arial8", "Socket", 288.3, 118.6, 312.8, 124.9, [4, 1, 1]],
+["arial8i", "Northwest Path", 58.3, 196.6, 112.8, 202.9, [4, 1, 1]],
+["arial8", "Deadpan Devilet (Imp NM)", 58.3, 206.8, 152.3, 214.7, [4, 1, 1]],
+["arial8", "10 cells - Defeating spawns:", 58.3, 215.8, 157.5, 223.6, [4, 1, 1]],
+["arial8", "-Socket (Gakke ~ Cell duplicating NM)", 58.3, 225.7, 193.7, 233.5, [4, 1, 1]],
+["arial8", "-Dekka (Imp NM)", 58.3, 234.6, 118.8, 242.5, [4, 1, 1]],
+["arial8i", "Southeast Path", 333.3, 307.6, 387.8, 313.9, [4, 1, 1]],
+["arial8", "Powderkeg Yanadahn (Fomor NM)", 334.0, 317.5, 456.6, 325.4, [4, 1, 1]],
+["arial8", "pops after defeating the 16 Fomor", 333.3, 326.8, 453.6, 334.6, [4, 1, 1]]
 ]

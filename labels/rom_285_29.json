@@ -1,3 +1,19 @@
 [
-["serif", "SILVER SEA REMNANTS", 175, 60, 341, 69]
+["serif", "SILVER SEA REMNANTS", 175, 60, 341, 69],
+["arial8", "Teleport (from 2F)", 82.0, 119.6, 145.3, 127.4, [4, 1, 1]],
+["arial8", "Teleport (to 4F)", 81.6, 142.6, 135.7, 150.4, [4, 1, 1]],
+["arial8", "Devilet", 176.3, 114.6, 200.5, 120.9, [4, 1, 1]],
+["arial8", "Archaic Gear", 176.0, 133.6, 222.9, 139.9, [4, 1, 1]],
+["arial8", "Archaic Gears", 176.0, 152.6, 226.8, 158.9, [4, 1, 1]],
+["arial8", "Slot", 263.6, 113.6, 277.4, 119.9, [4, 1, 1]],
+["arial8", "Archaic Rampart", 263.3, 132.6, 323.2, 140.4, [4, 1, 1]],
+["arial8i", "North Path", 329.3, 151.6, 367.3, 157.9, [4, 1, 1]],
+["arial8", "Gyroscopic Gear NM pops after", 329.3, 161.5, 441.7, 169.4, [4, 1, 1]],
+["arial8", "defeating the 8 Archaic Gear (N)", 329.3, 170.8, 443.7, 178.6, [4, 1, 1]],
+["arial8", "Slot (Don Poroggo ~ Zhayolm Card NM)", 329.3, 180.7, 471.4, 188.5, [4, 1, 1]],
+["arial8", "pops after defeating Devilet", 329.3, 189.6, 426.6, 197.5, [4, 1, 1]],
+["arial8i", "East Path", 354.3, 236.6, 388.8, 242.9, [4, 1, 1]],
+["arial8", "Gyroscopic Gears NM pops after", 354.3, 245.5, 470.7, 253.4, [4, 1, 1]],
+["arial8", "defeating the 4 Archaic Gear (E)", 354.3, 255.8, 468.2, 263.6, [4, 1, 1]],
+["arial8", "and 4 Archaic Gears (E)", 354.6, 264.7, 439.6, 272.6, [4, 1, 1]]
 ]

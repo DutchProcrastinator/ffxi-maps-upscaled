@@ -74,6 +74,12 @@ A labeled map without `labels/$M.json` only gets its plain upscale, not a result
 - Names that differ in one or two characters (Banishing Gate #1, #2, #3) score the same everywhere and can end up in each other's place. It swaps them if that scores better and prints `check by eye`; give them a position with `@x,y` if they are wrong.
 - Always compare a preview with the original: a wrong place can still score 0.6 to 0.8.
 
+## Running text (`blocks.py`)
+- The upscaler misshapes small Arial text: "Archaic" became "Archaio" and RDM became "ROM". Arrapago Remnants (`rom_285_15` to `21`), Silver Sea Remnants (`27` to `29`) and the green names on Windurst Waters [S] (`48`) therefore have all their text as labels, drawn in Liberation Sans. The texts are in `texts/arial.txt`, with the original's own spelling ("reccomended").
+- `"$PY" -B blocks.py texts/arial.txt [map...]` places them line by line from the start of each block, about 1 second per map. Run it after `locate.py`, which overwrites the labels.
+- Sizes in pixels: `arial7` 6.75, `arial8` 8, `arial5b` 5.35 (the job tags on the rooms). A `match` of only 0.3 to 0.6 is normal here: neighboring lines are inside the measuring window.
+- The larger text on the assault maps (Mamool Ja Training Grounds) comes out well from the plain upscale.
+
 ## Labels
 - `labels/<map>.json`: a list of `[style, text, x0, y0, x1, y1]`, in pixels of the original, box around the ink. Styles: `sans`, `bold`, `serif`, `italic`. An optional seventh item `[r, g, b]` sets the color, for the damaged maps where it can't be measured.
 - Texts guessed from damaged pixels: "Full Moon Fountain" and "??? for BLM AF 6" on `rom_17_117`.
