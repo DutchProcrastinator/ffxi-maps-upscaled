@@ -81,6 +81,8 @@ A labeled map without `labels/$M.json` only gets its plain upscale, not a result
 - Pink names without an outline fit as `bold` (match 0.74 to 0.82). Leave the outlined small capitals (Byakko, Kirin) and single letters (A to H, a to q) out: they are a different font or size.
 - `fit`, `erase` and `clean` need no ComfyUI: `run.before(map)` does all three, to check labels before upscaling.
 
+- Circled numbers (as in "Yhoator Jungle ②") are not in Tahoma: write the text without the number and leave that to the plain upscale. The same goes for the bold P in "Drop P" and "Land P".
+
 ## Icons
 - `"$PY" -B iconsheet.py icons/clusters.json` makes `icons/icons.png` (560x600, 184 icons at original size, cells of 40 pixels, paper color RGB 222,196,136), `icons/icons.json` (cell, box, source map and source box) and `icons/preview.png` (with names). It needs all maps in `in-all/`.
 - `icons/icons-upscaled.jpeg`: the owner's upscaled sheet, 1920x2056 (3.43x; 4x would be 2240x2400). Measured against the original: 183 of 184 icons are within 1 original pixel (up to 4 pixels on the finished map), 135 within half a pixel. Paste each icon by its own measured center, not by the cell position. `square-gray-blue` is off by 1.3.
@@ -90,6 +92,7 @@ A labeled map without `labels/$M.json` only gets its plain upscale, not a result
 - The sheet's crosses don't match the thin X marks of North Gustaberg [S], so those come from the plain upscale.
 - Leave small black dots at the end of a label line out of `placed/`: `dot-black-small` pastes ragged and erasing it cuts the line. The plain upscale draws them well.
 - For the blue quest star use `quest-blue`: `quest-star` was cut from a spot where the creek hides half of it.
+- An arrow that touches a square is lost if the erase box covers it: make the box stop at the arrow (`rom_283_50`, `51`).
 - Not on the sheet, to be drawn separately: arrows, label lines, letters, large colored areas and mob circles.
 - The numbers in Arrapago Remnants' yellow room tiles are unreadable in the originals.
 - Many markers are only 3 to 8 pixels wide.
