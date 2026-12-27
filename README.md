@@ -6,9 +6,9 @@ AI-upscaled maps for Final Fantasy XI that aren't included in Remapster.
 
 [XIVision](https://github.com/Mr-Sithel/XIVision) has labeled maps of 512x512 pixels. Remapster has sharp maps of 2048x2048, but not for every area. This project enlarges the maps that Remapster lacks to 2048x2048, for use as an overlay in Windower's XIPivot add-on: 171 labeled maps, and 201 of the game's own maps that have no labeled version. The full list is in [MAPS.md](MAPS.md).
 
-**Status:** all 372 maps are upscaled and compared with the originals, and released together with 9 maps that were already sharp. Only North Gustaberg [S] was tried in-game so far: its size is right and its redrawn labels show up well. At its exit to Bastok Markets [S] your marker is outside the drawn land; that is in the game's own map too. The other maps are being checked while playing. Problems found while playing can be reported as an [issue](https://github.com/DutchProcrastinator/ffxi-maps-upscaled/issues).
+Of these 372 maps, 35 of areas in the past ("[S]") are not enlarged but rebuilt: they use Remapster's sharp drawing of the same area in the present, with the [S] titles, labels and icons on top.
 
-**In progress, not released:** 35 of the [S] maps are being rebuilt on [Remapster](https://remapster.com/)'s sharp drawing of the same area in the present, with the [S] labels and icons on top.
+**Status:** all 372 maps are finished and compared with the originals, and released together with 9 maps that were already sharp. Only North Gustaberg [S] was tried in-game so far, in its earlier upscaled version: its size was right and its redrawn labels showed up well. The 35 rebuilt [S] maps have not been seen in-game. At North Gustaberg [S]'s exit to Bastok Markets [S] your marker is outside the drawn land; that is in the game's own map too. The other maps are being checked while playing. Problems found while playing can be reported as an [issue](https://github.com/DutchProcrastinator/ffxi-maps-upscaled/issues).
 
 This is a separate map mod, not a part of XIVision or another map pack. Many of the maps build on the labeled maps that XIVision collected from the community.
 
@@ -18,11 +18,11 @@ Left: the original of 512x512, enlarged to the same size. Right: the map from th
 **Eastern Altepa Desert** (labeled map)
 ![Eastern Altepa Desert: original on the left, upscaled on the right](docs/images/eastern-altepa-desert.jpg)
 
-**Windurst Waters [S]** (labeled map)
-![Windurst Waters [S]: original on the left, upscaled on the right](docs/images/windurst-waters-s.jpg)
+**Windurst Waters [S]** (rebuilt on Remapster's drawing)
+![Windurst Waters [S]: original on the left, rebuilt on the right](docs/images/windurst-waters-s.jpg)
 
-**North Gustaberg [S]** (labeled map)
-![North Gustaberg [S]: original on the left, upscaled on the right](docs/images/north-gustaberg-s.jpg)
+**North Gustaberg [S]** (rebuilt on Remapster's drawing)
+![North Gustaberg [S]: original on the left, rebuilt on the right](docs/images/north-gustaberg-s.jpg)
 
 **Bastok** (the game's own map)
 ![Bastok: original on the left, upscaled on the right](docs/images/bastok.jpg)
@@ -33,7 +33,7 @@ Left: the original of 512x512, enlarged to the same size. Right: the map from th
 <details>
 <summary>A whole map: Sauromugue Champaign [S], shown at half size</summary>
 
-![The whole upscaled map of Sauromugue Champaign [S]](docs/images/sauromugue-champaign-s.jpg)
+![The whole rebuilt map of Sauromugue Champaign [S]](docs/images/sauromugue-champaign-s.jpg)
 
 </details>
 
@@ -44,7 +44,8 @@ These are the map images themselves, not in-game screenshots. `compare.py` makes
 2. `maps.py extract` turns them into PNGs.
 3. `detect.py` finds the labels and icons; the texts are typed by hand, and `locate.py` finds their positions.
 4. `run.py` does the rest: erase icons and text (AI upscalers misshape them), enlarge 4x with SeedVR2 7B in a local ComfyUI (`comfy.sh`), draw the text again as real text, and paste sharp icons.
-5. `maps.py build` turns the results into DATs.
+5. `remapster.py` rebuilds the 35 [S] maps on Remapster's drawings, after `pairs.py` and `paper.py`.
+6. `maps.py build` turns the results into DATs.
 
 The commands and findings are in [WORKFLOW.md](WORKFLOW.md).
 
@@ -59,7 +60,7 @@ To use the maps, see [INSTALL.md](INSTALL.md). This is only for making them your
 The repository holds only the tools and the few example images above; the finished maps are in the [releases](https://github.com/DutchProcrastinator/ffxi-maps-upscaled/releases). The tools read the original maps and icons from your own installation.
 
 ## Credits
-- [Remapster](https://remapster.com/) ([Reddit thread](https://www.reddit.com/r/ffxi/comments/gmxv3a/introducing_the_ffxi_remapster_project/)): six sharp maps included unchanged, King Ranperre's Tomb (4), Amaryllis Tower in the Horutoto Ruins, and Kazham.
+- [Remapster](https://remapster.com/) ([Reddit thread](https://www.reddit.com/r/ffxi/comments/gmxv3a/introducing_the_ffxi_remapster_project/)): six sharp maps included unchanged, King Ranperre's Tomb (4), Amaryllis Tower in the Horutoto Ruins, and Kazham. Its drawings and paper are also the base of 35 [S] maps, changed by this project: present-day labels, icons and some rooms were removed, and the [S] titles, labels and icons added.
 - Moops Remapster Labeled, by Moophorizon (its GitHub page is no longer online): three sharp maps included unchanged, the Lilac, Marguerite and Dahlia Towers in the Horutoto Ruins.
 - [XICombinedMaps](https://github.com/CriticalXI/XICombinedMaps), by CriticalXI: the collection those nine maps were taken from, and the source of two labeled Abyssea maps.
 - [XIVision](https://github.com/Mr-Sithel/XIVision), by Mr-Sithel, and the community members who made the labeled maps it collects: the source of the other labeled maps.

@@ -3,6 +3,7 @@
 **Goal:** sharp 2048x2048 versions of every map that Remapster lacks, released as a separate map mod called `ffxi-maps-upscaled`.
 
 ## Completed (2026-12-27)
+- Released v1.1.0 (local copy in `dat/release-v1.1.0/`), with new example images from `compare.py`.
 - Rebuilt the 35 [S] maps that share a drawing with a present-day map on Remapster's version (`pairs.py`, `paper.py`, `remapster.py`, `remapster.json`). Left as is: Grauberg [S] and Fort Karugo-Narugo [S], which have no such map.
 - Added before/after images to `README.md`, made by `compare.py` in `docs/images/` (the only game images allowed in Git).
 - Investigated a report that North Gustaberg [S] (`rom_285_40`) is off at the Bastok Markets [S] exit. Not caused by upscaling; the owner chose to leave it as is. Only docs changed: `HANDOFF.md`, `DECISIONS.md`, `TASKS.md`, `README.md`.
@@ -24,7 +25,7 @@
 ## Next step
 Fix maps the owner reports while playing, then make a new release. Files: `WORKFLOW.md` (Steps, Release), and `labels/<map>.json` and `placed/<map>.json` of the map.
 
-**Waiting for the owner:** release the 35 [S] maps rebuilt on Remapster's drawings? They are installed since 2026-12-27, not seen in-game. Comparisons: `review/remapster-base/compare-1.jpg` to `compare-9.jpg` (original above, new below; local only). Remapster asks for credit and says nothing about changed maps. To undo: copy these maps back from `dat/release-v1.0.0/` (the numbers are in `review/remapster-base/pairs.json`). Before a release: change the credits in `README.md`, the example images of Windurst Waters [S], North Gustaberg [S] and Sauromugue Champaign [S], and the version.
+**The 35 rebuilt [S] maps:** installed and released in v1.1.0, not seen in-game. Comparisons: `review/remapster-base/compare-1.jpg` to `compare-9.jpg` (local only). Remapster asks for credit (given) and says nothing about changed maps; take them out if it asks. To go back: the earlier versions are in `dat/release-v1.0.0/`, their numbers in `review/remapster-base/pairs.json`. To change one: `remapster.json`, then `remapster.py build <number>`.
 
 ## Working notes
 - `DRIVE_C`: its path is in the docs of `../ffxi-on-linux` (search for `drive_c`); don't search the home folder.

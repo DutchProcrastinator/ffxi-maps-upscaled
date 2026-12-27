@@ -9,7 +9,7 @@ This is a map mod for Final Fantasy XI: 381 maps of 2048x2048 pixels that Remaps
 
 ## Install
 1. Close the game.
-2. Download `ffxi-maps-upscaled-v1.0.0.zip` from the [latest release](https://github.com/DutchProcrastinator/ffxi-maps-upscaled/releases/latest).
+2. Download `ffxi-maps-upscaled-v1.1.0.zip` from the [latest release](https://github.com/DutchProcrastinator/ffxi-maps-upscaled/releases/latest).
 3. Unpack it in `Windower4\addons\XIPivot\data\DATs\`. Create the `DATs` folder if it isn't there. You should get:
 
    ```
@@ -29,6 +29,9 @@ This is a map mod for Final Fantasy XI: 381 maps of 2048x2048 pixels that Remaps
    Only list overlays that have a folder in `DATs`: leave out `remapster` if you don't use it, and keep any others you already had.
 5. Start the game and open a map.
 
+## Update from an earlier version
+Close the game and unpack the new zip over the old folder; let it replace the files. `settings.xml` can stay as it is.
+
 ## Order of the overlays
 If two overlays have the same map, the first one in the list wins. Put `ffxi-maps-upscaled` before XIVision or another map pack that has the same maps. The order with Remapster doesn't matter: the two have no map in common.
 
@@ -37,7 +40,7 @@ If two overlays have the same map, the first one in the list wins. Put `ffxi-map
 - To remove the mod, take `ffxi-maps-upscaled` out of `settings.xml` and delete its folder.
 
 ## Good to know
-- Only one map has been tried in the game so far; the others were compared with the originals outside it. If one looks wrong, please [open an issue](https://github.com/DutchProcrastinator/ffxi-maps-upscaled/issues) with the area's name and a screenshot.
+- Only one map has been tried in the game so far, in its v1.0.0 version; all maps were compared with the originals outside it. If one looks wrong, please [open an issue](https://github.com/DutchProcrastinator/ffxi-maps-upscaled/issues) with the area's name and a screenshot.
 - Ashita also has a version of XIPivot that uses overlay folders, but this mod was not tested with Ashita.
 - The maps take up about 1.5 GB.
 - Which maps are included: [MAPS.md](https://github.com/DutchProcrastinator/ffxi-maps-upscaled/blob/main/MAPS.md).
