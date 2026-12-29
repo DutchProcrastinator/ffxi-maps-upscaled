@@ -11,6 +11,7 @@
 - None known.
 
 ## Recently Completed
+- [2026-12-29] Added Ashita v4 install steps to `INSTALL.md`, from XIPivot's documentation. Not tested with Ashita.
 - [2026-12-29] Released v1.1.1: the 37 palette maps no longer draw as stripes (issue #1, answered and closed). Not seen in-game by the owner.
 - [2026-12-27] Released v1.1.0 on GitHub, with the 35 rebuilt [S] maps. Those are not seen in-game.
 - [2026-12-27] Rebuilt 35 [S] maps on Remapster's drawings (`remapster.py`). Compared with the originals by eye. Installed the same day. Not seen in-game.

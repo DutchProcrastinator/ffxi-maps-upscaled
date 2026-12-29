@@ -4,7 +4,7 @@ AI-upscaled maps for Final Fantasy XI that aren't included in Remapster.
 
 **[Download the latest release](https://github.com/DutchProcrastinator/ffxi-maps-upscaled/releases/latest)** and follow [INSTALL.md](INSTALL.md).
 
-[XIVision](https://github.com/Mr-Sithel/XIVision) has labeled maps of 512x512 pixels. Remapster has sharp maps of 2048x2048, but not for every area. This project enlarges the maps that Remapster lacks to 2048x2048, for use as an overlay in Windower's XIPivot add-on: 171 labeled maps, and 201 of the game's own maps that have no labeled version. The full list is in [MAPS.md](MAPS.md).
+[XIVision](https://github.com/Mr-Sithel/XIVision) has labeled maps of 512x512 pixels. Remapster has sharp maps of 2048x2048, but not for every area. This project enlarges the maps that Remapster lacks to 2048x2048, for use as an overlay in the XIPivot add-on for Windower (Ashita should work too, but is [not tested](INSTALL.md#ashita-v4-not-tested)): 171 labeled maps, and 201 of the game's own maps that have no labeled version. The full list is in [MAPS.md](MAPS.md).
 
 Of these 372 maps, 35 of areas in the past ("[S]") are not enlarged but rebuilt: they use Remapster's sharp drawing of the same area in the present, with the [S] titles, labels and icons on top.
 

@@ -2,6 +2,8 @@
 
 This is a map mod for Final Fantasy XI: 381 maps of 2048x2048 pixels that Remapster doesn't include. It doesn't change the game's own files.
 
+The steps below are for Windower 4. For Ashita, see [Ashita v4](#ashita-v4-not-tested).
+
 ## You need
 - [Windower 4](https://www.windower.net/)
 - The add-on [XIPivot](https://github.com/HealsCodes/XIPivot/releases/tag/v0.4.7): download `XIPivot_Windower_v0.4.7.zip` (newer releases are only for Ashita) and unpack it so that `Windower4\addons\XIPivot\XIPivot.lua` exists. To load it with the game, add the line `lua load xipivot` to `Windower4\scripts\init.txt`.
@@ -29,18 +31,41 @@ This is a map mod for Final Fantasy XI: 381 maps of 2048x2048 pixels that Remaps
    Only list overlays that have a folder in `DATs`: leave out `remapster` if you don't use it, and keep any others you already had.
 5. Start the game and open a map.
 
+## Ashita v4 (not tested)
+These steps follow XIPivot's own documentation; nobody has tried this mod with Ashita yet.
+
+1. Close the game.
+2. Install [XIPivot for Ashita v4](https://github.com/HealsCodes/XIPivot/releases/latest): download `XIPivot_Ashita_v4_<version>.zip` and unpack it into your Ashita folder.
+3. In your profile (an `.ini` file in `config\boot\`), add the line `pivot = 1` under `[ashita.polplugins]`.
+4. Download `ffxi-maps-upscaled-v1.1.1.zip` from the [latest release](https://github.com/DutchProcrastinator/ffxi-maps-upscaled/releases/latest) and unpack it in `polplugins\DATs\`. You should get:
+
+   ```
+   polplugins\DATs\ffxi-maps-upscaled\ROM\...
+   ```
+5. In `config\pivot\`, open `pivot.ini` (if it isn't there, rename `pivot.sample.ini`) and add the overlays:
+
+   ```ini
+   [overlays]
+   0=remapster
+   1=ffxi-maps-upscaled
+   ```
+
+   The numbers start at 0 and must have no gaps: without Remapster, use `0=ffxi-maps-upscaled`. Keep any other overlays you already had.
+6. Start the game and open a map. `/pivot` shows the loaded overlays.
+
+To remove the mod, take it out of `pivot.ini`, number the other overlays again without gaps, and delete its folder.
+
 ## Update from an earlier version
-Close the game and unpack the new zip over the old folder; let it replace the files. `settings.xml` can stay as it is.
+Close the game and unpack the new zip over the old folder; let it replace the files. The XIPivot settings can stay as they are.
 
 ## Order of the overlays
 If two overlays have the same map, the first one in the list wins. Put `ffxi-maps-upscaled` before XIVision or another map pack that has the same maps. The order with Remapster doesn't matter: the two have no map in common.
 
-## Check or remove
+## Check or remove (Windower)
 - Type `//pivot status` in the game to see which overlays are active.
 - To remove the mod, take `ffxi-maps-upscaled` out of `settings.xml` and delete its folder.
 
 ## Good to know
 - Only one map has been tried in the game so far, in its v1.0.0 version; all maps were compared with the originals outside it. If one looks wrong, please [open an issue](https://github.com/DutchProcrastinator/ffxi-maps-upscaled/issues) with the area's name and a screenshot.
-- Ashita also has a version of XIPivot that uses overlay folders, but this mod was not tested with Ashita.
 - The maps take up about 1.5 GB.
 - Which maps are included: [MAPS.md](https://github.com/DutchProcrastinator/ffxi-maps-upscaled/blob/main/MAPS.md).
