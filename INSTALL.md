@@ -9,7 +9,7 @@ This is a map mod for Final Fantasy XI: 381 maps of 2048x2048 pixels that Remaps
 
 ## Install
 1. Close the game.
-2. Download `ffxi-maps-upscaled-v1.1.0.zip` from the [latest release](https://github.com/DutchProcrastinator/ffxi-maps-upscaled/releases/latest).
+2. Download `ffxi-maps-upscaled-v1.1.1.zip` from the [latest release](https://github.com/DutchProcrastinator/ffxi-maps-upscaled/releases/latest).
 3. Unpack it in `Windower4\addons\XIPivot\data\DATs\`. Create the `DATs` folder if it isn't there. You should get:
 
    ```

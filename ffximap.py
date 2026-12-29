@@ -24,7 +24,9 @@ def encode(orig,im):
     start=0x20; v,=struct.unpack_from('<I',orig,start+4); old=((v>>7)&0x7ffff)*16
     assert v&127==0x20 and start<i<start+old
     bih=bytearray(orig[i:i+40]); struct.pack_into('<ii',bih,4,w,h)
-    body=orig[start+8:i]+bytes(bih)+b'3TXD'+struct.pack('<II',len(px),w*4)+px
+    # The byte before the 16-character texture name says how the pixels are stored: 0xB1 palette, 0xA1 DXT. The game trusts it.
+    assert orig[i-17] in (0xa1,0xb1),'unknown storage byte'
+    body=orig[start+8:i-17]+b'\xa1'+orig[i-16:i]+bytes(bih)+b'3TXD'+struct.pack('<II',len(px),w*4)+px
     size=(8+len(body)+15)//16*16; body+=bytes(size-8-len(body))
     head=orig[start:start+4]+struct.pack('<I',(v&~(0x7ffff<<7))|(size//16)<<7)
     # The record after the image also holds its size; if it stays 512x512, the game draws the map 4x too large.

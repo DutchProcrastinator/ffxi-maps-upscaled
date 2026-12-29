@@ -10,10 +10,11 @@
 - Earlier that day: all 381 maps (372 upscaled, 9 sharp) installed in the overlay and released as v1.0.0 (zip, `INSTALL.md`, credits; local copy in `dat/release-v1.0.0/`).
 
 ## Current state
+- 2026-12-29: released v1.1.1 (local copy in `dat/release-v1.1.1/`), fixing issue #1: the 37 palette maps kept the palette byte. Installed maps are patched, not seen in-game. No reply posted on the issue.
 - No failing checks, no uncommitted changes. XIPivot's overlays: `remapster,XiView,ffxi-maps-upscaled`. XIVision is off, but keep its folder: `maplist.py` and `maps.py extract` read it. Undo: `settings.xml.bak-2026-12-27` next to `settings.xml`.
 - Seen in-game: only North Gustaberg [S], in its earlier version. The owner tests the rest while playing.
 - No permission was found for the borrowed maps; take a map out if its maker asks.
-- Cleaned up on 2026-12-29: build folders, overlay backups, upscaler tests and unpacked release copies are in the trash (5.6 GB). `dat/` now holds only the two release zips.
+- Cleaned up on 2026-12-29: build folders, overlay backups, upscaler tests and unpacked release copies are in the trash (5.6 GB). `dat/` then held only the release zips.
 
 ## Known small flaws
 - `rom_285_40`: at the Bastok exit the player marker is outside the land. The marker is right (checked with LandSandBoat's coordinates); the game's map doesn't draw the last stretch, and XIVision's arrow starts about 12 original pixels northeast of the exit. Left as is.
