@@ -16,7 +16,12 @@
 - Then publish: add install steps for the new packs to `INSTALL.md` and `README.md`, change the version there, and attach all ZIPs before publishing.
 
 ## Active Bugs / Blockers
-- None known.
+Found 2027-01-01, side by side with XIVision's maps; all on rebuilt [S] maps, so also in v1.1.x. Not fixed.
+- `rom_285_35` Vunkerl Inlet [S]: a broken black line at the Rolanberry exit, and the exit's shape differs from XIVision's.
+- `rom_285_77` Crawlers' Nest [S]: one Wooden Gate marker is missing and the Kalsu-Kalasu marker is nearly invisible.
+- `rom_285_37` La Vaule [S]: the brown area names are much smaller and fainter.
+- `rom_285_54` Sauromugue [S]: the compass is top left instead of bottom right.
+- Other rebuilt maps may have small markers missing too: compare marker by marker.
 
 ## Recently Completed
 - [2026-12-29] Added Ashita v4 install steps to `INSTALL.md`, from XIPivot's documentation. Not tested with Ashita.

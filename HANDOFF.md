@@ -28,6 +28,8 @@
 - XIPivot's overlays: `remapster,XiView,ffxi-maps-upscaled`. XIVision is off, but keep its folder: `maplist.py` and `maps.py extract` read it. Undo: `settings.xml.bak-2026-12-27` next to `settings.xml`.
 - No permission was found for the borrowed maps; take a map out if its maker (or Remapster) asks.
 
+**Open (2027-01-01):** flaws on rebuilt [S] maps, see `TASKS.md`; ask whether to fix before publishing 1.2.0. Side-by-side sheets: `review/side-by-side/` (local). The test server is stopped.
+
 ## Known small flaws (left as is)
 - `rom_285_40`: at the Bastok exit the player marker is outside the land; the game's own map is like that.
 - 16 of XIVision's [S] maps are 1 original pixel higher than the game's: `rom_285_34`, `35`, `40`, `41`, `42`, `44`, `48`, `50`, `53`, `54`, `55`, `73` to `77`.
