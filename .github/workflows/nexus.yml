@@ -1,0 +1,39 @@
+name: Upload to Nexus Mods
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag to upload, for example v1.2.0
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  upload:
+    if: github.event_name == 'workflow_dispatch' || !github.event.release.prerelease
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download the release zip
+        id: release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.release.tag_name || inputs.tag }}
+        run: |
+          file="ffxi-maps-upscaled-$TAG.zip"
+          gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern "$file"
+          echo "file=$file" >> "$GITHUB_OUTPUT"
+          echo "version=${TAG#v}" >> "$GITHUB_OUTPUT"
+
+      - uses: Nexus-Mods/upload-action@98532f7670c27cbecc78fae03fa3e278147827e2 # v1.0.0-beta.11
+        with:
+          api_key: ${{ secrets.NEXUSMODS_API_KEY }}
+          file_id: "8780097"
+          filename: ${{ steps.release.outputs.file }}
+          version: ${{ steps.release.outputs.version }}
+          display_name: ffxi-maps-upscaled
+          archive_existing_version: true
+          update_mod_version: true

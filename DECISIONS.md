@@ -1,5 +1,6 @@
 # DECISIONS.md — Architecture Decision Log
 
+- [2027-01-01] A published GitHub release is uploaded to Nexus Mods by GitHub Actions, with Nexus's own upload action pinned to a commit — set by the owner.
 - [2026-12-27] The 35 [S] maps with the same drawing as a present-day map are rebuilt on Remapster's drawing — set by the owner. Installed and released (v1.1.0) at the owner's word, with credit to Remapster, before they were seen in-game.
 - [2026-12-27] A few before/after images are in Git, in `docs/images/`: parts of five maps and one whole map at half size — the owner asked for screenshots and comparisons in the repository. All other game images stay out.
 - [2026-12-27] North Gustaberg [S] stays as it is, and so does the 1-pixel shift in 16 of XIVision's [S] maps — set by the owner. The mismatch at the Bastok exit is in the game's own map, not from upscaling.

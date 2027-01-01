@@ -30,7 +30,7 @@ How a map goes from 512x512 to 2048x2048, and what was learned on the way. Run e
 - 16 of XIVision's maps are 1 original pixel too high; here that is corrected.
 
 ### Release
-Copy the overlay's `ROM` folder to `dat/release-<version>/ffxi-maps-upscaled/`, with `README.txt` made from `INSTALL.md` and the credits in `README.md`. Pack it with `7z a -tzip -mx=5 -mmt=on` (11 seconds, 576 MB; `zip -9` takes far longer), change the version in `INSTALL.md`, and add the zip to a GitHub release.
+Copy the overlay's `ROM` folder to `dat/release-<version>/ffxi-maps-upscaled/`, with `README.txt` made from `INSTALL.md` and the credits in `README.md`. Pack it with `7z a -tzip -mx=5 -mmt=on` (11 seconds, 576 MB; `zip -9` takes far longer), change the version in `INSTALL.md`, and add the zip to a GitHub release. Publishing the release uploads the zip to Nexus Mods (`.github/workflows/nexus.yml`); the zip must be named `ffxi-maps-upscaled-<tag>.zip` and be attached before publishing.
 
 One upscale takes about 16 seconds; a labeled map needs two. All 201 of the game's own maps: about an hour. All 171 labeled maps: about an hour and a half, once their labels are written.
 
