@@ -1,7 +1,7 @@
-"""packs.py VERSION DATZIP OUT [--mappy-ini map.ini]
+"""packs.py VERSION DATZIP OUT
 Make the release packs of VERSION (such as v1.2.0) in the folder OUT, from DATZIP (a release zip with the 2048 DATs)
 and done/ (the same maps before compression): DATs in 1024, images in 2048 and 1024, and both for Mappy and FFXIDB.
-With Mappy's map.ini, the maps that Mappy doesn't list are printed. Needs 7z."""
+Mappy's file names come from mappy.json: Mappy numbers floors its own way, so they were matched picture by picture. Needs 7z."""
 import sys,os,re,json,shutil,subprocess,zipfile,collections
 from concurrent.futures import ProcessPoolExecutor
 from PIL import Image,ImageChops,ImageStat
@@ -37,24 +37,26 @@ def one(job):
     return m,lossy
 def slug(s): return re.sub(r'[^a-z0-9]+','_',s.lower().replace("'",'')).strip('_')
 def named(maps):
-    """{map: [(pack, file name without .png)]}. Mappy and FFXIDB only show maps of zones, named <zone>_<map number>."""
+    """{map: [(pack, file name without .png)]}. FFXIDB only shows maps of zones, named <zone>_<map number>; for Mappy see mappy.json."""
     zone={e['map']:(int(x[1]),int(x[2])) for e in maps for x in[re.match(r'm_(\d+)_(\d+)$',e['id'])] if x}
-    # Zones with one map in the game have number 0 for Mappy and FFXIDB, also where the game calls it 1.
+    # Zones with one map in the game have number 0 for FFXIDB, also where the game calls it 1.
     alone={32,43,85,291}
     zone={m:(z,0 if z in alone else n) for m,(z,n) in zone.items()}
-    # Two DATs with the same zone and number: the later one (ROM/283 over ROM/18) goes to Mappy and FFXIDB.
+    # Two DATs with the same zone and number: the later one (ROM/283 over ROM/18) goes to FFXIDB.
     order=lambda m:[int(v) for v in re.findall(r'\d+',m)]
     use={k:m for m,k in sorted(zone.items(),key=lambda x:order(x[0]))}
     per=collections.Counter((e['name'],e['id']) for e in maps); ids=collections.Counter(e['name'] for e in maps); seen=collections.Counter()
+    mappy=collections.defaultdict(list)
+    for n,m in json.load(open('mappy.json')).items(): mappy[m].append(('mappy',n))
     out={}
     for e in sorted(maps,key=lambda e:order(e['map'])):
         m=e['map']; n=slug(e['name']) or 'zone_'+str(int(e['id'].split('_')[1]))
         if ids[e['name']]>1: n+=f"_{int(e['id'].split('_')[-1]) if e['id'][-1].isdigit() else 0}"
         seen[n]+=1
         if seen[n]>1: n+='_'+'abcdefgh'[seen[n]-1]
-        out[m]=[('images',n)]
+        out[m]=[('images',n)]+mappy[m]
         if m in zone and use[zone[m]]==m:
-            z,i=zone[m]; out[m]+=[('mappy',f'{z:02x}_{i}'),('ffxidb',f'{z}_{i}')]
+            z,i=zone[m]; out[m]+=[('ffxidb',f'{z}_{i}')]
     return out
 ABOUT={
  'dats-1024':"The maps as 1024x1024 DATs for XIPivot. Install them like the 2048x2048 version: put the folder ffxi-maps-upscaled in Windower4\\addons\\XIPivot\\data\\DATs\\ and add it to the overlays.",
@@ -67,7 +69,7 @@ def about(version,key,size):
     credits=re.sub(r'\[([^\]]+)\]\(([^)]+)\)',r'\1 (\2)',credits)
     return f"ffxi-maps-upscaled {version}\nhttps://github.com/DutchProcrastinator/ffxi-maps-upscaled\n\n{ABOUT[key].format(size=size)}\n\nThese maps have not been tested in this form.\n\nCredits\n{credits}\n"
 def main():
-    version,datzip,out=sys.argv[1:4]; ini=sys.argv[sys.argv.index('--mappy-ini')+1] if '--mappy-ini' in sys.argv else None
+    version,datzip,out=sys.argv[1:4]
     maps=json.load(open('maps.json')); names=named(maps)
     assert not os.path.exists(out) or not os.listdir(out),f'{out} is not empty'
     with zipfile.ZipFile(datzip) as z: z.extractall(f'{out}/dats-2048')
@@ -94,8 +96,4 @@ def main():
             subprocess.run(['7z','a','-tzip','-mx=5' if key=='dats' else '-mx=0','-mmt=on','-bso0','-bsp0',zp,*readme,*part],cwd=d,check=True)
             print(os.path.basename(zp),f'{os.path.getsize(zp)/2**20:.0f} MiB',len(part),'maps')
     shutil.copy(datzip,f'{out}/{MOD}-{version}.zip')
-    if ini:
-        keys={(int(a,16),int(b)) for a,b in re.findall(r'(?m)^\s*([0-9a-fA-F]{1,3})_(\d+)\s*=',open(ini,encoding='utf-8-sig',errors='replace').read())}
-        no=[n for v in names.values() for k,n in v if k=='mappy' and (int(n.split('_')[0],16),int(n.split('_')[1])) not in keys]
-        print(len(no),'maps not in Mappy\'s map.ini:',*sorted(no))
 if __name__=='__main__': main()

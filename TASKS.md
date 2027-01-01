@@ -10,7 +10,7 @@
 ## Release 1.2.0 (packs built 2027-01-01, not published)
 - Built in `dat/release-v1.2.0/` with `packs.py`: DATs in 1024 and 2048 (same content as v1.1.1), image, Mappy and FFXIDB ZIPs in both sizes.
 - Test them side by side on the test server, together with the owner. Nothing is tried in Mappy, FFXIDB or in-game.
-- Check Mappy's map numbers by comparing our maps with Mappy's images (needs a download from its repository; ask).
+- Mappy names are matched with Mappy's images (`mappy.json`); check in Mappy that markers are at the right place.
 - Then publish: add install steps for the new packs to `INSTALL.md` and `README.md`, change the version there, and attach all ZIPs before publishing.
 
 ## Active Bugs / Blockers
