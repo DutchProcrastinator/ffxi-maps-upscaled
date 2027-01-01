@@ -12,7 +12,7 @@
 - **Not done (manual, on the site, optional):** the page description and the current main file's description do not say that the optional files are not all needed.
 - **Not verified in-game:** the seven fixed [S] maps (`!zone 98` Sauromugue [S], `!zone 171` Crawlers' Nest [S]), the other rebuilt [S] maps, the patched palette maps; Mappy and FFXIDB outside Jugner Forest [S]. Ashita is not tried at all.
 - **Installed in the game:** XIPivot overlays `remapster,XiView,ffxi-maps-upscaled` (undo: `settings.xml.bak-2026-12-27`) and `Windower4/plugins/FFXIDB/map/maps/` on 2048 (folder was empty before). `drive_c/Mappy/` is a test folder with 1024 PNGs; delete it to undo. XIVision is off, but keep its folder: `maplist.py` and `maps.py extract` read it.
-- No permission was found for the borrowed maps; take a map out if its maker (or Remapster) asks. The owner is going to ask Moop (GitHub `Moop-HorizonXI`, repo `FFXI-HD-hunting-maps`, no license); no answer yet.
+- No permission was found for the borrowed maps; take a map out if its maker (or Remapster) asks. Moop was asked on 2027-01-01 (https://github.com/Moop-HorizonXI/FFXI-HD-hunting-maps/issues/3; their repo has no license); no answer yet.
 
 ## Known small flaws (left as is)
 - `rom_285_40`: at the Bastok exit the player marker is outside the land; the game's own map is like that.

@@ -5,7 +5,7 @@
 
 ## Immediate Next Steps
 1. The owner tests the maps while playing; fix the ones that look wrong and make a new release.
-2. No permission was found for the borrowed maps from XIVision and XICombinedMaps (no license): take a map out if its maker asks. The owner is going to ask Moop for permission (https://github.com/Moop-HorizonXI/FFXI-HD-hunting-maps).
+2. No permission was found for the borrowed maps from XIVision and XICombinedMaps (no license): take a map out if its maker asks. Moop was asked for permission on 2027-01-01 (https://github.com/Moop-HorizonXI/FFXI-HD-hunting-maps/issues/3); no answer yet.
 
 ## Active Bugs / Blockers
 - None open.
