@@ -62,7 +62,7 @@ The repository holds only the tools and the few example images above; the finish
 
 ## Credits
 - [Remapster](https://remapster.com/) ([Reddit thread](https://www.reddit.com/r/ffxi/comments/gmxv3a/introducing_the_ffxi_remapster_project/)): six sharp maps included unchanged, King Ranperre's Tomb (4), Amaryllis Tower in the Horutoto Ruins, and Kazham. Its drawings and paper are also the base of 35 [S] maps, changed by this project: present-day labels, icons and some rooms were removed, and the [S] titles, labels and icons added.
-- Moops Remapster Labeled, by Moophorizon (its GitHub page is no longer online): three sharp maps included unchanged, the Lilac, Marguerite and Dahlia Towers in the Horutoto Ruins.
+- Moops Remapster Labeled, by Moophorizon (the old GitHub page is no longer online; Moop's maps are at [FFXI-HD-hunting-maps](https://github.com/Moop-HorizonXI/FFXI-HD-hunting-maps)): three sharp maps included unchanged, the Lilac, Marguerite and Dahlia Towers in the Horutoto Ruins.
 - [XICombinedMaps](https://github.com/CriticalXI/XICombinedMaps), by CriticalXI: the collection those nine maps were taken from, and the source of two labeled Abyssea maps.
 - [XIVision](https://github.com/Mr-Sithel/XIVision), by Mr-Sithel, and the community members who made the labeled maps it collects: the source of the other labeled maps.
 - Square Enix: Final Fantasy XI and its original maps.
