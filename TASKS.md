@@ -1,22 +1,17 @@
 # TASKS.md — Project State & Continuity Tracker
 
 ## Current Focus
-- All 372 maps in `MAPS.md` are upscaled and compared with the originals. All are installed. Released as v1.1.1. Next: fix what turns up in-game.
+- All 372 maps in `MAPS.md` are upscaled and compared with the originals. All are installed. Released as v1.2.0. Next: fix what turns up in-game.
 
 ## Immediate Next Steps
 1. The owner tests the maps while playing; fix the ones that look wrong and make a new release.
 2. No permission was found for the borrowed maps from XIVision and XICombinedMaps (no license): take a map out if its maker asks.
 
-## Release 1.2.0 (packs rebuilt 2027-01-01, not published)
-- Built in `dat/release-v1.2.0/` with `packs.py`: DATs in 1024 and 2048, image, Mappy, FFXIDB and Ashita Minimap ZIPs in both sizes. They include the seven fixed [S] maps below.
-- Works in-game (owner, 2027-01-01, test server, Jugner Forest [S]), with the packs from before the fixes: Mappy and FFXIDB in 2048 and 1024, and the 1024 DATs. Not tried: other zones, several floors.
-- The Ashita pack is **not tested**; say so in the release notes and install steps.
-- Then publish: add install steps for the new packs to `INSTALL.md` and `README.md`, change the version there, put the new `README.txt` into the 2048 DAT zip (it still has the v1.1.1 one), and attach all ZIPs before publishing.
-
 ## Active Bugs / Blockers
 - None open.
 
 ## Recently Completed
+- [2027-01-01] Released v1.2.0: the seven fixed [S] maps and packs for Mappy, FFXIDB, Ashita Minimap (**not tested**), images and 1024 DATs. Uploaded to Nexus Mods by the workflow. Mappy and FFXIDB tried in one zone, before the map fixes.
 - [2027-01-01] Fixed rebuilt [S] maps that differed from XIVision's: Vunkerl Inlet's Rolanberry exit, La Vaule's area names, Sauromugue's compass, and missing or damaged markers on Crawlers' Nest and Garlaige Citadel. DATs installed. Not seen in-game.
 - [2026-12-29] Added Ashita v4 install steps to `INSTALL.md`, from XIPivot's documentation. Not tested with Ashita.
 - [2026-12-29] Released v1.1.1: the 37 palette maps no longer draw as stripes (issue #1, answered and closed). Not seen in-game by the owner.
