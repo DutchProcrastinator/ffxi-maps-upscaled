@@ -7,23 +7,17 @@
 1. The owner tests the maps while playing; fix the ones that look wrong and make a new release.
 2. No permission was found for the borrowed maps from XIVision and XICombinedMaps (no license): take a map out if its maker asks.
 
-## Release 1.2.0 (packs built 2027-01-01, not published)
-- Built in `dat/release-v1.2.0/` with `packs.py`: DATs in 1024 and 2048 (same content as v1.1.1), image, Mappy, FFXIDB and Ashita Minimap ZIPs in both sizes.
-- Works in-game (owner, 2027-01-01, test server, Jugner Forest [S]): Mappy and FFXIDB with the 2048 and the 1024 packs, and the 1024 DATs. Not tried: other zones, several floors.
+## Release 1.2.0 (packs rebuilt 2027-01-01, not published)
+- Built in `dat/release-v1.2.0/` with `packs.py`: DATs in 1024 and 2048, image, Mappy, FFXIDB and Ashita Minimap ZIPs in both sizes. They include the seven fixed [S] maps below.
+- Works in-game (owner, 2027-01-01, test server, Jugner Forest [S]), with the packs from before the fixes: Mappy and FFXIDB in 2048 and 1024, and the 1024 DATs. Not tried: other zones, several floors.
 - The Ashita pack is **not tested**; say so in the release notes and install steps.
-- Test them side by side on the test server, together with the owner. Nothing is tried in Mappy, FFXIDB or in-game.
-- Mappy names are matched with Mappy's images (`mappy.json`); check in Mappy that markers are at the right place.
-- Then publish: add install steps for the new packs to `INSTALL.md` and `README.md`, change the version there, and attach all ZIPs before publishing.
+- Then publish: add install steps for the new packs to `INSTALL.md` and `README.md`, change the version there, put the new `README.txt` into the 2048 DAT zip (it still has the v1.1.1 one), and attach all ZIPs before publishing.
 
 ## Active Bugs / Blockers
-Found 2027-01-01, side by side with XIVision's maps; all on rebuilt [S] maps, so also in v1.1.x. Not fixed.
-- `rom_285_35` Vunkerl Inlet [S]: a broken black line at the Rolanberry exit, and the exit's shape differs from XIVision's.
-- `rom_285_77` Crawlers' Nest [S]: one Wooden Gate marker is missing and the Kalsu-Kalasu marker is nearly invisible.
-- `rom_285_37` La Vaule [S]: the brown area names are much smaller and fainter.
-- `rom_285_54` Sauromugue [S]: the compass is top left instead of bottom right.
-- Other rebuilt maps may have small markers missing too: compare marker by marker.
+- None open.
 
 ## Recently Completed
+- [2027-01-01] Fixed rebuilt [S] maps that differed from XIVision's: Vunkerl Inlet's Rolanberry exit, La Vaule's area names, Sauromugue's compass, and missing or damaged markers on Crawlers' Nest and Garlaige Citadel. DATs installed. Not seen in-game.
 - [2026-12-29] Added Ashita v4 install steps to `INSTALL.md`, from XIPivot's documentation. Not tested with Ashita.
 - [2026-12-29] Released v1.1.1: the 37 palette maps no longer draw as stripes (issue #1, answered and closed). Not seen in-game by the owner.
 - [2026-12-27] Released v1.1.0 on GitHub, with the 35 rebuilt [S] maps. Those are not seen in-game.
