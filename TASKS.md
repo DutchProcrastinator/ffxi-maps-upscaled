@@ -7,6 +7,8 @@
 1. The owner tests the maps while playing; fix the ones that look wrong and make a new release.
 2. No permission was found for the borrowed maps from XIVision and XICombinedMaps (no license): take a map out if its maker asks. Vana'diel Atlas (the origin of many XIVision maps) is credited in `README.md`; its FAQ, seen only as a search summary, allows reuse with a credit and link. The released ZIPs get that credit with the next release. Moop was asked for permission on 2027-01-01 (https://github.com/Moop-HorizonXI/FFXI-HD-hunting-maps/issues/3); no answer yet.
 
+3. Waiting for Moop (issue link above). Yes: discuss swapping in Moop's `rom_282_127` (Western Altepa Desert) and `rom_283_58` (Quicksand Caves 1), both much sharper than our upscales; labels differ somewhat from the current ones. No: replace Moop's three tower maps. Moop's conquest map `ROM/17/23` is not looked at.
+
 ## Active Bugs / Blockers
 - None open.
 

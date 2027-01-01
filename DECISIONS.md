@@ -1,5 +1,6 @@
 # DECISIONS.md — Architecture Decision Log
 
+- [2027-01-01] Wait for Moop's answer on the permission request. Yes: discuss whether to swap in Moop's Western Altepa Desert and Quicksand Caves 1. No: take Moop's three maps (Lilac, Marguerite and Dahlia Towers) out and find, make or upscale replacements — set by the owner.
 - [2027-01-01] 1.2.0 also gets a pack for Ashita's Minimap plugin, released marked as untested — set by the owner.
 - [2027-01-01] All release ZIPs go to Nexus Mods with the changelog; the XIPivot 2048 ZIP stays the main file, the rest are optional files whose descriptions say that not all are needed — set by the owner.
 - [2027-01-01] A published GitHub release is uploaded to Nexus Mods by GitHub Actions, with Nexus's own upload action pinned to a commit — set by the owner.

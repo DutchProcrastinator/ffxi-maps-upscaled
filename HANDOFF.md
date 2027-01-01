@@ -15,6 +15,8 @@
 - Vana'diel Atlas was added to the README credits after the v1.2.0 release, so the released ZIPs lack it until the next one. An old Atlas pack (`ffxiatlasmaps-forpivot.zip`) was compared with XIVision on 2027-01-01: 698 of 699 maps identical, nothing to take from it.
 - No permission was found for the other borrowed maps; take a map out if its maker (or Remapster) asks. Moop was asked on 2027-01-01 (https://github.com/Moop-HorizonXI/FFXI-HD-hunting-maps/issues/3; their repo has no license); no answer yet.
 
+- **Waiting for Moop** (owner's plan, `DECISIONS.md`): don't swap in or take out any of Moop's maps before the answer.
+
 ## Known small flaws (left as is)
 - `rom_285_40`: at the Bastok exit the player marker is outside the land; the game's own map is like that.
 - 16 of XIVision's [S] maps are 1 original pixel higher than the game's: `rom_285_34`, `35`, `40`, `41`, `42`, `44`, `48`, `50`, `53`, `54`, `55`, `73` to `77`.
