@@ -10,7 +10,7 @@
 3. Waiting for Moop (issue link above). Yes: discuss swapping in Moop's `rom_282_127` (Western Altepa Desert) and `rom_283_58` (Quicksand Caves 1), both much sharper than our upscales; labels differ somewhat from the current ones. No: replace Moop's three tower maps. Moop's conquest map `ROM/17/23` is not looked at.
 
 ## Active Bugs / Blockers
-- None open.
+- Jugner Forest [S] (`rom_285_34`): lines run through the legend at the bottom left and "Claws of the Griffon" is partly broken up. Seen in the installed map, not in-game.
 
 ## Recently Completed
 - [2027-01-01] The Nexus workflow also uploads the optional packs and the changelog (`nexus.py`). Run for v1.2.0: 11 packs and the changelog uploaded; the Nexus page was not looked at.
