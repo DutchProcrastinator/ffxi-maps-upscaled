@@ -1,11 +1,8 @@
 # ffxi-maps-upscaled
 
-AI-upscaled versions of Final Fantasy XI's maps that keep the original look.
+AI-upscaled versions of Final Fantasy XI's maps that keep the original look and the community's labels.
 
-> [!IMPORTANT]
-> **Remapster has new maps for the whole game.** Since version 0.7.0.1 beta (January 2027) it draws 990 maps in 285 zones, with its own minimap add-on and a map pack for XIPivot. **[Get the new Remapster](https://github.com/Remapster/Remapster/releases)**.
->
-> This project was made for the maps Remapster didn't have yet. It stays available for those who prefer the original maps, only sharper.
+The labeled maps show more than place names and exits: depending on the map, notorious monsters, teleport spots, gates, quest points, paths and notes. [Remapster](https://github.com/Remapster/Remapster/releases) now has new, redrawn maps for the whole game, with place names and exits; in the ones compared (version 0.7.0.1 beta) those extra labels are not there. Use this mod if you want them.
 
 **[Download the latest release](https://github.com/DutchProcrastinator/ffxi-maps-upscaled/releases/latest)** and follow [INSTALL.md](INSTALL.md). There are also [packs](INSTALL.md#other-packs) in 1024x1024, for Mappy, FFXIDB and Ashita's Minimap plugin (not tested), and as images.
 

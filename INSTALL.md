@@ -1,8 +1,8 @@
 # How to install
 
-This is a map mod for Final Fantasy XI: 381 maps of 2048x2048 pixels in the original look. It doesn't change the game's own files.
+This is a map mod for Final Fantasy XI: 381 maps of 2048x2048 pixels in the original look, many with community labels. It doesn't change the game's own files.
 
-[Remapster](https://github.com/Remapster/Remapster/releases) now has new maps for the whole game. Use this mod if you prefer the original look.
+[Remapster](https://github.com/Remapster/Remapster/releases) now has new maps for the whole game. Use this mod if you prefer the original look, or want the community's labels, such as notorious monsters and quest points.
 
 The steps below are for Windower 4. For Ashita, see [Ashita v4](#ashita-v4-not-tested). For a smaller version, or the maps in Mappy, FFXIDB or Ashita's Minimap plugin, see [Other packs](#other-packs).
 
