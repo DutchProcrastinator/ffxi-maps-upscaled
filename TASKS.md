@@ -11,6 +11,7 @@
 - None open.
 
 ## Recently Completed
+- [2027-01-01] The Nexus workflow also uploads the optional packs and the changelog (`nexus.py`). Tested against a fake API only; **not yet run on Nexus**.
 - [2027-01-01] Released v1.2.0: the seven fixed [S] maps and packs for Mappy, FFXIDB, Ashita Minimap (**not tested**), images and 1024 DATs. Uploaded to Nexus Mods by the workflow. Mappy and FFXIDB tried in one zone, before the map fixes.
 - [2027-01-01] Fixed rebuilt [S] maps that differed from XIVision's: Vunkerl Inlet's Rolanberry exit, La Vaule's area names, Sauromugue's compass, and missing or damaged markers on Crawlers' Nest and Garlaige Citadel. DATs installed. Not seen in-game.
 - [2026-12-29] Added Ashita v4 install steps to `INSTALL.md`, from XIPivot's documentation. Not tested with Ashita.

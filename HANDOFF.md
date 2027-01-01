@@ -3,15 +3,19 @@
 **Goal:** sharp 2048x2048 versions of every map that Remapster lacks, released as the map mod `ffxi-maps-upscaled`.
 
 ## Resume here
-- **Goal:** v1.2.0 is released (2027-01-01, GitHub and Nexus Mods). Now: fix what the owner or users report.
-- **Not verified:** the seven fixed [S] maps in-game; the Ashita pack; Mappy and FFXIDB outside Jugner Forest [S].
+- **Goal:** v1.2.0 is released (2027-01-01, GitHub with 12 ZIPs, and Nexus Mods with the 2048 DAT ZIP). Now: fix what the owner or users report. Nothing else was asked for.
+- **In progress:** nothing; no background jobs.
+- **Nexus packs:** `nexus.py` is tested against a fake API only. Not run yet for v1.2.0: `gh workflow run nexus.yml -f tag=v1.2.0 -f changelog=true` (publishes 11 optional files; ask the owner first).
+- **Not verified:** the seven fixed [S] maps in-game (`!zone 98` Sauromugue [S], `!zone 171` Crawlers' Nest [S] on the test server); the Ashita pack; Mappy and FFXIDB outside Jugner Forest [S].
+- **Not done:** the Nexus page description does not mention the other packs (manual edit on the site, optional).
+- **Test server:** `../lsb-test-server/server.sh start|stop|status|sql "..."|gm <char>`; stopped.
 - **Test folders:** `Windower4/plugins/FFXIDB/map/maps/` (was empty) and `drive_c/Mappy/` hold the 1024 PNGs; delete them to undo. The overlay is on 2048. The test server is stopped.
 - **Mappy:** starts while the game runs with `flatpak enter <lumoria instance> env <WINE* and LD_LIBRARY_PATH of xiloader.exe> <ge-proton>/files/bin/wine C:\\Mappy\\mappy.exe`; it needs `Maps/map.ini` from Mappy's repository.
 - **Other tools:** ximap and boussole read the DATs through Pivot, not tried.
 
 ## Completed (2027-01-01)
 - Fixed seven rebuilt [S] maps by hand in `remapster.json` (`remapster.py build 35 37 54 73 74 75 77`), compared with XIVision's by eye and by a marker check (`review/side-by-side/`, local).
-- Built the 1.2.0 packs with the new `packs.py` into `dat/release-v1.2.0/` (ignored by Git). Every ZIP read back: sizes, counts and difference with the DATs. Mappy names are in `mappy.json`, matched with Mappy's images (the download was removed afterwards). Not published, not tried in Mappy, FFXIDB or in-game.
+- Built the 1.2.0 packs with the new `packs.py` into `dat/release-v1.2.0/` (ignored by Git). Every ZIP read back: sizes, counts and difference with the DATs. Mappy names are in `mappy.json`, matched with Mappy's images (the download was removed afterwards). Released later that day.
 
 ## Completed (2026-12-29)
 - Added Ashita v4 install steps, marked as not tested, from XIPivot's documentation and Ashita's example profile: `INSTALL.md`, `README.md`, `TASKS.md`.
