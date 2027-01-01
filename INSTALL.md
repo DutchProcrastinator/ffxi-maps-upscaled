@@ -1,13 +1,15 @@
 # How to install
 
-This is a map mod for Final Fantasy XI: 381 maps of 2048x2048 pixels that Remapster doesn't include. It doesn't change the game's own files.
+This is a map mod for Final Fantasy XI: 381 maps of 2048x2048 pixels in the original look. It doesn't change the game's own files.
+
+[Remapster](https://github.com/Remapster/Remapster/releases) now has new maps for the whole game. Use this mod if you prefer the original look.
 
 The steps below are for Windower 4. For Ashita, see [Ashita v4](#ashita-v4-not-tested). For a smaller version, or the maps in Mappy, FFXIDB or Ashita's Minimap plugin, see [Other packs](#other-packs).
 
 ## You need
 - [Windower 4](https://www.windower.net/)
 - The add-on [XIPivot](https://github.com/HealsCodes/XIPivot/releases/tag/v0.4.7): download `XIPivot_Windower_v0.4.7.zip` (newer releases are only for Ashita) and unpack it so that `Windower4\addons\XIPivot\XIPivot.lua` exists. To load it with the game, add the line `lua load xipivot` to `Windower4\scripts\init.txt`.
-- Recommended: [Remapster](https://remapster.com/), for the maps that aren't in this mod
+- Optional: [Remapster](https://github.com/Remapster/Remapster/releases), for the maps that aren't in this mod
 
 ## Install
 1. Close the game.
@@ -72,7 +74,7 @@ Mappy, FFXIDB and the 1024 DATs were tried in one area, Jugner Forest [S]. The A
 Close the game and unpack the new zip over the old folder; let it replace the files. The XIPivot settings can stay as they are.
 
 ## Order of the overlays
-If two overlays have the same map, the first one in the list wins. Put `ffxi-maps-upscaled` before XIVision or another map pack that has the same maps. The order with Remapster doesn't matter: the two have no map in common.
+If two overlays have the same map, the first one in the list wins. Put `ffxi-maps-upscaled` before XIVision or another map pack that has the same maps. The older Remapster pack has no map in common with this mod, so its place doesn't matter. The new one (`remapster-maps`, from version 0.7.0.1) does: to see the maps of this mod, put `ffxi-maps-upscaled` before it.
 
 ## Check or remove (Windower)
 - Type `//pivot status` in the game to see which overlays are active.
