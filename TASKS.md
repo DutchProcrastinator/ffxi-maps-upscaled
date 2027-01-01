@@ -5,7 +5,7 @@
 
 ## Immediate Next Steps
 1. The owner tests the maps while playing; fix the ones that look wrong and make a new release.
-2. No permission was found for the borrowed maps from XIVision and XICombinedMaps (no license): take a map out if its maker asks. Moop was asked for permission on 2027-01-01 (https://github.com/Moop-HorizonXI/FFXI-HD-hunting-maps/issues/3); no answer yet.
+2. No permission was found for the borrowed maps from XIVision and XICombinedMaps (no license): take a map out if its maker asks. Vana'diel Atlas (the origin of many XIVision maps) is credited in `README.md`; its FAQ, seen only as a search summary, allows reuse with a credit and link. The released ZIPs get that credit with the next release. Moop was asked for permission on 2027-01-01 (https://github.com/Moop-HorizonXI/FFXI-HD-hunting-maps/issues/3); no answer yet.
 
 ## Active Bugs / Blockers
 - None open.
