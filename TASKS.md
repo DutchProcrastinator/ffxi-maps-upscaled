@@ -7,6 +7,14 @@
 1. The owner tests the maps while playing; fix the ones that look wrong and make a new release.
 2. No permission was found for the borrowed maps from XIVision and XICombinedMaps (no license): take a map out if its maker asks.
 
+## Release 1.2.0 (agreed 2027-01-01, not started; wait until the owner asks)
+- DAT pack in both 1024x1024 and 2048x2048, as Remapster offers.
+- Image files as ZIPs, in both resolutions.
+- Release for [Mappy](https://github.com/KenshiDRK/mappy--Kenshi-Version): PNGs named `<zone hex>_<map>`. 315 of 381 maps matched a Mappy image closely by picture comparison; Mappy draws any image size over fixed coordinates. Not tried in Mappy.
+- Release for FFXIDB, the Windower minimap plugin.
+- Find out what differs between [Remapster's](https://github.com/AkadenTK/remapster_maps/releases) pack 1 and pack 2.
+- When the packs are made: test them side by side on the test server, together with the owner.
+
 ## Active Bugs / Blockers
 - None known.
 

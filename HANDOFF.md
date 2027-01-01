@@ -18,7 +18,7 @@
 - A thin line can fade under a text (`rom_282_127`); "??? Quest:" on `rom_285_41` has one color; the mob circles on `rom_283_48` and `49` are smooth, not checkered.
 
 ## Next step
-Fix maps the owner reports while playing, then make a new release. Files: `WORKFLOW.md` (Steps, Release), `labels/<map>.json`, `placed/<map>.json`.
+Release 1.2.0 is listed in `TASKS.md`; don't start it until the owner asks. Until then: fix maps the owner reports while playing, then make a new release. Files: `WORKFLOW.md` (Steps, Release), `labels/<map>.json`, `placed/<map>.json`.
 
 ## Working notes
 - A rebuilt [S] map: change `remapster.json`, then `remapster.py build <number>`. Comparisons are in `review/remapster-base/` (local); earlier versions are in `dat/release-v1.0.0/`.
