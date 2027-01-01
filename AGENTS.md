@@ -8,7 +8,7 @@ Read `HANDOFF.md`, `TASKS.md` and `DECISIONS.md` before exploring or editing. Re
 ## Rules
 - Never commit game images, map DATs, fonts or models. `.gitignore` covers them; check `git status` anyway. Only exception: the example images in `docs/images/`, made by `compare.py`.
 - No names, usernames or home folder paths in committed files: use `~` or an argument.
-- Only make maps that Remapster lacks; `maps.py` filters on this.
+- Make every map the game uses, without Remapster's maps as a source for new work (`DECISIONS.md`).
 - Labels, icons and positions must stay as in the original. Compare every result with it.
 - Mark what is not tested in-game as such.
 - Credit the makers of borrowed maps in `README.md` (Credits); the released mod includes those credits.

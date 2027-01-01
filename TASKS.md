@@ -1,9 +1,10 @@
 # TASKS.md — Project State & Continuity Tracker
 
 ## Current Focus
-- All 372 maps in `MAPS.md` are upscaled and compared with the originals. All are installed. Released as v1.2.0. Next: fix what turns up in-game.
+- The first 372 maps are upscaled and compared with the originals. All are installed. Released as v1.2.0. Next: fix what turns up in-game.
 
 ## Immediate Next Steps
+0. The 299 maps without Remapster (`DECISIONS.md`). The map list and `src/`, `game/` are ready. Next, when the graphics card is free: `comfy.sh`, then `run.py` (about 80 minutes; finishes 45 maps, plain upscale of 254). Then: labels and icons for the 254 (`detect.py`, `locate.py`), `run.py` again; put the 35 [S] maps back on their own upscale instead of Remapster's drawing; release.
 1. The owner tests the maps while playing; fix the ones that look wrong and make a new release.
 2. No permission was found for the borrowed maps from XIVision and XICombinedMaps (no license): take a map out if its maker asks. Vana'diel Atlas (the origin of many XIVision maps) is credited in `README.md`; its FAQ, seen only as a search summary, allows reuse with a credit and link. The released ZIPs get that credit with the next release. Moop was asked for permission on 2027-01-01 (https://github.com/Moop-HorizonXI/FFXI-HD-hunting-maps/issues/3); no answer yet.
 

@@ -6,7 +6,7 @@ The labeled maps show more than place names and exits: depending on the map, not
 
 **[Download the latest release](https://github.com/DutchProcrastinator/ffxi-maps-upscaled/releases/latest)** and follow [INSTALL.md](INSTALL.md). There are also [packs](INSTALL.md#other-packs) in 1024x1024, for Mappy, FFXIDB and Ashita's Minimap plugin (not tested), and as images.
 
-[XIVision](https://github.com/Mr-Sithel/XIVision) has labeled maps of 512x512 pixels. Remapster has sharp maps of 2048x2048, and before version 0.7.0.1 not for every area. This project enlarges the maps it lacked then to 2048x2048, for use as an overlay in the XIPivot add-on for Windower (Ashita should work too, but is [not tested](INSTALL.md#ashita-v4-not-tested)): 171 labeled maps, and 201 of the game's own maps that have no labeled version. The full list is in [MAPS.md](MAPS.md).
+[XIVision](https://github.com/Mr-Sithel/XIVision) has labeled maps of 512x512 pixels. Remapster has sharp maps of 2048x2048, and before version 0.7.0.1 not for every area. This project enlarges the maps it lacked then to 2048x2048, for use as an overlay in the XIPivot add-on for Windower (Ashita should work too, but is [not tested](INSTALL.md#ashita-v4-not-tested)): 171 labeled maps, and 201 of the game's own maps that have no labeled version. [MAPS.md](MAPS.md) lists every map, including the ones not made yet: work is under way on the areas Remapster covers, so that this mod will not need it.
 
 Of these 372 maps, 35 of areas in the past ("[S]") are not enlarged but rebuilt: they use Remapster's sharp drawing of the same area in the present, with the [S] titles, labels and icons on top.
 

@@ -24,7 +24,9 @@
 - A thin line can fade under a text (`rom_282_127`); "??? Quest:" on `rom_285_41` has one color; mob circles on `rom_283_48` and `49` are smooth.
 
 ## Next Step
-Fix maps the owner or users report, then make a new release. Files: `WORKFLOW.md` (Steps, Release), `remapster.json`, `labels/<map>.json` with `placed/<map>.json`.
+**First:** the owner wants the graphics card run on the morning of 2027-01-02: `./comfy.sh`, then `"$PY" -B run.py` (299 maps queued; see `TASKS.md`). Not started. `maps.json` now lists 674 maps, so `packs.py` only works once all of them are made.
+
+Otherwise: Fix maps the owner or users report, then make a new release. Files: `WORKFLOW.md` (Steps, Release), `remapster.json`, `labels/<map>.json` with `placed/<map>.json`.
 
 ## Working notes
 - A rebuilt [S] map: change `remapster.json`, then `remapster.py build <number>`. Comparisons: `review/remapster-base/` (local); earlier versions: `dat/release-v1.0.0/`.

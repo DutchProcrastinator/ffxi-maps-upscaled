@@ -1,5 +1,5 @@
-"""maplist.py DRIVE_C COMBINED   write maps.json and MAPS.md: every map the game uses that Remapster lacks, with the best source.
-COMBINED: the 2048x2048 folder of XICombinedMaps. Sources, best first: a sharp 2048 map in COMBINED (install as it is),
+"""maplist.py DRIVE_C COMBINED   write maps.json and MAPS.md: every map the game uses, with the best source.
+COMBINED: the 2048x2048 folder of XICombinedMaps. Sources, best first: one of Moop's sharp maps in COMBINED (install as it is),
 a labeled 512 map (COMBINED or XIVision), the game's own map."""
 import sys,os,re,json,struct,collections,numpy as np
 from concurrent.futures import ProcessPoolExecutor
@@ -8,6 +8,8 @@ import ffximap as F
 GAME="/Program Files (x86)/PlayOnline/SquareEnix/FINAL FANTASY XI"; DATS="/Windower4/addons/XIPivot/data/DATs/"
 CITY=dict(san="San d'Oria",bas='Bastok',win='Windurst',jun='Jeuno',sky='Sky chart',conquest='World map (conquest)',ex3='World map (Aht Urhgan)',ex4='World map (Shadowreign)',ex5='World map (Adoulin)')
 PREFER={'rom_258_126','rom_258_127'}     # Abyssea maps with more labels in COMBINED than in XIVision
+# Moop's sharp maps (Lilac, Marguerite and Dahlia Towers). COMBINED's other 2048 maps are Remapster's, which are not used.
+SHARP={'rom_18_16','rom_18_17','rom_18_19'}
 # These show another floor's map in XIVision, named here; detect.py compares them with that one.
 BASE={'rom_18_114':'rom_18_20','rom_18_121':'rom_18_37'}
 def files(r): return {os.path.relpath(os.path.join(p,f),r).lower():os.path.join(p,f) for p,_,fs in os.walk(r) for f in fs if f.lower().endswith('.dat')}
@@ -31,8 +33,8 @@ def zones(d):
     t=open(d+'/Windower4/res/zones.lua',encoding='utf8').read()
     return {int(i):n.replace('\\','') for i,n in re.findall(r'\{id=(\d+),en="((?:[^"\\]|\\.)*)"',t)}
 if __name__=='__main__':
-    D,C=sys.argv[1:3]; G=files(D+GAME); R,V,Z=files(D+DATS+'Remapster'),files(D+DATS+'XIVision'),files(C); Zn=zones(D)
-    todo=sorted((set(used(D+GAME))&set(G))-set(R),key=lambda k:[int(v) for v in re.findall(r'\d+',k)])
+    D,C=sys.argv[1:3]; G=files(D+GAME); V,Z=files(D+DATS+'XIVision'),files(C); Zn=zones(D)
+    todo=sorted(set(used(D+GAME))&set(G),key=lambda k:[int(v) for v in re.findall(r'\d+',k)])
     with ProcessPoolExecutor(8) as ex:
         ids=dict(zip(todo,ex.map(ident,[G[k] for k in todo],chunksize=256))); todo=[k for k in todo if ids[k]]
         T=dict(zip(todo,ex.map(thumb,[G[k] for k in todo],chunksize=8)))
@@ -42,8 +44,7 @@ if __name__=='__main__':
         if k not in V and k not in Z and max(float((T[k]*e).mean()) for e in empty)>.95: skipped.append(name(k)); continue
         i=ids[k]; n=i[2:5]; m=name(k)
         label=CITY.get('conquest') if i=='conquest' else CITY[n] if n in CITY else Zn.get(int(n),'?') if n.isdigit() else '?'
-        sharp=k in Z and F.find(open(Z[k],'rb').read())[1]==2048 and i!='conquest'      # its conquest map is a red "Quality Test"
-        if sharp: src='combined-2048'
+        if m in SHARP: src='combined-2048'
         elif k in V: src='combined-512' if m in PREFER else 'xivision'
         else: src='game'
         e=dict(map=m,id=i,name=label,source=src)
@@ -52,7 +53,7 @@ if __name__=='__main__':
     out.sort(key=lambda e:{'combined-2048':0,'game':2}.get(e['source'],1))
     open('maps.json','w').write('[\n'+',\n'.join(json.dumps(e,ensure_ascii=False) for e in out)+'\n]\n')
     n=collections.Counter(e['source'] for e in out); up=[e for e in out if e['source']!='combined-2048']; lab=[e for e in up if e['source']!='game']
-    t=['# Maps',f'\nMade by `maplist.py`; don\'t edit by hand. {len(up)} maps to upscale, {len(out)-len(up)} sharp ones to install as they are. Maps in Remapster are left out, and so are {len(skipped)} placeholders ("NO MAP", "Dummy Map").']
-    for h,s in(('1. Already sharp in XICombinedMaps: install, no upscale',[e for e in out if e['source']=='combined-2048']),('2. Labeled maps: upscale',lab),("3. The game's own maps, no labeled version: upscale",[e for e in out if e['source']=='game'])):
+    t=['# Maps',f'\nMade by `maplist.py`; don\'t edit by hand. {len(up)} maps to upscale, {len(out)-len(up)} sharp ones to install as they are. This is the work list, not what is released. Left out are {len(skipped)} placeholders ("NO MAP", "Dummy Map").']
+    for h,s in(('1. Already sharp (Moop): install, no upscale',[e for e in out if e['source']=='combined-2048']),('2. Labeled maps: upscale',lab),("3. The game's own maps, no labeled version: upscale",[e for e in out if e['source']=='game'])):
         t+=[f'\n## {h} ({len(s)})\n','| Map | Id | Area | Source |','|---|---|---|---|']+[f"| {e['map']} | {e['id']} | {e['name']} | {e['source']} |" for e in s]
     open('MAPS.md','w').write('\n'.join(t)+'\n'); print(dict(n),'skipped',len(skipped),skipped)
