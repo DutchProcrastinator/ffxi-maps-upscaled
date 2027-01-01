@@ -3,13 +3,13 @@
 **Goal:** sharp 2048x2048 versions of every map that Remapster lacks, released as the map mod `ffxi-maps-upscaled`.
 
 ## Resume here
-- **Goal:** v1.2.0 is released (2027-01-01, GitHub with 12 ZIPs, and Nexus Mods with the 2048 DAT ZIP). Now: fix what the owner or users report. Nothing else was asked for.
+- **Goal:** v1.2.0 is released (2027-01-01, GitHub with 12 ZIPs, and Nexus Mods with all 12 ZIPs and the changelog). Now: fix what the owner or users report. Nothing else was asked for.
 - **In progress:** nothing; no background jobs.
-- **Nexus packs:** `nexus.py` is tested against a fake API only. Not run yet for v1.2.0: `gh workflow run nexus.yml -f tag=v1.2.0 -f changelog=true` (publishes 11 optional files; ask the owner first).
+- **Nexus packs:** `nexus.py` uploaded the 11 v1.2.0 packs and the changelog (2027-01-01, run 53126700498). The page itself was not looked at.
 - **Not verified:** the seven fixed [S] maps in-game (`!zone 98` Sauromugue [S], `!zone 171` Crawlers' Nest [S] on the test server); the Ashita pack; Mappy and FFXIDB outside Jugner Forest [S].
-- **Not done:** the Nexus page description does not mention the other packs (manual edit on the site, optional).
+- **Not done:** the Nexus page description and the description of the current main file (manual edit on the site, optional).
 - **Test server:** `../lsb-test-server/server.sh start|stop|status|sql "..."|gm <char>`; stopped.
-- **Test folders:** `Windower4/plugins/FFXIDB/map/maps/` (was empty) and `drive_c/Mappy/` hold the 1024 PNGs; delete them to undo. The overlay is on 2048. The test server is stopped.
+- **Installed in the game:** XIPivot overlay and `Windower4/plugins/FFXIDB/map/maps/` on 2048 (FFXIDB folder was empty before; 2048 not seen in-game there). Test folder `drive_c/Mappy/` holds the 1024 PNGs; delete it to undo. The overlay is on 2048. The test server is stopped.
 - **Mappy:** starts while the game runs with `flatpak enter <lumoria instance> env <WINE* and LD_LIBRARY_PATH of xiloader.exe> <ge-proton>/files/bin/wine C:\\Mappy\\mappy.exe`; it needs `Maps/map.ini` from Mappy's repository.
 - **Other tools:** ximap and boussole read the DATs through Pivot, not tried.
 
