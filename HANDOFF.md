@@ -9,7 +9,7 @@
 - **In progress:** nothing; only this note is uncommitted. No background jobs.
 - **Testing (started 2027-01-01):** the 353 FFXIDB 2048 PNGs are in `Windower4/plugins/FFXIDB/map/maps/` (empty before; delete them to undo); the test server was started (`../lsb-test-server/server.sh stop`). Then: 1024 set, 1024 DATs, Mappy.
 - **Other tools:** the Ashita Minimap pack is built (`dat/release-v1.2.0/*-ashita-*.zip`), not tested; ximap and boussole read the DATs through Pivot, not tried.
-- **Mappy:** v1.6.0 is unpacked in `dat/mappy-app/app/` (.NET program; the game's prefix has .NET Framework), not started yet. It must run in the game's Wine prefix.
+- **Mappy:** v1.6.0 with our 2048 maps is copied to `drive_c/Mappy/` (delete to undo). It starts while the game runs with `flatpak enter <lumoria instance> env <WINE* and LD_LIBRARY_PATH of xiloader.exe> <ge-proton>/files/bin/wine C:\\Mappy\\mappy.exe`; it works (owner, Jugner Forest [S]), as does FFXIDB there. It needs `Maps/map.ini` from Mappy's repository.
 - **Open questions:** none.
 - **Note:** commit `12cc312` (daily Bluesky post workflow) appeared during the session and is not from this work.
 - **Next step:** when the owner wants to test, plan the side-by-side test of the packs (`TASKS.md`, `WORKFLOW.md` "Other packs").
