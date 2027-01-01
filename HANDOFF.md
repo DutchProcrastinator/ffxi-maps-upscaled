@@ -7,7 +7,7 @@
 - The Nexus workflow now uploads the optional packs and the changelog too (`nexus.py`, `.github/workflows/nexus.yml`). Run for v1.2.0 without errors (run 53126700498): all 12 ZIPs are on Nexus.
 
 ## Current State
-- No failing checks, broken builds or uncommitted changes. No background jobs. The release zips are in `dat/`.
+- No failing checks, broken builds or uncommitted changes. No background jobs. The local release ZIPs are deleted (`WORKFLOW.md`, Release); get one with `gh release download <tag>`.
 - **Not looked at:** the Nexus mod page after the upload.
 - **Not done (manual, on the site, optional):** the page description and the current main file's description do not say that the optional files are not all needed.
 - **Not verified in-game:** the seven fixed [S] maps (`!zone 98` Sauromugue [S], `!zone 171` Crawlers' Nest [S]), the other rebuilt [S] maps, the patched palette maps; Mappy and FFXIDB outside Jugner Forest [S]. Ashita is not tried at all.
@@ -29,7 +29,7 @@
 Otherwise: Fix maps the owner or users report, then make a new release. Files: `WORKFLOW.md` (Steps, Release), `remapster.json`, `labels/<map>.json` with `placed/<map>.json`.
 
 ## Working notes
-- A rebuilt [S] map: change `remapster.json`, then `remapster.py build <number>`. Comparisons: `review/remapster-base/` (local); earlier versions: `dat/release-v1.0.0/`.
+- A rebuilt [S] map: change `remapster.json`, then `remapster.py build <number>`. Comparisons: `review/remapster-base/` (local); earlier versions: `gh release download v1.0.0`.
 - `DRIVE_C`: its path is in the docs of `../ffxi-on-linux` (search for `drive_c`); don't search the home folder.
 - Test server: `../lsb-test-server/server.sh start|stop|status|sql "..."|gm <char>`; stopped.
 - Mappy starts while the game runs with `flatpak enter <lumoria instance> env <WINE* and LD_LIBRARY_PATH of xiloader.exe> <ge-proton>/files/bin/wine C:\\Mappy\\mappy.exe`; it needs `Maps/map.ini` from Mappy's repository.

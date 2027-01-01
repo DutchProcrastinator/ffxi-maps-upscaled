@@ -32,6 +32,8 @@ How a map goes from 512x512 to 2048x2048, and what was learned on the way. Run e
 ### Release
 Copy the overlay's `ROM` folder to `dat/release-<version>/ffxi-maps-upscaled/`, with `README.txt` made from `INSTALL.md` and the credits in `README.md`. Pack it with `7z a -tzip -mx=5 -mmt=on` (11 seconds, 576 MB; `zip -9` takes far longer), change the version in `INSTALL.md`, and add the zip to a GitHub release. Publishing the release uploads the zip to Nexus Mods (`.github/workflows/nexus.yml`); the zip must be named `ffxi-maps-upscaled-<tag>.zip` and be attached before publishing.
 
+Once the release's files are confirmed on GitHub (same SHA-256) and on Nexus Mods (the workflow run succeeded), delete the local ZIPs and the unpacked pack folders in `dat/release-<version>/`: a release takes about 17 GB. `gh release download <tag>` gets a ZIP back.
+
 ### Other packs (1.2.0)
 `"$PY" -B packs.py v1.2.0 <zip with the 2048 DATs> dat/release-v1.2.0` makes the 1024 DATs, the image ZIPs and the Mappy, FFXIDB and Ashita ZIPs, in 2048 and 1024 (about 3 minutes; the folder must not exist yet). Packs over 1900 MiB are split into `-part1`, `-part2`, because GitHub takes files up to 2 GiB. The PNGs are lossless from `done/` or `review/remapster-base/new/`; the 9 sharp maps come from their DATs. On Nexus Mods the 2048 DAT zip is the main file; `nexus.py` adds the other zips as optional files, each with a description, and posts the "New in" list of the release notes as the changelog. If the run fails after the main zip, start the workflow by hand with the tag: by default it uploads only the packs that are not there yet. Tick `changelog` only if it was not added. A pack that a release no longer has must be archived on Nexus by hand.
 
