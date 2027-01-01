@@ -32,6 +32,14 @@ How a map goes from 512x512 to 2048x2048, and what was learned on the way. Run e
 ### Release
 Copy the overlay's `ROM` folder to `dat/release-<version>/ffxi-maps-upscaled/`, with `README.txt` made from `INSTALL.md` and the credits in `README.md`. Pack it with `7z a -tzip -mx=5 -mmt=on` (11 seconds, 576 MB; `zip -9` takes far longer), change the version in `INSTALL.md`, and add the zip to a GitHub release. Publishing the release uploads the zip to Nexus Mods (`.github/workflows/nexus.yml`); the zip must be named `ffxi-maps-upscaled-<tag>.zip` and be attached before publishing.
 
+### Other packs (1.2.0)
+`"$PY" -B packs.py v1.2.0 <zip with the 2048 DATs> dat/release-v1.2.0 --mappy-ini <Mappy's Maps/map.ini>` makes the 1024 DATs, the image ZIPs and the Mappy and FFXIDB ZIPs, in 2048 and 1024 (about 3 minutes; the folder must not exist yet). Packs over 1900 MiB are split into `-part1`, `-part2`, because GitHub takes files up to 2 GiB. The PNGs are lossless from `done/` or `review/remapster-base/new/`; the 9 sharp maps come from their DATs. Only the 2048 DAT zip goes to Nexus Mods.
+
+- File names follow [Remapster's scripts](https://github.com/AkadenTK/remapster_maps/tree/master/scripts): FFXIDB `<zone>_<map>.png` (into `Windower4/plugins/FFXIDB/map/maps/`), Mappy the same with the zone in hex. The map number is the one in the DAT's id; in the zones with only one map it is 0.
+- Mappy picks the map number from its own `Maps/map.ini`, which lacks 85 of our 353 names and may number some floors differently. Not compared picture by picture.
+- The world maps, city overviews and sky charts are only in the image and DAT packs.
+- Remapster's pack 1 and pack 2 are two batches of zones (`scripts/zone_whitelist.ps1`), not two styles.
+
 One upscale takes about 16 seconds; a labeled map needs two. All 201 of the game's own maps: about an hour. All 171 labeled maps: about an hour and a half, once their labels are written.
 
 ### Memory use

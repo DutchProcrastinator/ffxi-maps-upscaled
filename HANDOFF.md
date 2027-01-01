@@ -2,6 +2,9 @@
 
 **Goal:** sharp 2048x2048 versions of every map that Remapster lacks, released as the map mod `ffxi-maps-upscaled`.
 
+## Completed (2027-01-01)
+- Built the 1.2.0 packs with the new `packs.py` into `dat/release-v1.2.0/` (ignored by Git). Every ZIP read back: sizes, counts and difference with the DATs. Not published, not tried in Mappy, FFXIDB or in-game.
+
 ## Completed (2026-12-29)
 - Added Ashita v4 install steps, marked as not tested, from XIPivot's documentation and Ashita's example profile: `INSTALL.md`, `README.md`, `TASKS.md`.
 - Released v1.1.1, fixing issue #1 (palette maps drew as stripes): `ffximap.py`. Issue answered and closed.
@@ -18,7 +21,7 @@
 - A thin line can fade under a text (`rom_282_127`); "??? Quest:" on `rom_285_41` has one color; the mob circles on `rom_283_48` and `49` are smooth, not checkered.
 
 ## Next step
-Release 1.2.0 is listed in `TASKS.md`; don't start it until the owner asks. Until then: fix maps the owner reports while playing, then make a new release. Files: `WORKFLOW.md` (Steps, Release), `labels/<map>.json`, `placed/<map>.json`.
+Test the 1.2.0 packs with the owner, see `TASKS.md`; don't publish before that. Also: fix maps the owner reports while playing, then make a new release. Files: `WORKFLOW.md` (Steps, Release), `labels/<map>.json`, `placed/<map>.json`.
 
 ## Working notes
 - A rebuilt [S] map: change `remapster.json`, then `remapster.py build <number>`. Comparisons are in `review/remapster-base/` (local); earlier versions are in `dat/release-v1.0.0/`.

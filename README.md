@@ -46,6 +46,7 @@ These are the map images themselves, not in-game screenshots. `compare.py` makes
 4. `run.py` does the rest: erase icons and text (AI upscalers misshape them), enlarge 4x with SeedVR2 7B in a local ComfyUI (`comfy.sh`), draw the text again as real text, and paste sharp icons.
 5. `remapster.py` rebuilds the 35 [S] maps on Remapster's drawings, after `pairs.py` and `paper.py`.
 6. `maps.py build` turns the results into DATs.
+7. `packs.py` makes the other release packs from them: smaller DATs, images, and files for Mappy and FFXIDB.
 
 The commands and findings are in [WORKFLOW.md](WORKFLOW.md).
 
