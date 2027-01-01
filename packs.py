@@ -1,6 +1,7 @@
 """packs.py VERSION DATZIP OUT
 Make the release packs of VERSION (such as v1.2.0) in the folder OUT, from DATZIP (a release zip with the 2048 DATs)
-and done/ (the same maps before compression): DATs in 1024, images in 2048 and 1024, and both for Mappy and FFXIDB.
+and done/ (the same maps before compression): DATs in 1024, images in 2048 and 1024, and both for Mappy, FFXIDB and Ashita's Minimap
+plugin (GIF, named as for Mappy; not tested with Ashita).
 Mappy's file names come from mappy.json: Mappy numbers floors its own way, so they were matched picture by picture. Needs 7z."""
 import sys,os,re,json,shutil,subprocess,zipfile,collections
 from concurrent.futures import ProcessPoolExecutor
@@ -35,6 +36,15 @@ def one(job):
             if first: os.makedirs(os.path.dirname(p),exist_ok=True); os.link(first,p)
             else: save(im,p); first=p
     return m,lossy
+def gif(job):
+    """A Mappy PNG as a GIF for Ashita's Minimap plugin: 255 colors, and one more for what is outside the paper."""
+    src,dst=job; im=Image.open(src).convert('RGBA'); rgb=im.convert('RGB')
+    p=rgb.quantize(palette=rgb.quantize(255))
+    p.paste(255,mask=im.getchannel('A').point(lambda v:255 if v<128 else 0))
+    p.putpalette((p.getpalette()+[0]*768)[:768]); os.makedirs(os.path.dirname(dst),exist_ok=True); p.save(dst,transparency=255,optimize=False)
+def gifs(out,size):
+    names=sorted(f for f in os.listdir(f'{out}/mappy-{size}') if f.endswith('.png'))
+    with ProcessPoolExecutor(8) as ex: list(ex.map(gif,[(f'{out}/mappy-{size}/{f}',f'{out}/ashita-{size}/{f[:-4]}.gif') for f in names]))
 def slug(s): return re.sub(r'[^a-z0-9]+','_',s.lower().replace("'",'')).strip('_')
 def named(maps):
     """{map: [(pack, file name without .png)]}. FFXIDB only shows maps of zones, named <zone>_<map number>; for Mappy see mappy.json."""
@@ -62,12 +72,30 @@ ABOUT={
  'dats-1024':"The maps as 1024x1024 DATs for XIPivot. Install them like the 2048x2048 version: put the folder ffxi-maps-upscaled in Windower4\\addons\\XIPivot\\data\\DATs\\ and add it to the overlays.",
  'images':"The maps as {size}x{size} PNG files, named after the area and the map number. For wikis and other tools.",
  'mappy':"The maps as {size}x{size} PNG files for Mappy. Copy the PNG files into Mappy's Maps folder. Mappy takes a PNG over a GIF of the same name, so your old maps can stay.",
+ 'ashita':"The maps as {size}x{size} GIF files for the Minimap plugin of Ashita. Put the GIF files in Ashita's plugins\\minimap\\maps\\ folder (make it if it is missing). NOT TESTED: this pack has never been tried with Ashita.",
  'ffxidb':"The maps as {size}x{size} PNG files for the FFXIDB minimap plugin of Windower. Put the PNG files in Windower4\\plugins\\FFXIDB\\map\\maps\\.",
 }
 def about(version,key,size):
     text=open('README.md',encoding='utf8').read(); credits=text.split('## Credits\n')[1].split('\n## ')[0].strip()
     credits=re.sub(r'\[([^\]]+)\]\(([^)]+)\)',r'\1 (\2)',credits)
     return f"ffxi-maps-upscaled {version}\nhttps://github.com/DutchProcrastinator/ffxi-maps-upscaled\n\n{ABOUT[key].format(size=size)}\n\nThese maps have not been tested in this form.\n\nCredits\n{credits}\n"
+def pack(version,out,key,size):
+    """Add the README to the folder of one pack and zip it."""
+    d=f'{out}/{key}-{size}'
+    open(f'{d}/README.txt' if key!='dats' else f'{d}/{MOD}/README.txt','w',newline='\r\n').write(about(version,'dats-1024' if key=='dats' else key,size))
+    # GitHub takes release files up to 2 GiB: a bigger pack goes into parts that unpack on their own.
+    files=sorted(os.path.relpath(os.path.join(p,f),d) for p,_,fs in os.walk(d) for f in fs if f!='README.txt')
+    parts=[[]]; size_=0
+    for f in files:
+        n=os.path.getsize(f'{d}/{f}')
+        if size_+n>1900<<20: parts.append([]); size_=0
+        parts[-1].append(f); size_+=n
+    readme=['README.txt'] if key!='dats' else [f'{MOD}/README.txt']
+    for i,part in enumerate(parts):
+        zp=os.path.abspath(f'{out}/{MOD}-{version}-{key}-{size}'+(f'-part{i+1}' if len(parts)>1 else '')+'.zip')
+        # PNGs are compressed already, so they are only stored.
+        subprocess.run(['7z','a','-tzip','-mx=5' if key=='dats' else '-mx=0','-mmt=on','-bso0','-bsp0',zp,*readme,*part],cwd=d,check=True)
+        print(os.path.basename(zp),f'{os.path.getsize(zp)/2**20:.0f} MiB',len(part),'maps')
 def main():
     version,datzip,out=sys.argv[1:4]
     maps=json.load(open('maps.json')); names=named(maps)
@@ -79,21 +107,7 @@ def main():
         jobs.append((e['map'],src,out,names[e['map']]))
     with ProcessPoolExecutor(8) as ex: made=list(ex.map(one,jobs))
     lossy=sorted(m for m,l in made if l); print(len(made),'maps,',len(lossy),'images taken from the DAT:',*lossy)
-    for key,size in[('dats',1024)]+[(k,s) for k in('images','mappy','ffxidb') for s in(2048,1024)]:
-        d=f'{out}/{key}-{size}'
-        open(f'{d}/README.txt' if key!='dats' else f'{d}/{MOD}/README.txt','w',newline='\r\n').write(about(version,'dats-1024' if key=='dats' else key,size))
-        # GitHub takes release files up to 2 GiB: a bigger pack goes into parts that unpack on their own.
-        files=sorted(os.path.relpath(os.path.join(p,f),d) for p,_,fs in os.walk(d) for f in fs if f!='README.txt')
-        parts=[[]]; size_=0
-        for f in files:
-            n=os.path.getsize(f'{d}/{f}')
-            if size_+n>1900<<20: parts.append([]); size_=0
-            parts[-1].append(f); size_+=n
-        readme=['README.txt'] if key!='dats' else [f'{MOD}/README.txt']
-        for i,part in enumerate(parts):
-            zp=os.path.abspath(f'{out}/{MOD}-{version}-{key}-{size}'+(f'-part{i+1}' if len(parts)>1 else '')+'.zip')
-            # PNGs are compressed already, so they are only stored.
-            subprocess.run(['7z','a','-tzip','-mx=5' if key=='dats' else '-mx=0','-mmt=on','-bso0','-bsp0',zp,*readme,*part],cwd=d,check=True)
-            print(os.path.basename(zp),f'{os.path.getsize(zp)/2**20:.0f} MiB',len(part),'maps')
+    for s in(2048,1024): gifs(out,s)
+    for key,size in[('dats',1024)]+[(k,s) for k in('images','mappy','ffxidb','ashita') for s in(2048,1024)]: pack(version,out,key,size)
     shutil.copy(datzip,f'{out}/{MOD}-{version}.zip')
 if __name__=='__main__': main()

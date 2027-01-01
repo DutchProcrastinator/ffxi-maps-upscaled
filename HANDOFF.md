@@ -2,6 +2,18 @@
 
 **Goal:** sharp 2048x2048 versions of every map that Remapster lacks, released as the map mod `ffxi-maps-upscaled`.
 
+## Resume here
+- **Goal:** release 1.2.0, with packs for other mods (agreed scope and state: `TASKS.md`). The packs are built; don't publish before the owner and Claude have tested them side by side on the test server.
+- **Done:** `packs.py` and `mappy.json` are committed and pushed; the ZIPs in `dat/release-v1.2.0/` were built with them and read back. The first Mappy naming (the game's map numbers) was wrong and is fixed; 20 random names were checked by eye.
+- **Not verified:** nothing is tried in Mappy, FFXIDB or in-game. In Mappy, check that the position marker lands right, especially on [S] maps rebuilt on Remapster's drawings.
+- **In progress:** nothing; only this note is uncommitted. No background jobs.
+- **Testing (started 2027-01-01):** the 353 FFXIDB 2048 PNGs are in `Windower4/plugins/FFXIDB/map/maps/` (empty before; delete them to undo); the test server was started (`../lsb-test-server/server.sh stop`). Then: 1024 set, 1024 DATs, Mappy.
+- **Other tools:** the Ashita Minimap pack is built (`dat/release-v1.2.0/*-ashita-*.zip`), not tested; ximap and boussole read the DATs through Pivot, not tried.
+- **Mappy:** v1.6.0 is unpacked in `dat/mappy-app/app/` (.NET program; the game's prefix has .NET Framework), not started yet. It must run in the game's Wine prefix.
+- **Open questions:** none.
+- **Note:** commit `12cc312` (daily Bluesky post workflow) appeared during the session and is not from this work.
+- **Next step:** when the owner wants to test, plan the side-by-side test of the packs (`TASKS.md`, `WORKFLOW.md` "Other packs").
+
 ## Completed (2027-01-01)
 - Built the 1.2.0 packs with the new `packs.py` into `dat/release-v1.2.0/` (ignored by Git). Every ZIP read back: sizes, counts and difference with the DATs. Mappy names are in `mappy.json`, matched with Mappy's images (the download was removed afterwards). Not published, not tried in Mappy, FFXIDB or in-game.
 
@@ -10,7 +22,7 @@
 - Released v1.1.1, fixing issue #1 (palette maps drew as stripes): `ffximap.py`. Issue answered and closed.
 
 ## Current state
-- No failing checks known, no uncommitted changes. The release zips are in `dat/`; the Ashita steps are only in the repository, not in a release.
+- No failing checks known. The release zips are in `dat/`; the Ashita steps are only in the repository, not in a release.
 - Not tried with Ashita. Seen in-game under Windower: only North Gustaberg [S], in its earlier version. The patched palette maps and the 35 rebuilt [S] maps are not seen in-game.
 - XIPivot's overlays: `remapster,XiView,ffxi-maps-upscaled`. XIVision is off, but keep its folder: `maplist.py` and `maps.py extract` read it. Undo: `settings.xml.bak-2026-12-27` next to `settings.xml`.
 - No permission was found for the borrowed maps; take a map out if its maker (or Remapster) asks.

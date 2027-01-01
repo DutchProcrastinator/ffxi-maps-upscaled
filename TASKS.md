@@ -8,7 +8,8 @@
 2. No permission was found for the borrowed maps from XIVision and XICombinedMaps (no license): take a map out if its maker asks.
 
 ## Release 1.2.0 (packs built 2027-01-01, not published)
-- Built in `dat/release-v1.2.0/` with `packs.py`: DATs in 1024 and 2048 (same content as v1.1.1), image, Mappy and FFXIDB ZIPs in both sizes.
+- Built in `dat/release-v1.2.0/` with `packs.py`: DATs in 1024 and 2048 (same content as v1.1.1), image, Mappy, FFXIDB and Ashita Minimap ZIPs in both sizes.
+- The Ashita pack is **not tested**; say so in the release notes and install steps.
 - Test them side by side on the test server, together with the owner. Nothing is tried in Mappy, FFXIDB or in-game.
 - Mappy names are matched with Mappy's images (`mappy.json`); check in Mappy that markers are at the right place.
 - Then publish: add install steps for the new packs to `INSTALL.md` and `README.md`, change the version there, and attach all ZIPs before publishing.
