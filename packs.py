@@ -72,13 +72,15 @@ ABOUT={
  'dats-1024':"The maps as 1024x1024 DATs for XIPivot. Install them like the 2048x2048 version: put the folder ffxi-maps-upscaled in Windower4\\addons\\XIPivot\\data\\DATs\\ and add it to the overlays.",
  'images':"The maps as {size}x{size} PNG files, named after the area and the map number. For wikis and other tools.",
  'mappy':"The maps as {size}x{size} PNG files for Mappy. Copy the PNG files into Mappy's Maps folder. Mappy takes a PNG over a GIF of the same name, so your old maps can stay.",
- 'ashita':"The maps as {size}x{size} GIF files for the Minimap plugin of Ashita. Put the GIF files in Ashita's plugins\\minimap\\maps\\ folder (make it if it is missing). NOT TESTED: this pack has never been tried with Ashita.",
+ 'ashita':"The maps as {size}x{size} GIF files for the Minimap plugin of Ashita. Put the GIF files in Ashita's plugins\\minimap\\maps\\ folder (make it if it is missing). NOT TESTED: this pack has never been tried with Ashita, and it is not checked whether the plugin numbers floors as Mappy does.",
  'ffxidb':"The maps as {size}x{size} PNG files for the FFXIDB minimap plugin of Windower. Put the PNG files in Windower4\\plugins\\FFXIDB\\map\\maps\\.",
 }
+TRIED='\n\nTried in the game in one area, Jugner Forest [S].'
+TESTED={'dats-1024':TRIED,'mappy':TRIED,'ffxidb':TRIED,'images':'','ashita':''}
 def about(version,key,size):
     text=open('README.md',encoding='utf8').read(); credits=text.split('## Credits\n')[1].split('\n## ')[0].strip()
     credits=re.sub(r'\[([^\]]+)\]\(([^)]+)\)',r'\1 (\2)',credits)
-    return f"ffxi-maps-upscaled {version}\nhttps://github.com/DutchProcrastinator/ffxi-maps-upscaled\n\n{ABOUT[key].format(size=size)}\n\nThese maps have not been tested in this form.\n\nCredits\n{credits}\n"
+    return f"ffxi-maps-upscaled {version}\nhttps://github.com/DutchProcrastinator/ffxi-maps-upscaled\n\n{ABOUT[key].format(size=size)}{TESTED[key]}\n\nCredits\n{credits}\n"
 def pack(version,out,key,size):
     """Add the README to the folder of one pack and zip it."""
     d=f'{out}/{key}-{size}'

@@ -2,13 +2,13 @@
 
 AI-upscaled maps for Final Fantasy XI that aren't included in Remapster.
 
-**[Download the latest release](https://github.com/DutchProcrastinator/ffxi-maps-upscaled/releases/latest)** and follow [INSTALL.md](INSTALL.md).
+**[Download the latest release](https://github.com/DutchProcrastinator/ffxi-maps-upscaled/releases/latest)** and follow [INSTALL.md](INSTALL.md). There are also [packs](INSTALL.md#other-packs) in 1024x1024, for Mappy, FFXIDB and Ashita's Minimap plugin (not tested), and as images.
 
 [XIVision](https://github.com/Mr-Sithel/XIVision) has labeled maps of 512x512 pixels. Remapster has sharp maps of 2048x2048, but not for every area. This project enlarges the maps that Remapster lacks to 2048x2048, for use as an overlay in the XIPivot add-on for Windower (Ashita should work too, but is [not tested](INSTALL.md#ashita-v4-not-tested)): 171 labeled maps, and 201 of the game's own maps that have no labeled version. The full list is in [MAPS.md](MAPS.md).
 
 Of these 372 maps, 35 of areas in the past ("[S]") are not enlarged but rebuilt: they use Remapster's sharp drawing of the same area in the present, with the [S] titles, labels and icons on top.
 
-**Status:** all 372 maps are finished and compared with the originals, and released together with 9 maps that were already sharp. Only North Gustaberg [S] was tried in-game so far, in its earlier upscaled version: its size was right and its redrawn labels showed up well. The 35 rebuilt [S] maps have not been seen in-game. At North Gustaberg [S]'s exit to Bastok Markets [S] your marker is outside the drawn land; that is in the game's own map too. The other maps are being checked while playing. Problems found while playing can be reported as an [issue](https://github.com/DutchProcrastinator/ffxi-maps-upscaled/issues).
+**Status:** all 372 maps are finished and compared with the originals, and released together with 9 maps that were already sharp. Only two have been tried in-game so far: North Gustaberg [S], in its earlier upscaled version, and Jugner Forest [S], one of the rebuilt ones. Their size was right and they showed up well. At North Gustaberg [S]'s exit to Bastok Markets [S] your marker is outside the drawn land; that is in the game's own map too. The other maps are being checked while playing. Problems found while playing can be reported as an [issue](https://github.com/DutchProcrastinator/ffxi-maps-upscaled/issues).
 
 This is a separate map mod, not a part of XIVision or another map pack. Many of the maps build on the labeled maps that XIVision collected from the community.
 
@@ -46,7 +46,7 @@ These are the map images themselves, not in-game screenshots. `compare.py` makes
 4. `run.py` does the rest: erase icons and text (AI upscalers misshape them), enlarge 4x with SeedVR2 7B in a local ComfyUI (`comfy.sh`), draw the text again as real text, and paste sharp icons.
 5. `remapster.py` rebuilds the 35 [S] maps on Remapster's drawings, after `pairs.py` and `paper.py`.
 6. `maps.py build` turns the results into DATs.
-7. `packs.py` makes the other release packs from them: smaller DATs, images, and files for Mappy and FFXIDB.
+7. `packs.py` makes the other release packs from them: smaller DATs, images, and files for Mappy, FFXIDB and Ashita's Minimap plugin.
 
 The commands and findings are in [WORKFLOW.md](WORKFLOW.md).
 
