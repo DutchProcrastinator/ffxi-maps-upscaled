@@ -1,0 +1,894 @@
+# rom_17_25
+T EAST RONFAURE
+S The Kingdom of
+s Southern
+s San d'Oria
+s Cheval River
+s Ranguemont
+s Pass
+S West *2
+S Ronfaure *2
+s King Ranperre's *2
+s Tomb (Exit)
+s Tomb
+I Cheval River
+s Stone Monument
+s Cavernous Maw
+# rom_17_26
+T LA THEINE PLATEAU
+S West
+S Ronfaure
+s Ordelle's Caves *2
+s Ordelle's
+s Caves
+I The Ephemere
+b Tumbling Truffle
+s Stone Monument
+S Jugner
+S Forest
+I Crag of Holla
+s Cermet Headstone
+b Lumbering Lambert
+b Bloodtear Baldurf
+s Fallen Egg
+s spawn location
+s ???
+s (Summoner Job Quest)
+S Valkurm
+S Dunes
+# rom_17_27
+T VALKURM DUNES
+S La Theine
+S Plateau
+s ??? *3
+s (SAM AF)
+b Golden Bat *2
+b Valkurm Emperor
+s Gustav Tunnel
+I Whitebone @134,279
+I Sands @134,297
+I Sands @274,293
+I Siren @274,279
+S Selbina
+s Song Rune
+s (WHM AF1)
+s Stone Monument
+s Lufaise Meadows
+s (Swirling Vortex)
+S Konschtat
+S Highlands
+# rom_17_28
+T JUGNER FOREST
+s King Ranperre's Tomb
+I Lake Mechicume
+S Carpenters' *2
+S Landing *2
+S Batallia
+S Downs
+I Spore Hollow @334,196
+I Maiden's Spring @50,209
+S La Theine
+S Plateau
+I Tisaret River
+s Cavernous Maw
+s Stone Monument
+s Davoi
+# rom_17_29
+T BATALLIA DOWNS
+s Beaucedine Glacier
+I Aged Arbor
+b Tottering Toby
+b Lumber Jack
+S The Grand
+S Duchy of @403,261
+L Jeuno
+S Jugner
+S Forest
+I Artisan Bridge
+s Eldieme Necropolis
+s Cavernous Maw
+I Lord Bolicevre Bridge
+b Ahtu
+s Stone Monument
+S Rolanberry
+S Fields
+# rom_17_30
+T NORTH GUSTABERG
+s Palborough Mines
+S Konschtat
+S Highlands
+I Drachenfall
+s Oldton Movalpolos
+s Monument
+s Stone Monument
+s (Dangruf Wadi)
+s Dangruf
+s Wadi
+I Zeikt Creek
+s Port Bastok
+S The Republic of
+I Obere Creek
+s ??? *2
+s Siren's Tear
+s Gambilox Wanderling
+s (THF AF2)
+S South *2
+S Gustaberg *2
+s Cavernous Maw
+# rom_17_31
+T SOUTH GUSTABERG
+S North *2
+S Gustaberg *2
+S The Republic of
+s Bastok Markets
+s Bastok Mines
+I The Fumaroles @92,262
+I Vomp Hill
+I Morhen
+I Lighthouse
+s Dangruf Wadi
+b Leaping Lizzy
+b Carnero
+s Goblin Camp
+s ???
+s Bubbly Bernie
+s Stone Monument
+# rom_17_32
+T KONSCHTAT HIGHLANDS
+S Valkurm Dunes
+S Pashhow Marshlands
+s Sign Post
+s (Quest "The Signpost
+s Marks the Spot")
+b Stray Mary
+b Rampaging Ram
+b Steelfleece Baldarich
+b Bendigeit Vran
+s Stone Monument
+s Gusgen
+s Mines
+s ??? *2
+s Forger
+s (SAM Job Quest)
+I Crag of Dem
+b Haty
+s Tattered mission orders @58,337
+s (Quest "Past Perfect") @58,349
+S North
+S Gustaberg
+# rom_17_33
+T PASHHOW MARSHLANDS
+S Rolanberry
+S Fields
+I Hoaxmarsh
+I Aughtmarsh
+s Stone Monument
+I Luremarsh @315,240
+I Rotmarsh @116,274
+s Cavernous Maw
+s Beadeaux
+I Hexmarsh @308,358
+S Konschtat
+S Highlands
+# rom_17_34
+T ROLANBERRY FIELDS
+S Batallia @264,25
+S Downs @264,39
+S The Grand @365,26
+S Duchy of @365,42
+L Jeuno
+S Sauromugue @429,73
+S Champaign @429,87
+I Lord Bolicevre Bridge
+I Market Bridge @343,94
+I Great Jeuno @417,135
+I Bridge
+b Silk Cataerpillar
+I Fountain *2
+I of Promises
+I of Partings
+s Stone Monument
+b Black Triple Bats
+I Dietmund's Field
+b Drooling Daisy
+b Simurgh
+s Crawlers'
+s Nest
+S Pashhow @152,437
+S Marshlands
+s Cavernous Maw
+
+# rom_17_35
+T BEAUCEDINE GLACIER
+s Fei'Yin
+s Trino-Samarino
+S Xarcabard
+s Pso'Xja
+b Gargantua
+b Nue
+s Lv. 40 cap
+s Lv. 50 cap
+s Lv. 60 cap
+s Outpost
+b Kirata @225,375
+s Ranguemont Pass
+S Batallia
+S Downs
+# rom_17_36
+T XARCABARD
+s Boreal Tiger
+S Uleguerand
+S Range
+s Boreal Coeurl
+b Shadow Eye
+s Castle Zvahl
+s Bailey
+s ???
+s Chaos Elemental
+s (BLM AF1)
+S Beaucedine
+S Glacier
+s Teleport-Vahzl Crystal
+s Perinnial Snow
+s (Bard AF3)
+s Outpost
+s Boreal Hound
+# rom_17_39
+T WEST SARUTABARUTA
+s Outer Horutoto Ruins *2
+S East *2
+S Sarutabaruta *2
+b Nunyenunc
+s Inner Horutoto Ruins
+b Tom Tit Tat
+I Hillock
+s Windurst Waters
+S The Federation of
+s Giddeus
+s Stone Monument
+s Port Windurst
+s Cavernous Maw
+# rom_17_40
+T EAST SARUTABARUTA
+S Tahrongi Canyon
+s Outer Horutoto Ruins *2
+S West *2
+S Sarutabaruta *2
+s Stone Monument
+I Zanbibi River
+b Spiny Spipi
+S The Federation of
+s Inner Horutoto Ruins
+I Nompipi River
+b Sharp-Eared Ropipi
+I Lake
+I Tepokalipuka
+s Windurst
+s Woods
+# rom_17_41
+T TAHRONGI CANYON
+S Meriphataud
+S Mountains
+s Maze of Shakhrami
+s Stone Monument
+I Crag of Mea
+s Tahrongi Cacti
+b Serpopard Ishtar
+S Buburimu
+S Peninsula
+s ???
+s Yara Ma Yha Who
+s Luck Rune
+S East
+S Sarutabaruta
+# rom_17_42
+T BUBURIMU PENINSULA
+s Stone Monument
+s Maze of Shakhrami
+s Labyrinth
+s of Onzozo
+S Tahrongi
+S Canyon
+I Shoya Dunes @352,211
+b Buburimboo
+I Kibubu
+I Lighthouse
+b Helldiver
+S Bibiki
+S Bay
+I Khoonta
+I Dunes
+S Mhaura
+s Song Rune
+s ???
+# rom_17_43
+T MERIPHATAUD MOUNTAINS
+S Sauromugue
+S Champaign
+S The Sanctuary
+S of Zi'Tah
+I Drogaroga's Spine
+s Castle Oztroja
+s ???
+s (DRG Job Quest)
+b Daggerclaw Dracos
+b Waraxe Beak
+s Stone Monument
+s Cavernous Maw
+S Tahrongi
+S Canyon
+# rom_17_44
+T SAUROMUGUE CHAMPAIGN
+s Cavernous Maw
+S The Grand
+S Duchy of Jeuno
+s Towers with ???
+s Climbpix Highrise
+s (THF AF2)
+I Harbor Bridge
+I Great Jeuno Bridge @47,231
+I Gausebit
+I Mountains
+s Tiger Bones
+s (RNG Job Quest)
+S Rolanberry
+S Fields
+s Stone Monument
+b Roc
+s Garlaige Citadel *2
+s (Exit)
+S Meriphataud
+S Mountains
+# rom_17_47
+T QUFIM ISLAND
+s Behemoth's
+s Dominion
+s Misareux Coast
+s (Swirling Vortex)
+S Defkfutt's
+S Tower
+s Night flowers
+s (BST Job QUEST)
+S The Grand
+S Duchy of Jeuno
+s Giant Footprint
+# rom_17_48
+T BEHEMOTH'S DOMINION
+s ???
+s Doglix Muttsnout
+s Picklix Longindex
+s Moxnix Nightgoggle
+s (WAR AF3)
+b Behemoth
+b King Behemoth
+S Qufim Island
+s Cermet Headstone
+# rom_17_51
+T GHELSBA OUTPOST
+b Orcish Wallbreacher
+b Orcish Barricader
+b Thousandarm
+b Deshuglesh
+s Fort Ghelsba
+s Yughott Grotto
+S West Ronfaure
+# rom_17_53
+T FORT GHELSBA
+s Yughott Grotto *3
+s Ghelsba Outpost
+b Hundredscar Hajwaj
+# rom_17_54
+T YUGHOTT GROTTO
+s Fort Ghelsba *2
+s Ghelsba Outpost
+b Ashmaker Gotblut
+# rom_17_55
+T PALBOROUGH MINES
+S North
+S Gustaberg
+s Elevator
+s (F3)
+# rom_17_56
+T PALBOROUGH MINES
+b Bu'Ghi Howlblade
+# rom_17_57
+T PALBOROUGH MINES
+b Zi'Ghi Boneeater
+s Refiner @189,192
+s Old Toolbox
+s Zeruhn Mines
+s (Boat)
+s Elevator
+s (F1)
+s Ni'Ghu Nestfender
+s (WAR AF2)
+s Waughroon Shrine *2
+s (Exit)
+s Mythril Seam
+# rom_17_59
+T GIDDEUS
+S West
+S Sarutabaruta
+s Ghoo Pakya
+s Laa Mozi
+s Drop *3
+b Hoo Mjuu the Torrent
+s Giddeus Spring *2
+s Balga's Dais
+b Vuu Puqu the Beguiler
+b Juu Duzu the
+b Whirlwind
+s ???
+s Vaa Huja the Erudite
+s (DRK AF1)
+# rom_17_60
+T GIDDEUS
+s Storage Room
+# rom_17_62
+T BEADEAUX
+b Ga'Bhu Unvanquished @359,145
+s Go' Bhugascon
+s spawn location *2
+b Bi'Gho Headtaker
+S Pashhow
+S Swamp
+s ???
+b Da'Dha Hundredmask
+s De'Vyu Headhunter
+b Ge'Dha Evileye
+b Zo'Khu Blackcloud
+s The Mute
+s The Afflictor
+# rom_17_63
+T BEADEAUX
+s Qulun Dome *3
+s The Mute
+s The Afflictor
+# rom_17_65
+T QULUN DOME
+b Ruby Quadav *2
+b Adaman Quadav
+b Diamond Quadav
+b Za'Dha Adamantking
+s ???
+s Quadav Crest
+s (Quest "Whence Blows
+s the Wind" - Genkai 3)
+s Beadeaux *3
+s Magicite
+s The Mute
+s The Afflictor
+# rom_17_66
+T DAVOI
+b Poisonhand Gnadgad @36,162
+S Jugner
+S Forest
+s Bilopdop
+s (MNK AF2)
+s (Davoi Report)
+s Screaming Pong
+b Dirtyhanded
+b Gochakzuk
+b Purpleflash
+b Brukdok @72,314
+s Wailing
+s Pond
+b Hawkeyed Dnatbat
+s Disused Well
+s (PLD Job Quest)
+s Village Well
+s One-Eyed Gwajbo @147,365
+s Three-Eyed Prozpuz @148,377
+s (PLD AF3)
+s Monastic Cavern
+b SteelBiter Gudrud
+s Hide Flap
+s Gavotvut
+s Barakbok
+s (WAR AF1)
+s Howling Pond
+# rom_17_67
+T MONASTIC CAVERN
+s Magicite
+b Orcish Warlord *2
+b Orcish Hexspinner
+b Orcish Overlord
+b Overlord Bakgodek
+s Davoi
+# rom_17_68
+T CASTLE OZTROJA
+s Brass Door *2
+s Altar Room
+s Password #2 for
+s the brass door on F4
+# rom_17_69
+T CASTLE OZTROJA
+S Meriphataud
+S Mountains
+s Brass door
+s Password #1 for
+s the brass door on F4
+b Moo Ouzi the Swiftblade
+# rom_17_70
+T CASTLE OZTROJA
+s Brass Door
+s Password #3 for
+s the brass door on F4
+s Leveler combination
+s for Brass door
+b Yaa Haqa the Profane
+# rom_17_71
+T CASTLE OZTROJA
+# rom_17_72
+T ALTAR ROOM
+s Castle Oztroja *2
+s Magicite
+# rom_17_84
+T DELKFUTT'S TOWER
+S ~First Floor~
+s Land (a)
+b Epialtes
+S Qufim Island
+# rom_17_85
+T DELKFUTT'S TOWER
+S ~Second Floor~
+s Drop (a)
+b Hippolytos
+s Land (b)
+# rom_17_86
+T DELKFUTT'S TOWER
+S ~Third Floor~
+s Middle Delkfutt's Tower
+b Eurymedon
+s Exit From Middle
+s Delkfutt's Tower *2
+s Middle
+s Drop (b)
+# rom_17_87
+T DELKFUTT'S TOWER
+S ~Fourth Floor~
+b Eurytos
+s Lower Delkfutt's Tower *2
+s Land (c)
+s Lower Delkfutt's
+s Tower
+# rom_17_88
+T DELKFUTT'S TOWER
+S ~Fifth Floor~
+s Drop (c)
+b Polybotes
+# rom_17_89
+T DELKFUTT'S TOWER
+S ~Sixth Floor~
+s Teleport from
+b Rhoitos
+# rom_17_90
+T DELKFUTT'S TOWER
+S ~Seventh Floor~
+b Ophion
+s Land (d)
+# rom_17_91
+T DELKFUTT'S TOWER
+S ~Eighth Floor~
+b Rhoikos
+s Drop (d)
+# rom_17_92
+T DELKFUTT'S TOWER
+S ~Ninth Floor~
+s Upper Delkfutt's Tower
+b Ogygos
+# rom_17_93
+T DELKFUTT'S TOWER
+S ~Tenth Floor~
+s Middle Delkfutt's Tower
+b Mimas
+b Porphyrion
+s Elevator
+b Enkelados
+# rom_17_94
+T DELKFUTT'S TOWER
+S ~Eleventh Floor~
+b Ixtab
+b Pallas
+# rom_17_95
+T DELKFUTT'S TOWER
+S ~Twelfth Floor~
+b Ixtab
+b Alkyoneus
+s Stellar Fulcrum
+# rom_17_96
+T DELKFUTT'S TOWER
+S ~Basement~
+s Windurst
+s Ambassador *3
+s Stairs from Tenth floor
+s San d'Oria
+s Bastok
+# rom_17_101
+T CASTLE ZVAHL BAILEYS
+s Xarcabard
+s Torch
+s (Dark Spark)
+# rom_17_112
+T BOSTAUNIEUX OUBLIETTE
+S Chateau d'Oraguille
+s Drop
+# rom_17_113
+T BOSTAUNIEUX OUBLIETTE
+S West Ronfaure
+# rom_17_114
+T BOSTAUNIEUX OUBLIETTE
+s ???
+s Bodach
+s (Asuran Fists WS)
+# rom_17_120
+T ZERUHN MINES
+s Palborough Mines
+s (Boat exit)
+S Korroloka
+S Tunnel
+S Bastok Mines
+s Gates
+# rom_18_8
+T KING RANPERRE'S TOMB
+s Strange
+s Apparatus
+b Vrtra
+b Cemetery Cherry
+b Corrupted Soffeil
+b Corrupted Ulbrig
+b Corrupted Yorgos
+# rom_18_9
+T DANGRUF WADI
+s North Gustaberg
+s (Zeikt Creek)
+s ??? *4
+s Grasslix
+s (THF AF2) *3
+b Geyser Lizard
+s Saltlix
+s Dangruf Stone
+S South Gustaberg
+s Strange
+s Apparatus
+s Geyser
+s Eggvix
+s Spawn locations
+s for
+s Chocoboleech
+# rom_18_10
+T DANGRUF WADI
+s North Gustaberg
+s (Zeikt Creek)
+s ??? *4
+s Grasslix
+s (THF AF2) *3
+b Geyser Lizard
+s Saltlix
+s Dangruf Stone
+S South Gustaberg
+s Strange
+s Apparatus
+s Geyser
+s Eggvix
+s Spawn locations
+s for
+s Chocoboleech
+# rom_18_11
+T KING RANPERRE'S TOMB
+S East Ronfaure
+S Jugner Forest
+b Crypt Ghost
+b Goblin Gruel
+b Spook
+s Tomb Stone
+# rom_18_12
+T KING RANPERRE'S TOMB
+s Strange
+s Apparatus
+b Vrtra
+b Cemetery Cherry
+b Corrupted Soffeil
+b Corrupted Ulbrig
+b Corrupted Yorgos
+# rom_18_13
+T KING RANPERRE'S TOMB
+S East Ronfaure
+S Jugner Forest
+b Crypt Ghost
+b Goblin Gruel
+b Spook
+s Tomb Stone
+# rom_18_14
+T DANGRUF WADI
+s North Gustaberg
+s (Zeikt Creek)
+s ??? *4
+s Grasslix
+s (THF AF2) *3
+b Geyser Lizard
+s Saltlix
+s Dangruf Stone
+S South Gustaberg
+s Strange
+s Apparatus
+s Geyser
+s Eggvix
+s Spawn locations
+s for
+s Chocoboleech
+# rom_18_15
+T HORUTOTO RUINS
+S ~Amaryllis Tower~
+S West Sarutabaruta
+s West Sarutabaruta
+# rom_18_18
+T HORUTOTO RUINS
+S ~Lily Tower~
+S East
+S Sarutabaruta
+s East Sarutabaruta
+s Cracked Wall *2
+# rom_18_23
+T THE ELDIEME NECROPOLIS
+b Skull of Pride
+S Batallia Downs
+s Batallia Downs
+# rom_18_24
+T THE ELDIEME NECROPOLIS
+S Batallia Downs
+s Batallia Downs
+s Levers
+s Gates
+s Gravestone
+# rom_18_25
+T THE ELDIEME NECROPOLIS
+S Batallia Downs *6
+s Batallia Downs *5
+b Skull of Greed
+b Skull of Gluttony
+b Skull of Wrath
+b Skull of Envy
+b Anemone
+b Skull of Lust
+b Lich C Magnus
+s Human Bones
+s Apparatus
+s Lich C Magnus
+s ??? Spwan locations for
+s Quest:
+s "Acting In Good Faith"
+s ??? for Quest:
+s "Girl in the Looking Glass"
+# rom_18_26
+T GUSGEN MINES
+b Pulverized Pfeffer
+b Smothered Schmidt
+S Konschtat
+S Highlands
+s Oldtown Movalpolos
+# rom_18_27
+T GUSGEN MINES
+s Drop
+s Strange
+s Apparatus
+b Crushed Krause
+s ??? Spawn locations
+s for
+s Aroma Fly
+# rom_18_28
+T GUSGEN MINES
+b Wounded Wurfel
+b Burned Bergmann
+b Asphixiated Amset
+s Clay
+s (Mhura Quest)
+s Drop
+b Foul Meat
+s Land
+s ??? Spawn locations
+s for
+s Aroma Fly
+# rom_18_29
+T GUSGEN MINES
+s ??? *2
+s Wandering Ghost
+s (MNK AF1)
+s Teleport-Holla
+b Juggeler Hecatomb
+s ??? Spawn locations
+s for
+s Aroma Fly
+# rom_18_30
+T CRAWLERS' NEST
+b Matron Crawler
+b Guardian Crawler
+S Rolanberry
+S Fields
+s Rolanberry
+s Fields
+# rom_18_31
+T CRAWLERS' NEST
+b Demonic Tiphia
+s Rolanberry Fields
+S Rolanberry
+S Fields
+b Awd Goggie
+b Drone Crawler
+b Guardian Crawler
+s ???
+s (RDM AF2)
+# rom_18_32
+T MAZE OF SHAKHRAMI
+S Attohwa Chasm
+s Rockwell
+S Tahrongi Canyon
+S Buburimu Peninsula
+s ??? Spawn locations
+s for
+s Aroma Crawler
+# rom_18_33
+T MAZE OF SHAKHRAMI
+s Fossil Rock
+b Argus
+s Strange
+s Apparatus
+s ???
+s Ichorous Ire
+b Leech King
+s Iron Door
+# rom_18_34
+T GARLAIGE CITADEL
+b Serket
+# rom_18_42
+T GARLAIGE CITADEL
+S Sauromugue
+S Champaign
+s Banishing Gate #1
+s ???
+s Divine paint
+# rom_18_43
+T GARLAIGE CITADEL
+s Sauromugue Champaign
+s Banishing Gate #3
+s Banishing Gate #2
+b Old Two-Wings
+b Skewer Sam
+# rom_18_44
+T GARLAIGE CITADEL
+s Strange
+s Apparatus
+# rom_18_45
+T HORUTOTO RUINS
+S ~Beetle's Burrow~
+b Magicked Bones
+s Mahogany Door
+b Balloon
+b Maltha
+# rom_18_46
+T HORUTOTO RUINS
+S ~Rose Tower~
+S West Sarutabaruta
+s West Sarutabaruta
+s Three Mage Gate
+# rom_18_47
+T CASTLE OZTROJA
+b Yagudo High Priest
+b Yagudo Templar
+b Yagudo Avatar @60,156
+b Tzee Xicu the Manifest @60,168
+s Brass Door *2
+s Trap Door
+s (Drop to lower area)
+s ??? *2
+s Huu Xalmo the Savage
+s (MNK AF3)
+s Yagudo Crest
+s Passwords:
+b Domi Puqu Gadu Deggi Mjuu Xalmo
+b Haqa Mong Ouzi Duzu Buxu Quu
+b Misu Xicu Ovzi Duxo Zhuu @153,431
+# rom_18_49
+T HORUTOTO RUINS
+S ~Rose Tower~
+s Toraimarai Canal

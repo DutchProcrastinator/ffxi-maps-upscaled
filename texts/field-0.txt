@@ -1,0 +1,21 @@
+# rom_17_24
+T WEST RONFAURE
+S The Kingdom of
+L SAN D'ORIA
+s Ghelsba
+s Outpost
+s Northern
+s San d'Oria
+s Southern
+s San d'Oria
+S East *2
+S Ronfaure *2
+s Bostaunieux
+s Oubliette (Exit)
+S Outpost
+s Stone Monument
+s ???
+s Lost documents
+I Knightwell
+S La Theine
+S Plateau

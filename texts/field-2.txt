@@ -1,0 +1,547 @@
+# rom_18_51
+T CASTLE OZTROJA
+b Quu Domi the Gallant @332,220
+# rom_18_52
+T CASTLE OZTROJA
+b Mee Deggi the Punisher
+s Altar Room
+s (Exit)
+# rom_18_98
+T CASTLE ZVAHL BAILEYS
+s Castle Zvahl Keep
+# rom_18_99
+T CASTLE ZVAHL BAILEYS
+b Duke Haborym
+b Marquis Allocen
+b Grand Duke Batym
+b Marquis Amon
+# rom_18_107
+T CASTLE ZVAHL KEEP
+s Door for BLM AF3
+s Castle Zvahl Baileys
+# rom_18_108
+T CASTLE ZVAHL KEEP
+# rom_18_109
+T CASTLE ZVAHL KEEP
+b Baronet Romwe
+b Baron Vapula
+b Count Bifrons
+b Viscount Morax
+# rom_18_110
+T CASTLE ZVAHL KEEP
+s Throne Room
+# rom_18_111
+T CRAWLERS' NEST
+b Queen Crawler
+s Strange
+s Apparatus
+# rom_18_112
+T YUGHOTT GROTTO
+s Fort Ghelsba *2
+s Ghelsba Outpost
+b Ashmaker Gotblut
+# rom_18_113
+T YUGHOTT GROTTO
+s Fort Ghelsba
+s Horlais Peak *2
+s (Hot Springs)
+# rom_18_116
+T THE ELDIEME NECROPOLIS
+S Batallia Downs *6
+s Batallia Downs *5
+b Skull of Greed @189,153
+b Skull of Gluttony @182,176
+b Skull of Wrath @182,199
+b Skull of Envy @32,220
+b Skull of Lust @225,397
+b Anemone @116,301
+s Apparatus @241,379
+s Human Bones @421,376
+s Lich C Magnus @421,388
+b Lich C Magnus @394,420
+s ??? Spwan locations for
+s Quest:
+s "Acting In Good Faith"
+s ??? for Quest:
+s "Girl in the Looking Glass"
+# rom_18_117
+T GUSGEN MINES
+s Drop
+s Strange
+s Apparatus
+b Crushed Krause
+s ??? Spawn locations
+s for
+s Aroma Fly
+# rom_18_118
+T CRAWLERS' NEST
+b Queen Crawler
+s Strange
+s Apparatus
+# rom_18_119
+T MAZE OF SHAKHRAMI
+s Fossil Rock
+s ???
+s Ichorous Ire
+s Iron Door
+s Strange
+s Apparatus
+b Argus
+b Leech King
+# rom_18_120
+T GARLAIGE CITADEL
+s Strange
+s Apparatus
+# rom_242_60
+T KONSCHTAT HIGHLANDS
+# rom_242_61
+T TAHRONGI CANYON
+# rom_242_62
+T LA THEINE PLATEAU
+# rom_254_56
+T ATTOHWA CHASM
+I Parradamo
+I Tor
+I Kabhukka's
+I Claws
+# rom_254_57
+T MISAREAUX COAST
+I Cascade
+I Edellaine
+I River
+# rom_254_58
+T VUNKERL INLET
+I Ludiwa Spring
+I Mernjar Spring
+# rom_258_125
+T WESTERN ALTEPA DESERT
+I The Oasis
+I of Hubol
+# rom_267_117
+T XARCABARD
+# rom_282_123
+T THE SANCTUARY OF ZI'TAH
+S Ro'Maeve
+S Meriphataud
+S Mountains
+s ??? *3
+s Greenman
+s (Steel Cyclone WS)
+s Cermet Headstone @227,160
+b Keeper of Halidom @333,170
+s Guardian Treant
+s (SAM Job Quest)
+s Isonade
+s (SAM AF1)
+s Dragon's Aery
+s (Exit)
+s Boyahda Tree *2
+# rom_282_125
+T YUHTUNGA JUNGLE
+I Gemini Falls
+I Hidden Valley
+S Kazham
+S Yhoator
+S Jungle
+s Ifrit's Cauldron
+s Blue Rafflesia *3
+s Sea Serpent
+s Grotto
+s Luck Rune
+# rom_282_126
+T YHOATOR JUNGLE
+I Bloodlet
+I Spring @414,309
+I Teardrop
+I Temple @302,377
+I of Uggalepih @285,391
+S Yuhtunga
+S Jungle
+s Ifrit's Cauldron *2
+s Den of Rancor
+s ??? *2
+s Kappa Akuso
+s Kappa Biwa
+s Kappa Bonze
+s (NIN AF3)
+s Teleport-Yhoat Crystal
+s Temple of Uggalepih
+s Opo-opo brew
+s (Quest "Stop Your Whining")
+# rom_283_1
+T RU'AUN GARDENS
+s Ark Angel HM
+s Ark Angel MR
+s Ark Angel EV
+s Ark Angel TT
+s Ark Angel GK
+s Zipacna
+s Hall of the Gods
+s Ollas, Mother Globe @306,370
+s Kirin @305,393
+s Byakko
+s Faust, Ulli
+# rom_283_2
+T THE BOYAHDA TREE
+b Unut
+b Aquarius
+b Ellyllon
+s The Sanctuary
+s of Zi'Tah
+S The Sanctuary
+S of Zi'Tah
+# rom_283_3
+T THE BOYAHDA TREE
+s Cloister of
+s Storms
+# rom_283_4
+T THE BOYAHDA TREE
+b Ancient Goobbue
+s ???
+s Beet Leafhopper
+s (Detonator WS)
+# rom_283_5
+T THE BOYAHDA TREE
+s Dragon's Aery
+b Voluptuous Vivian
+b Leshonki
+# rom_283_7
+T TEMPLE OF UGGALEPIH
+s Yhoator Jungle *3
+S Yhoator
+S Jungle
+s Paintbrush room
+b Flauros
+b Sozu Sarberry
+s Stone Picture Frame @63,278
+s Trompe L'Oeil
+s ???
+s Death from Above
+s Room to reset Tonberry
+s hate for "Everone's Grudge"
+# rom_283_8
+T TEMPLE OF UGGALEPIH
+s Yhoator Jungle
+S Yhoator
+S Jungle
+s Sacrifical Chamber
+s (Exit)
+s ??? *2
+s Habetrot
+s Wooden Gate
+s Den Of Rancor *3
+s Granite Door (2)
+s Picture Frame
+s Beryl-footed Molberry
+b Tonberry King
+b Sozu Terberry
+s Uggalepih Whistle
+s ??? Spawn locations
+s ???
+s Ancient verse of Uggalepih
+s Windurst Mission 9-2
+# rom_283_9
+T TEMPLE OF UGGALEPIH
+s ??? *2
+s Sacrifcial Goblet
+s Yhoator Jungle
+S Yhoator
+S Jungle
+b Sozu Rogberry
+s Yallery Brown
+s (Decimation WS)
+s Den Of Rancor
+s Ugglepiah offering
+s ??? spawn locations
+# rom_283_10
+T TEMPLE OF UGGALEPIH
+s ???
+s Crimson-tooth Pawberry
+# rom_283_21
+T KORROLOKA TUNNEL
+S Zeruhn Mines
+s Giant Clam
+s ??? Spawn location for
+s Morion Worm
+# rom_283_22
+T KORROLOKA TUNNEL
+S Eastern
+S Altepa Desert
+s Giant Clam
+s ??? Spawn location for
+s Morion Worm
+# rom_283_23
+T KORROLOKA TUNNEL
+s Giant Clam
+b Falcatus Aranei
+s ??? Spawn location for
+s Morion Worm
+# rom_283_24
+T KORROLOKA TUNNEL
+b Cargo Crab Colin
+b Jammer Leech
+# rom_283_25
+T KORROLOKA TUNNEL
+S Western
+S Altepa Desert
+s ??? *2
+s Metallic Slime
+s Odd Coral
+s (Ninja Quest)
+s Giant Clam
+# rom_283_26
+T KUFTAL TUNNEL
+s ??? *2
+s Cancer
+s Bastok M-8
+S Western
+S Altepa Desert
+# rom_283_27
+T KUFTAL TUNNEL
+S Cape Teriggan
+b Bloodthirster Madkix
+s ???
+s Kettenkaefer
+s (Tachi: Kasha WS)
+b Sabotender
+b Mariachi
+b Amemet
+b Guivre
+# rom_283_28
+T KUFTAL TUNNEL
+b Pelican
+# rom_283_29
+T KUFTAL TUNNEL
+b Phantom Worm
+b ??? Appear area
+b Yowie
+b Arachne
+# rom_283_30
+T SEA SERPENT GROTTO
+s Norg
+S Yuhtunga
+S Jungle
+s Cracked Wall *3
+s ???
+b Masan
+b Namtar
+b Wuur the Sandcomber
+b Fyuu tha Seabellow
+s Ornamented Door
+s Mythril Door
+s Gold Door
+s Silver Door
+# rom_283_31
+T SEA SERPENT GROTTO
+s ???
+b Seww the Squidlimbed
+b Qull the Shellbuster @378,284
+s Silver Door
+# rom_283_32
+T SEA SERPENT GROTTO
+b Mouu the Waverider
+b Sea Hog
+b Pahh the Gullcaller
+b Worr the Clawfisted
+b Voll the Sharkfinned
+s Mythril Door
+# rom_283_33
+T SEA SERPENT GROTTO
+s Gold Door
+b Yarr the Pearleyed
+b Novv the Whitehearted
+b Zuug the
+b Shoreleaper
+b Denn the Orcavoiced
+b Charybdis
+s Cracked Wall
+# rom_283_34
+T SEA SERPENT GROTTO
+s ???
+s Water Leaper
+s (Impulse Drive WS)
+s Cracked Wall
+b Coral Sahagin
+b Abyss Sahagin
+b Ocean Sahagin
+# rom_283_64
+T GUSTAV TUNNEL
+S Valkurm Dunes
+S Cape Teriggan
+b Goblinsavior Heronex
+b Bune
+# rom_283_65
+T GUSTAV TUNNEL
+b Amikiri
+b Baobhan Sith @384,190
+b Taxim
+b Ungur
+b Wyvernpoacher Drachlox
+s ???
+s Baronial Bat @362,296
+s (Evisceration WS)
+# rom_283_76
+T BIBIKI BAY
+I Sunset Docks
+S Buburimu
+S Peninsula
+s ???
+s Dalham
+# rom_283_77
+T BIBIKI BAY
+S ~Purgonorgo Isle~
+I Mt.
+I Tokopekko
+s ???
+s Deed to Purgonorgo Isle @346,293
+s (Quest "One Good Deed") @346,305
+# rom_283_78
+T ULEGUERAND RANGE
+b Jormungand
+s Bearclaw
+s Pinnacle
+I Thousandfall
+I Ridge
+S Xarcabard
+s ???
+s Geush Urvan
+s Buffalostalker
+s Dodzbraz
+s Rabbit footprint
+s spawn area
+s (Full Moon)
+s Eternal Ice
+s Drop to underground
+s ??? for map quest
+s Chamneat Spring
+s Ledges
+# rom_283_79
+T ATTOHWA CHASM
+s Boneyard Gully
+I Parradamo
+I Tor
+I Kabhukka's
+I Claws
+s Maze of Shakhrami
+s Loose Sand
+s Lioumere
+s (CoP M3-3)
+s Cradle of Rebirth
+s ???
+s Feeler Antlion
+s Starting point
+s Luminant
+s (Appearing locations)
+# rom_283_80
+T PSO'XJA
+s Beaucedine Glacier
+S Beaucedine
+S Glacier
+s Elevator to Basement
+# rom_283_81
+T PSO'XJA
+s Beaucedine Glacier
+S Beaucedine
+S Glacier
+s Elevator to Basement
+# rom_283_82
+T PSO'XJA
+s Disappearing tiles
+s (Changes every
+s seconds)
+s Moving floor
+S Beaucedine
+S Glacier
+s Beaucedine Glacier
+# rom_283_83
+T PSO'XJA
+s Elevator to Basement
+s Moving floor
+# rom_283_84
+T PSO'XJA
+s Stairs down
+s Crystal receptor
+s Elevator to
+s Avatar Gate
+s Drop
+s ???
+s Gargoyle-Lambda
+s Gargoyle-Mu
+s (Blue Bracelet)
+s Stone Door
+s (Green)
+# rom_283_85
+T PSO'XJA
+s Platforms controlled
+s by the Crystal receptor
+s Stairs up
+s Beaucedine Glacier
+S Beaucedine @339,308
+S Glacier
+s Land @176,317
+s Drop @205,345
+s Stone Door
+s (Blue) @275,354
+# rom_283_86
+T PSO'XJA
+s ???
+s Gargoyle-Iota @315,193
+s Gargoyle-Kappa @315,205
+s (Green Bracelet)
+s Land
+# rom_283_87
+T PSO'XJA
+S Beaucedine
+S Glacier
+s Beaucedine Glacier
+# rom_283_88
+T PSO'XJA
+S Beaucedine
+S Glacier
+s Beaucedine Glacier
+# rom_283_89
+T PSO'XJA
+S Beaucedine
+S Glacier
+s Beaucedine Glacier
+# rom_283_90
+T PSO'XJA
+S Beaucedine
+S Glacier
+s Beaucedine Glacier
+# rom_283_91
+T PSO'XJA
+s Drop *2
+S Beaucedine
+S Glacier
+s Beaucedine Glacier
+s Hole to floor below
+# rom_283_92
+T PSO'XJA
+s Drop *4
+s Hole to floor below
+# rom_283_93
+T PSO'XJA
+s ???
+s Golden-Tongued Culberry
+s Teleport to entrance
+s Hole to floor below
+# rom_283_94
+T PSO'XJA
+s Room
+s contains
+s Archaic Chest
+# rom_283_95
+T PSO'XJA
+s Stone Gate
+s to The Shrounded Maw @79,400
+s The Shrounded Maw (Exit)
+# rom_283_101
+T PROMYVION - HOLLA
+s Spire of Holla
+s Spire Entrance
+s Memory Flux
+s Memory Receptacle placeholders
+s Starting point
+s Return to previous level
+s ??? for map quest

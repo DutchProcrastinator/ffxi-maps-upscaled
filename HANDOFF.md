@@ -1,13 +1,20 @@
 # HANDOFF.md
 
-**Goal:** sharp 2048x2048 versions of every map that Remapster lacks, released as the map mod `ffxi-maps-upscaled`.
+**Goal:** sharp 2048x2048 versions of every map the game uses, released as the map mod `ffxi-maps-upscaled`.
+
+## Resume here
+- **Goal (owner, 2027-01-01):** make every map the game uses with our own method, so the mod needs nothing from Remapster; labeled and original-look is what sets it apart.
+- **Done 2027-01-02:** Moop's three towers replaced by our own (installed, committed, pushed, not seen in-game); Moop's issue closed; the daily check on it removed.
+- **Redraw finished (2027-01-02):** labels of the other maps typed (`texts/field-0..3.txt`) and redrawn: 414 of 431 labeled and all 243 game maps are in `done/`. Not installed, not seen in-game, only a few compared by eye. The temporary ComfyUI is stopped.
+- **Seen errors:** `rom_284_18` (Aht Urhgan Whitegate): "Square" drawn over guild and passage names, banner smudged; `rom_17_34`: "Duchy of Jeuno" and "Champaign" garbled. A separate session checks all maps.
+- **Then:** put the 35 [S] maps back on their own upscale instead of Remapster's drawing; release (drops the README credits for maps no longer shipped).
 
 ## Completed (2027-01-01)
 - Released v1.2.0: seven fixed [S] maps (`remapster.json`) and new packs (`packs.py`, `mappy.json`).
 - The Nexus workflow now uploads the optional packs and the changelog too (`nexus.py`, `.github/workflows/nexus.yml`). Run for v1.2.0 without errors (run 53126700498): all 12 ZIPs are on Nexus.
 
 ## Current State
-- No failing checks, broken builds or uncommitted changes. No background jobs. The local release ZIPs are deleted (`WORKFLOW.md`, Release); get one with `gh release download <tag>`.
+- No failing checks or broken builds. The local release ZIPs are deleted (`WORKFLOW.md`, Release); get one with `gh release download <tag>`.
 - **Not looked at:** the Nexus mod page after the upload.
 - **Not done (manual, on the site, optional):** the page description and the current main file's description do not say that the optional files are not all needed.
 - **Not verified in-game:** the seven fixed [S] maps (`!zone 98` Sauromugue [S], `!zone 171` Crawlers' Nest [S]), the other rebuilt [S] maps, the patched palette maps; Mappy and FFXIDB outside Jugner Forest [S]. Ashita is not tried at all.
@@ -23,7 +30,7 @@
 - A thin line can fade under a text (`rom_282_127`); "??? Quest:" on `rom_285_41` has one color; mob circles on `rom_283_48` and `49` are smooth.
 
 ## Next Step
-**First:** the run over the 299 maps was started on 2027-01-02 (`review/run.log`); check `run.py plan`, then the labels (see `TASKS.md`). `maps.json` lists 674 maps, so `packs.py` only works once all of them are made.
+First see "Resume here".
 
 Otherwise: Fix maps the owner or users report, then make a new release. Files: `WORKFLOW.md` (Steps, Release), `remapster.json`, `labels/<map>.json` with `placed/<map>.json`.
 

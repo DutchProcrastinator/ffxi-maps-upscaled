@@ -1,0 +1,618 @@
+# rom_283_102
+T PROMYVION - DEM
+s Spire of Dem
+s Spire Entrance
+s Memory Flux
+s Memory Receptacle placeholders
+s Starting point
+s Return to previous level
+# rom_283_103
+T PROMYVION - MEA
+s ???
+s Spire of Mea
+s Spire Entrance
+s Memory Flux
+s Memory Receptacle placeholders
+s Starting point
+s Return to previous level
+s ??? for map quest
+# rom_283_104
+T PROMYVION - VAHZL
+s Spire of Vahzl
+s Spire Entrance
+s Memory Flux
+s Memory Receptacle placeholders
+s Starting point
+s Return to previous level
+s ??? for map quest
+# rom_283_105
+T LUFAISE MEADOWS
+S Misareaux
+S Coast
+I Blueblade
+I Fell
+I Leremieu
+I Lagoon
+I Oceaneade
+I Rafeloux
+I River
+s ??? *2
+s Amaltheia
+s Tavnazian
+s Safehold
+s Luck Rune
+s Valkrum Dunes
+s (Swirling Vortex)
+# rom_283_106
+T MISAREAUX COAST
+s Sacrarium
+s Iron Gate
+s ??? *4
+s Aisha
+s (Quest “Knocking on
+s Forbidden Doors”)
+s Mire Incense
+s (Quest “Knocking on
+s Fordbidden Doors”)
+s Qufim Island
+s (Swirling Vortex)
+s Riverne - Site #A01
+s Riverne - Site #B01
+I Cascade
+I Edellaine
+I Rafeloux
+I River
+S Lufaise
+S Meadows
+s Tavnazian
+s Safehold
+s Gration
+s Snowmint Point
+s Dilapidated Gate
+s ??? Spawn location
+s for
+s Ziphius
+s Bloody Coffin
+s (Quest “The call of the sea”)
+# rom_283_107
+T TAVNAZIAN SAFEHOLD
+# rom_283_108
+T TAVNAZIAN SAFEHOLD
+S Misareaux
+S Coast
+S Lufaise
+S Meadows
+I Breakaway
+I Bridge
+I Altar of the Dawn
+# rom_283_114
+T RIVERNE - SITE #B01
+s Misareaux Coast
+s Monarch Linn
+s Monument
+s Stable Displacement
+s Unstable Displacement
+# rom_283_115
+T RIVERNE - SITE #B01
+s Misareaux Coast
+s Monarch Linn
+s Monument
+s Stable Displacement
+s Unstable Displacement
+# rom_283_116
+T RIVERNE - SITE #A01
+s Monarch Linn
+s Monument
+s Misareaux Coast
+s Trunk
+s Stable Displacement
+s Unstable Displacement
+# rom_283_117
+T RIVERNE - SITE #A01
+s Monarch Linn
+s Monument
+s Misareaux Coast
+s Trunk
+s Stable Displacement
+s Unstable Displacement
+# rom_283_118
+T AL'TAIEU
+s Temenos
+s Swirling Vortex (Apollyon)
+s Auroral Updraft
+s Rubious Crystal *2
+s Sealion's Den
+s Dimensional Portal
+s Barrier
+s Quasilumin
+
+# rom_284_17
+T AL ZAHBI
+S Bhaflau Thickets
+S Hall of Binding
+S Wajaom
+S Woodlands
+L Aht Urhgan
+L Whitegate
+S Residential
+S Area
+s Sihhu-Danhu
+I Flameserpent
+I Square *2
+I North Gate
+I Moat
+I Bastion @226,232
+I Ulthalam @293,228
+I Parade
+I Chocobo
+I Alley
+I Galeserpent
+I Springserpent
+# rom_284_18
+T AHT URHGAN WHITEGATE
+L Al Zahbi
+S Residential
+S Area
+I Philosopher's
+I Alley *2
+I Serpentking @242,253
+I Square *2
+I Balrahn Way @162,268
+I Way of the
+I Devout
+I Stoneserpent @124,358
+I Gladiator's
+s Ugrihd
+s Fubruhn
+s Bhaflau Thickets hidden fortress @325,451
+s Wajaom Woodlands hidden fortress
+# rom_284_19
+T WAJAOM WOODLANDS
+s Aydeewa Subterrane entrances
+s Leypoint
+s Quest: "Get the Picture"
+s ??? *2
+s Quest: "Give Peace a Chance"
+s Warhorse Footprint
+L Bhaflau
+L Thickets
+L Al Zahbi
+s Aht Urhgan
+s Whitegate
+s Halvung
+s Mamook
+s Engraved
+s Tablet
+I Giwahb
+I Watchtower *2
+I Zfeeh Rise @203,237
+I Ghuluf
+I Judenah
+I Signal Tower
+I Hazkiah Islet @307,376
+# rom_284_20
+T BHAFLAU THICKETS
+s Alzadaal Undersea Ruins
+s Aydeewa Subterrane *2
+s Halvung
+s ???
+s Plague Chigoe
+s Quest: “The Prankster”
+s Aht Urhgan
+s Whitegate
+s Warhorse Footprint
+L Al Zahbi
+L Wajaom
+L Woodlands
+I Ulhaba
+I Signal Tower
+I Ahmibi
+I Watchtower
+# rom_284_21
+T BHAFLAU THICKETS
+s Halvung
+s Jade Sepulcher
+s Mamook
+s Mamool Ja *2
+s Staging Point
+s Training Grounds
+I Tandjana Islet
+# rom_284_22
+T NASHMAU
+S Caedarva *3
+S Mire *3
+s Nabihwah
+s Momoroon
+s (Auction House)
+s Nomad Moogle
+# rom_284_23
+T ARRAPAGO REEF
+s Purple Tidal Gate
+L Caedarva *2
+L Mire *2
+s Caedarva Mire *2
+s ??? *3
+s Quest: "'Get the Picture"
+s (Corsair Job Quest)
+s (Puppet Master Job Quest)
+s Iron Gate *2
+s Arrow direction requires
+s Lamian Fang Key
+# rom_284_24
+T ARRAPAGO REEF
+s Talacca Cove
+# rom_284_25
+T ARRAPAGO REEF
+L Caedarva *2
+L Mire *2
+s Caedarva Mire *2
+b Cutter
+# rom_284_48
+T MOUNT ZHAYOLM
+s Alzadaal
+s Undersea Ruins
+s Halvung *2
+s Staging Ground
+s Quest: “Finding Faults”
+s Quest: “Rock Bottom”
+s Navukgo
+s Execution
+s Chamber
+I Zazalda Island
+I Vozold Island @124,260
+s Heavy Iron Gate
+s Gates of Halvung
+s Opens
+s with Cast Metal Plate
+s Cast Metal Plate
+s ??? spawn location
+s ???
+s Quest: “Get the Picture”
+s Tunnels/Underground passage
+# rom_284_61
+T MAMOOK
+s Mahogany
+s Door
+L Wajaom *2
+L Woodlands *2
+L Bhaflau
+L Thickets
+s ??? *2
+s Quest: “Give Peace a Chance”
+s Ebony Door
+s Opens with @62,390
+s Mamook tanscale key @117,390
+s Viscous Liquid
+s Turns you into a beastmen
+s with poisoned status @62,435
+s Quest: “Get the Picture”
+# rom_284_73
+T AYDEEWA SUBTERRANE
+L Bhaflau *2
+L Thickets *2
+s Bhaflau Thickets *2
+s Platform for
+s BLU Quest
+
+# rom_284_74
+T AYDEEWA SUBTERRANE
+L Wajaom Woodlands *2
+s Wajaom Woodlands *3
+# rom_284_75
+T AYDEEWA SUBTERRANE
+s Halvung
+L Wajaom
+L Woodlands
+s Wajaom
+s Woodlands
+s ??? *2
+s Quest: “What Friends are For”
+s Quest: “Get the Picture”
+# rom_284_76
+T AYDEEWA SUBTERRANE
+L Wajaom *2
+L Woodlands *2
+s Wajaom *2
+s Woodlands *2
+# rom_284_77
+T AYDEEWA SUBTERRANE
+# rom_284_78
+T AYDEEWA SUBTERRANE
+L Wajaom
+L Woodlands
+s Majaom
+s Woodlands
+# rom_284_79
+T AYDEEWA SUBTERRANE
+s Majaom
+s Woodlands
+L Wajaom
+L Woodlands
+# rom_284_99
+T ALZADAAL UNDERSEA RUINS
+S ~Zhayolm Remnants~
+s Zhayolm Remnants
+s One way only
+# rom_284_100
+T ALZADAAL UNDERSEA RUINS
+S ~Arrapago Remnants~
+s Arrapago Remnants
+s One way only
+# rom_284_101
+T ALZADAAL UNDERSEA RUINS
+S ~Bhaflau Remnants~
+s Bhaflau Remnants
+s One way only
+# rom_284_102
+T ALZADAAL UNDERSEA RUINS
+S ~Silver Sea Remnants~
+s Silver Sea Remnants
+s One way only
+# rom_284_103
+T ALZADAAL UNDERSEA RUINS
+S ~Nyzul Isle~
+s Silver Sea Remnants
+s Arrapago Remnants @24,249
+s Nyzul Staging Point
+s Zhayolm Remnants @79,340
+s Bhaflau Remnants
+s Gilded Doors
+s One way only
+s Runic Portal
+# rom_284_114
+T CAEDARVA MIRE
+s ??? *3
+s Lamian Fang Key
+s Quest: “Finding Faults”
+s Quest: “Get the Picture”
+s Warhorse Footprint
+s Arrapago Reef *2
+s Talacca Cove
+s Hazhalm Testing
+s Grounds
+s Azouph
+s Staging Point
+s Alzadaal *2
+s Undersea Ruins *2
+S Nashmau
+I Deadmist
+I Marsh
+# rom_284_115
+T CAEDARVA MIRE
+s Warhorse Footprint
+s Appapago Reef *4
+s Dvucca Isle
+s Staging Point
+s Alzadaal Undersea Ruins
+s Alzadaal Undersea Ruins @145,355
+I Sharug
+I Isle
+
+# rom_284_118
+T ARRAPAGO REEF
+s Cells
+# rom_284_119
+T ARRAPAGO REEF
+s Cells *2
+s Iron Gate
+s Open with
+s Lamian Fang Key
+# rom_284_120
+T ARRAPAGO REEF
+s Iron Gate
+# rom_284_121
+T ARRAPAGO REEF
+L Caedarva
+L Mire
+s Caedarva Mire
+# rom_284_122
+T ARRAPAGO REEF
+# rom_284_123
+T ARRAPAGO REEF
+# rom_284_124
+T ARRAPAGO REEF
+s Ilrusi Atoll *2
+s Staging Point
+s Green Tidal Gate
+s ???
+s Quest: “The die is Cast”
+s Iron Gate
+s Open with
+s Lamian Fang Key
+# rom_284_125
+T ARRAPAGO REEF
+s Caedarva Mire *2
+L Caedarva *2
+L Mire *2
+s Iron Gate
+s Open with
+s Lamian Fang Key
+# rom_285_0
+T ALZADAAL UNDERSEA RUINS
+S Bhaflau
+S Thickets
+s Bhaflau Thickets
+s One way only
+# rom_285_1
+T ALZADAAL UNDERSEA RUINS
+s Caedarva Mire
+S Caedarva
+S Mire
+s One way only
+# rom_285_2
+T ALZADAAL UNDERSEA RUINS
+S Bhaflau
+S Thickets
+s Bhaflau Thickets
+s Gilded Doors
+s One way only
+# rom_285_3
+T ALZADAAL UNDERSEA RUINS
+s Caedarva Mire
+S Caedarva
+S Mire
+# rom_285_4
+T ALZADAAL UNDERSEA RUINS
+S Caedarva
+S Mire
+s Caedarva Mire
+# rom_285_5
+T ALZADAAL UNDERSEA RUINS
+S Mount Zhayolm
+s Mount Zhayolm
+# rom_285_32
+T SOUTHERN SAN D'ORIA [S]
+S Residential
+S Area
+S East
+S Ronfaure
+I Count Caffaule's @28,160
+I Manor @28,173
+I Pikeman's Way
+I Watchdog
+I Alley
+I Victory Square
+I Squire Alley
+I Lion Square
+I Cavalry Way @385,272
+I Westgate
+I Eastgate @367,296
+# rom_285_33
+T EAST RONFAURE [S]
+S The Kingdom of
+s Jugner Forest [S]
+s Cavernous Maw
+I Cheval River
+# rom_285_36
+T BATALLIA DOWNS [S]
+s Fortilace
+s Outpost
+s Eldieme Necropolis [S]
+s Cavernous Maw
+S Jugner
+S Forest
+S Rolanberry
+S Fields
+I Aged Arbor
+I Artisan Bridge
+I Lord Bolicœvre Bridge
+# rom_285_39
+T BASTOK MARKETS [S]
+S North
+S Gustaberg
+S Residential
+S Area
+I Rye Bridge
+I Firewater
+I Circle
+I Kulatz Bridge
+I West Gate @52,355
+I Galkan Bridge
+I Gold Street
+# rom_285_43
+T ROLANBERRY FIELDS [S]
+S Pashhow
+S Marshlands
+s Vunkerl Inlet [S]
+s Gisbert, C.A.
+s Rakula-Motakula
+s Merim-Kurim
+s Fortilace
+s Crawlers'
+s Nest [S]
+s Outpost
+s Cavernous Maw
+I Lord Bolicœvre Bridge
+I Market Bridge
+I Great Jeuno
+I Bridge
+I Fountain
+I of Promises
+I Fountain
+I of Partings
+I Brutus's Field @263,292
+I Dietmund's Field @152,368
+# rom_285_80
+T THE ELDIEME NECROPOLIS
+s Erik
+s Lennart
+s Erlene
+s Renvriche, T.K.
+s Turbulent Storm
+s Red Axe
+s Layton
+L Batallia Downs
+s Batallia Downs [S]
+s Gravestone
+s Sarcophagus
+# rom_285_81
+T THE ELDIEME NECROPOLIS
+L Batallia Downs *6
+s Batallia Downs [S] *5
+s Batallia
+s Downs [S]
+s Stone SLab
+# rom_285_82
+T THE ELDIEME NECROPOLIS
+L Batallia Downs
+s Batallia Downs [S]
+# rom_292_108
+S WESTERN ADOULIN
+S Ceizak
+S Battlegrounds
+S Eastern Adoulin
+S Inventors' Coalition
+S Residential Area
+I Big Bridge
+# rom_292_109
+T EASTERN ADOULIN
+S Western Adoulin
+S Adoulin Castle
+S Residential Area
+I Big Bridge
+# rom_292_126
+S Ceizak Battlegrounds @203,434
+# rom_292_127
+L Yahse Hunting Grounds
+L Western Adoulin
+# rom_293_2
+T SIH GATES
+L Ceizak Battlegrounds
+S Foret de Hennetiel
+# rom_293_3
+T SIH GATES
+# rom_293_4
+T MOH GATES
+L Morimar Basalt Fields
+# rom_293_5
+T MOH GATES
+# rom_293_7
+S CIRDAS CAVERNS
+# rom_302_79
+T DHO GATES
+S Marjami Ravine
+S Foret de Hennetiel
+# rom_302_80
+T DHO GATES
+# rom_307_20
+T WOH GATES
+L Kamihr Drifts
+S Morimar Basalt Fields
+S Yorcia Weald
+S Marjami Ravine
+# rom_307_21
+T WOH GATES
+# rom_311_108
+S OUTER RA’KAZNAR
+# rom_311_109
+S OUTER RA’KAZNAR
+# rom_318_101
+S RA’KAZNAR INNER COURT
+# rom_318_102
+S RA’KAZNAR INNER COURT
+# rom_333_8
+S ESCHA - ZI’TAH
+# rom_337_37
+S ESCHA - RU’AUN
+# rom_342_69
+T REISENJIMA
