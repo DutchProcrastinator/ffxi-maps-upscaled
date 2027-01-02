@@ -14,7 +14,7 @@
 ["italic", "Lord Bolicevre Bridge", 340, 348, 455, 358],
 ["sans", "Cavernous Maw", 50, 354, 124, 362],
 ["bold", "Ahtu", 232, 372, 256, 380],
-["sans", "Stone Monument", 243, 433, 324, 441],
+["sans", "Stone Monument", 243, 433, 324, 441, [204, 51, 0]],
 ["serif", "Rolanberry", 338, 434, 407, 447],
 ["serif", "Fields", 338, 451, 375, 460]
 ]

@@ -4,13 +4,17 @@
 - The first 372 maps are upscaled and compared with the originals. All are installed. Released as v1.2.0. Next: fix what turns up in-game.
 
 ## Immediate Next Steps
-0. The 299 maps without Remapster (`DECISIONS.md`): upscaled and labels redrawn (2027-01-02), 17 labeled maps without a result. Next: check for errors, put the 35 [S] maps back on their own upscale, release.
+0. The 299 maps without Remapster (`DECISIONS.md`): upscaled and labels redrawn (2027-01-02), 17 labeled maps without a result. Checked and fixed (2027-01-02). Next: put the 35 [S] maps back on their own upscale, release.
 1. The owner tests the maps while playing; fix the ones that look wrong and make a new release.
 2. No permission was found for the borrowed maps from XIVision and XICombinedMaps (no license): take a map out if its maker asks. Vana'diel Atlas (the origin of many XIVision maps) is credited in `README.md`; its FAQ, seen only as a search summary, allows reuse with a credit and link. The released ZIPs get that credit with the next release. Moop's three maps are replaced by our own (2027-01-02); the released v1.2.0 ZIPs still contain Moop's.
 
 
 ## Active Bugs / Blockers
-- Jugner Forest [S] (`rom_285_34`): lines run through the legend at the bottom left and "Claws of the Griffon" is partly broken up. Seen in the installed map, not in-game.
+- Jugner Forest [S] (`rom_285_34`): lines run through the legend at the bottom left and "Claws of the Griffon" is partly broken up. Seen in the installed map (rebuilt on Remapster's drawing), not in-game. Our own upscale in `done/` does not have it, so swapping the [S] maps back fixes it.
+- No result in `done/` for 17 maps, all without `labels/`: Dynamis `rom_267_112` to `116` and `118` to `123` (monospaced text in boxes: needs a monospaced style in `labels.py` for `blocks.py`), and `rom_293_0`, `293_1`, `293_6`, `302_66`, `302_78`, `307_19` (Arial legends over pictures, `texts/arial.txt` should do). Using their plain upscale, with softer text, is the other choice.
+- Lines can break or fade under a redrawn text: `rom_285_34` (arrow at "Tisaret River"), `rom_285_32` (green arrow at "Eastgate"), `rom_17_31` (blue paths at "Vomp Hill"), `rom_17_27` (coast at "Sands"), `rom_282_127`. Taking the label out of `labels/` keeps the line and leaves the text soft (done for "Stoneserpent Square" on `rom_284_18`).
+- Small marks beside some texts: after banner titles (`rom_284_18`, `rom_283_114` to `117`, "Duchy of Jeuno" on `rom_17_47`) and before a few monster names (`rom_283_58`, `283_61`).
+- Minor: `rom_283_1` "Kirin" is larger than the original; `rom_283_50` to `57` show "IFRIT'S" where the original has a double mark; some quotes and spaces differ (`rom_284_19`).
 
 ## Recently Completed
 - [2027-01-01] The Nexus workflow also uploads the optional packs and the changelog (`nexus.py`). Run for v1.2.0: 11 packs and the changelog uploaded; the Nexus page was not looked at.

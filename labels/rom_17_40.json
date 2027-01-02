@@ -10,12 +10,12 @@
 ["bold", "Spiny Spipi", 390, 202, 450, 213],
 ["serif", "Sarutabaruta", 85, 203, 161, 212],
 ["serif", "The Federation of", 62, 234, 159, 243],
-["sans", "Outer Horutoto Ruins", 356, 253, 458, 261],
+["sans", "Inner Horutoto Ruins", 356, 253, 458, 261],
 ["italic", "Nompipi River", 371, 278, 445, 288],
 ["bold", "Sharp-Eared Ropipi", 370, 320, 474, 330],
 ["italic", "Lake", 148, 324, 170, 332],
 ["italic", "Tepokalipuka", 151, 338, 215, 349],
-["sans", "Inner Horutoto Ruins", 346, 360, 447, 368],
+["sans", "Outer Horutoto Ruins", 346, 360, 447, 368],
 ["sans", "Windurst", 150, 364, 193, 372],
 ["sans", "Woods", 150, 376, 181, 384]
 ]

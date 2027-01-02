@@ -72,10 +72,23 @@ def fit(img,labels):
         if len(l)>6: r['color']=l[6]
     for l in res: print(l['match'],l['text'],l['font'].split('/')[-1],l['track'],l['box'],l['color'])
     return res
+def leftovers(a,labels):
+    """Pixels of the original text just outside the fitted letters, by their color; without this they stay as smudges."""
+    h,w=a.shape[:2]; out=np.zeros((h,w),bool)
+    for l in labels:
+        if l['style'] in('serif','italic') and not l['text'].isupper(): continue      # their color is close to the grid's and the coast's; banner titles are safe
+        x0,y0,x1,y1=l['box']; wide,grow=(1,3) if l['style'] in('serif','italic') else (3,4)      # a title can be followed closely by an untyped "[S]"
+        sl=np.s_[max(int(y0)-1,0):int(y1)+2,max(int(x0)-wide,0):int(x1)+wide+1]
+        bg=np.median(a[max(int(y0)-6,0):int(y1)+7,max(int(x0)-6,0):int(x1)+7].reshape(-1,3),0); v=np.array(l['color'],np.float32)-bg; n=float(v@v)
+        if n<60**2: continue
+        g=N.binary_dilation(place(ink(l['font'],l['text'],l['track'],WEIGHT[l['style']]),l['box'],(h,w))>.04,np.ones((3,3)),grow)
+        d=a[sl]-bg; t=d@v/n; off=np.linalg.norm(d-t[...,None]*v,axis=-1)
+        out[sl]|=(t>.3)&(t<1.4)&(off<.35*np.sqrt(n)*t+14)&g[sl]
+    return N.binary_dilation(out,np.ones((3,3)))
 def clean(img,labels):
     a=np.asarray(img.convert('RGB'),np.float32).copy(); h,w=a.shape[:2]; mask=np.zeros((h,w),bool)
     for l in labels: mask|=place(ink(l['font'],l['text'],l['track'],WEIGHT[l['style']]),l['box'],(h,w))>.04
-    mask=N.binary_dilation(mask,np.ones((3,3)))
+    mask=N.binary_dilation(mask,np.ones((3,3)))|leftovers(a,labels)
     src=a.copy()
     near=N.distance_transform_edt(mask,return_distances=False,return_indices=True); a[mask]=a[near[0],near[1]][mask]
     for _ in range(400):                                   # smooth fill from the edges inward
@@ -108,9 +121,16 @@ def icons(up,plain,img,labels,s=4):
     a=np.asarray(img.convert('RGB'),np.float32); h,w=a.shape[:2]; t=np.zeros((h,w),bool)
     for l in labels: t|=place(ink(l['font'],l['text'],l['track'],WEIGHT[l['style']]),l['box'],(h,w))>.04
     paper=np.stack([N.median_filter(a[...,i],15) for i in range(3)],-1); d=np.abs(a-paper).max(-1)
-    m=N.binary_dilation(d>75,iterations=1)&~N.binary_dilation(t,np.ones((5,5))); m[:FRAME]=m[-FRAME:]=True; m[:,:FRAME]=m[:,-FRAME:]=True
+    m=N.binary_dilation(d>75,iterations=1)&~N.binary_dilation(t,np.ones((5,5))); m&=~stubs(m,leftovers(a,[l for l in labels if l['style'] not in ARIAL])); m[:FRAME]=m[-FRAME:]=True; m[:,:FRAME]=m[:,-FRAME:]=True
     m=N.gaussian_filter(np.kron(m,np.ones((s,s))).astype(np.float32),1.2)[...,None]
     return Image.fromarray(np.uint8(np.asarray(plain.convert('RGB'))*m+np.asarray(up.convert('RGB'))*(1-m)+.5))
+def stubs(marks,left):
+    """Marks that are only a narrow upright piece of an erased letter: these must not come back from the plain upscale."""
+    lab,n=N.label(marks,np.ones((3,3))); out=np.zeros(marks.shape,bool)
+    for i,sl in enumerate(N.find_objects(lab),1):
+        c=lab[sl]==i
+        if c.shape[1]<=4 and c.shape[0]>=6 and left[sl][c].mean()>.6: out[sl]|=c
+    return out
 def draw(img,labels,s=4):
     a=np.asarray(img.convert('RGB'),np.float32); h,w=a.shape[:2]
     for l in labels:

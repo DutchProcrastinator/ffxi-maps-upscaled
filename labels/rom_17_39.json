@@ -4,7 +4,7 @@
 ["serif", "East", 374, 100, 400, 109],
 ["serif", "Sarutabaruta", 374, 117, 450, 126],
 ["bold", "Nunyenunc", 116, 154, 175, 163],
-["sans", "Outer Horutoto Ruins", 358, 171, 460, 179],
+["sans", "Inner Horutoto Ruins", 358, 171, 460, 179],
 ["serif", "East", 396, 210, 422, 219],
 ["bold", "Tom Tit Tat", 106, 214, 168, 222],
 ["italic", "Hillock", 266, 214, 302, 221],
@@ -13,7 +13,7 @@
 ["serif", "The Federation of", 336, 274, 433, 283],
 ["sans", "Giddeus", 158, 288, 196, 296],
 ["sans", "Stone Monument", 87, 310, 168, 318],
-["sans", "Inner Horutoto Ruins", 118, 379, 218, 387],
+["sans", "Outer Horutoto Ruins", 118, 379, 218, 387],
 ["sans", "Cavernous Maw", 379, 384, 453, 392],
 ["sans", "Port Windurst", 283, 397, 348, 405]
 ]

@@ -11,7 +11,7 @@
 ["bold", "Daggerclaw Dracos", 394, 356, 497, 367],
 ["bold", "Waraxe Beak", 394, 368, 463, 377],
 ["sans", "Stone Monument", 260, 381, 341, 389],
-["sans", "Cavernous Maw", 66, 388, 140, 396],
+["sans", "Cavernous Maw", 66, 388, 140, 396, [66, 81, 137]],
 ["serif", "Tahrongi", 176, 420, 231, 433],
 ["serif", "Canyon", 175, 436, 221, 449]
 ]

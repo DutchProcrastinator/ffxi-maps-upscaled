@@ -103,6 +103,9 @@ A labeled map without `labels/$M.json` only gets its plain upscale, not a result
 - The larger text on the assault maps (Mamool Ja Training Grounds) comes out well from the plain upscale.
 
 ## Labels
+- After `locate.py`, compare every label with the original: a text can land on another one, or two near-equal texts swap ("Stable"/"Unstable"). Red names can come out black; set the color by hand.
+- `clean` and `draw` also take out pixels in the label's color just outside the fitted letters (`leftovers` in `labels.py`). Keep it narrow for titles: an untyped "[S]" follows closely.
+- Widely spaced words ("T axim") can be typed as two labels.
 - `labels/<map>.json`: a list of `[style, text, x0, y0, x1, y1]`, in pixels of the original, box around the ink. Styles: `sans`, `bold`, `serif`, `italic`. An optional seventh item `[r, g, b]` sets the color, where it can't be measured.
 - XIVision's own labels are Tahoma, 10 pixels. The game's old-style names are close to P052, not identical.
 - `EDGE` in `labels.py` must stay above the coastlines' contrast. Smoothing only away from edges gives whiskers along the coast.
@@ -119,6 +122,7 @@ A labeled map without `labels/$M.json` only gets its plain upscale, not a result
 - Circled numbers (as in "Yhoator Jungle ②") are not in Tahoma: write the text without the number and leave that to the plain upscale. The same goes for the bold P in "Drop P" and "Land P".
 
 ## Icons
+- Do this check for every new batch (it was skipped for one until 2027-01-02).
 - After detection, compare each icon in `done/` with `src/` and with the plain upscale (mean difference in its box, plus 2 pixels). If the result is 4 or more levels worse than the plain upscale, take the icon out of `placed/`. On 2026-12-27 this removed 191 icons from 65 maps. Always taken out: `dot-lime`, `square-glow`, `ring-white`, `ring-gray`, `cross-gate`, `square-gray-blue`, and `door-brown-h` (found inside text on Arrapago Remnants). Circled numbers stay, because the plain upscale garbles some.
 - `run.py` does not notice a changed `placed/` file: name the map and remove it from `done/` first.
 - `"$PY" -B iconsheet.py icons/clusters.json` makes `icons/icons.png` (560x600, 184 icons at original size, cells of 40 pixels, paper color RGB 222,196,136), `icons/icons.json` (cell, box, source map and source box) and `icons/preview.png` (with names). It needs all maps in `in-all/`.

@@ -18,7 +18,7 @@
 ["sans", "Batallia Downs", 150, 342, 220, 350],
 ["sans", "Human Bones", 422, 376, 487, 384],
 ["sans", "Apparatus", 241, 380, 289, 389],
-["sans", "Lich C Magnus", 422, 388, 491, 398],
+["sans", "Lich C Magnus", 422, 388, 491, 398, [226, 13, 9]],
 ["bold", "Skull of Lust", 225, 397, 294, 405],
 ["sans", "??? Spwan locations for", 158, 407, 262, 417],
 ["sans", "\"Acting In Good Faith\"", 210, 419, 308, 429],

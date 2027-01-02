@@ -8,7 +8,7 @@
 ["sans", "Bastok Markets", 352, 206, 423, 214],
 ["sans", "Bastok Mines", 403, 229, 465, 237],
 ["italic", "The Fumaroles", 92, 264, 169, 271],
-["italic", "Vomp Hill", 276, 270, 327, 281],
+["italic", "Vomp Hill", 276, 270, 327, 281, [154, 118, 62]],
 ["italic", "Morhen", 403, 278, 445, 286],
 ["sans", "Dangruf Wadi", 27, 292, 91, 302],
 ["italic", "Lighthouse", 404, 292, 461, 303],

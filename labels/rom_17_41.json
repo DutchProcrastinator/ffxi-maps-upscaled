@@ -11,7 +11,7 @@
 ["serif", "Peninsula", 394, 256, 450, 265],
 ["sans", "???", 362, 296, 377, 303],
 ["sans", "Yara Ma Yha Who", 362, 307, 446, 315],
-["sans", "Luck Rune", 52, 411, 101, 419],
+["sans", "Luck Rune", 52, 411, 101, 419, [20, 8, 0]],
 ["serif", "East", 228, 436, 253, 444],
 ["serif", "Sarutabaruta", 228, 452, 303, 461]
 ]

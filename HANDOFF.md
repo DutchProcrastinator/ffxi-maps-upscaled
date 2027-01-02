@@ -5,8 +5,8 @@
 ## Resume here
 - **Goal (owner, 2027-01-01):** make every map the game uses with our own method, so the mod needs nothing from Remapster; labeled and original-look is what sets it apart.
 - **Done 2027-01-02:** Moop's three towers replaced by our own (installed, committed, pushed, not seen in-game); Moop's issue closed; the daily check on it removed.
-- **Redraw finished (2027-01-02):** labels of the other maps typed (`texts/field-0..3.txt`) and redrawn: 414 of 431 labeled and all 243 game maps are in `done/`. Not installed, not seen in-game, only a few compared by eye. The temporary ComfyUI is stopped.
-- **Seen errors:** `rom_284_18` (Aht Urhgan Whitegate): "Square" drawn over guild and passage names, banner smudged; `rom_17_34`: "Duchy of Jeuno" and "Champaign" garbled. A separate session checks all maps.
+- **Redraw finished (2027-01-02):** labels of the other maps typed (`texts/field-0..3.txt`) and redrawn: 414 of 431 labeled and all 243 game maps are in `done/`. Not installed, not seen in-game.
+- **Checked and fixed (2027-01-02):** wrong, swapped and miscolored labels, leftovers of erased text and badly pasted icons; what is left is in `TASKS.md`. This also changed some of the 372 released maps in `done/`, so the installed overlay is behind. The temporary ComfyUI is stopped.
 - **Then:** put the 35 [S] maps back on their own upscale instead of Remapster's drawing; release (drops the README credits for maps no longer shipped).
 
 ## Completed (2027-01-01)

@@ -1,6 +1,6 @@
 [
 ["serif", "ROLANBERRY FIELDS [S]", 60, 37, 238, 48],
-["italic", "Great Jeuno", 428, 74, 487, 83],
+["italic", "Sauromugue", 429, 74, 492, 83],
 ["italic", "Lord Bolicœvre Bridge", 216, 92, 326, 103],
 ["italic", "Market Bridge", 342, 94, 414, 104],
 ["italic", "Bridge", 417, 148, 449, 159],
@@ -20,5 +20,6 @@
 ["sans", "Outpost", 386, 426, 426, 436],
 ["serif", "Pashhow", 152, 436, 204, 445],
 ["sans", "Cavernous Maw", 385, 443, 459, 451],
-["serif", "Marshlands", 150, 453, 219, 462]
+["serif", "Marshlands", 150, 453, 219, 462],
+["italic", "Champaign", 430, 88, 486, 99]
 ]

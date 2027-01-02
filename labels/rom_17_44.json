@@ -12,7 +12,7 @@
 ["italic", "Mountains", 269, 257, 325, 265],
 ["serif", "Rolanberry", 35, 261, 104, 274],
 ["sans", "(RNG Job Quest)", 397, 266, 476, 276],
-["sans", "Stone Monument", 117, 275, 198, 283],
+["sans", "Stone Monument", 117, 275, 198, 283, [255, 51, 0]],
 ["serif", "Fields", 36, 278, 72, 287],
 ["bold", "Roc", 250, 342, 268, 350],
 ["sans", "Garlaige Citadel", 279, 371, 354, 381],
