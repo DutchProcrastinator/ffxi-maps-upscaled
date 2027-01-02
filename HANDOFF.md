@@ -7,7 +7,8 @@
 - **Done 2027-01-02:** Moop's three towers replaced by our own (installed, committed, pushed, not seen in-game); Moop's issue closed; the daily check on it removed.
 - **Redraw finished (2027-01-02):** labels of the other maps typed (`texts/field-0..3.txt`) and redrawn: 414 of 431 labeled and all 243 game maps are in `done/`. Not installed, not seen in-game.
 - **Checked and fixed (2027-01-02):** wrong, swapped and miscolored labels, leftovers of erased text and badly pasted icons; what is left is in `TASKS.md`. This also changed some of the 372 released maps in `done/`, so the installed overlay is behind. The temporary ComfyUI is stopped.
-- **Then:** put the 35 [S] maps back on their own upscale instead of Remapster's drawing; release (drops the README credits for maps no longer shipped).
+- **Done:** the 35 [S] maps use their own upscale again (`packs.py` takes `done/`; compared by eye, not installed).
+- **Then:** release (drops the README credits for maps no longer shipped).
 
 ## Completed (2027-01-01)
 - Released v1.2.0: seven fixed [S] maps (`remapster.json`) and new packs (`packs.py`, `mappy.json`).
@@ -32,10 +33,9 @@
 ## Next Step
 First see "Resume here".
 
-Otherwise: Fix maps the owner or users report, then make a new release. Files: `WORKFLOW.md` (Steps, Release), `remapster.json`, `labels/<map>.json` with `placed/<map>.json`.
+Otherwise: Fix maps the owner or users report, then make a new release. Files: `WORKFLOW.md` (Steps, Release), `labels/<map>.json` with `placed/<map>.json`.
 
 ## Working notes
-- A rebuilt [S] map: change `remapster.json`, then `remapster.py build <number>`. Comparisons: `review/remapster-base/` (local); earlier versions: `gh release download v1.0.0`.
 - `DRIVE_C`: its path is in the docs of `../ffxi-on-linux` (search for `drive_c`); don't search the home folder.
 - Test server: `../lsb-test-server/server.sh start|stop|status|sql "..."|gm <char>`; stopped.
 - Mappy starts while the game runs with `flatpak enter <lumoria instance> env <WINE* and LD_LIBRARY_PATH of xiloader.exe> <ge-proton>/files/bin/wine C:\\Mappy\\mappy.exe`; it needs `Maps/map.ini` from Mappy's repository.

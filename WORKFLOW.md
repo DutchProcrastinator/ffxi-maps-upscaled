@@ -16,18 +16,7 @@ How a map goes from 512x512 to 2048x2048, and what was learned on the way. Run e
 6. `"$PY" -B maps.py build DRIVE_C done <temporary folder>`: PNGs to DATs. `maps.py ready COMBINED <temporary folder>` adds the 9 maps that are already sharp.
 7. Rename each DAT into place in XIPivot's `data/DATs/ffxi-maps-upscaled`, listed in `data/settings.xml` (before `XIVision`, if that is active). This is safe while the game runs; reopen the map to see it. Not tested: whether a running game picks up files that are new in the overlay, or needs a restart first.
 
-### [S] maps on Remapster's drawing
-35 of the [S] maps have the same drawing as a present-day map that Remapster has. They are rebuilt on it, instead of on the upscale:
-1. `"$PY" -B pairs.py DRIVE_C`: find the present-day map of each [S] map (by comparing the game's own versions) and write Remapster's version to `review/remapster-base/remap/`.
-2. `"$PY" -B paper.py DRIVE_C`: Remapster's empty paper, from what all its maps have in common.
-3. `"$PY" -B remapster.py build [map number...]`: erase the present-day labels and icons, put XIVision's labels, icons and lines on top, and add the [S] title. Results in `review/remapster-base/new/`. All maps: about 25 seconds.
-
-- What to erase, move or draw again is in `remapster.json`, by hand; the keys are explained at the top of `remapster.py`. `remapster.py view` shows the numbered parts and coordinates.
-- Windurst Waters [S] (`rom_285_48`) is not in it: that is the first test, made by a script that is only local.
-- Under an icon the ground is filled in and the hidden lines are drawn by hand after the [S] original, so those bits are approximate.
-- Extra rooms that the [S] original lacks are removed; Remapster's extra terrain detail stays. Title, compass and brown place names mostly keep Remapster's position.
-- Remapster's transparency goes from 0 to 128, not 255. The color outside the paper is arbitrary, so it is made black.
-- 16 of XIVision's maps are 1 original pixel too high; here that is corrected.
+The [S] maps are upscaled like the others. Releases up to v1.2.0 rebuilt 35 of them on Remapster's drawings; those tools (`pairs.py`, `paper.py`, `remapster.py`, `remapster.json`) are in the Git history at tag `v1.2.0`.
 
 ### Release
 Copy the overlay's `ROM` folder to `dat/release-<version>/ffxi-maps-upscaled/`, with `README.txt` made from `INSTALL.md` and the credits in `README.md`. Pack it with `7z a -tzip -mx=5 -mmt=on` (11 seconds, 576 MB; `zip -9` takes far longer), change the version in `INSTALL.md`, and add the zip to a GitHub release. Publishing the release uploads the zip to Nexus Mods (`.github/workflows/nexus.yml`); the zip must be named `ffxi-maps-upscaled-<tag>.zip` and be attached before publishing.
@@ -35,7 +24,7 @@ Copy the overlay's `ROM` folder to `dat/release-<version>/ffxi-maps-upscaled/`, 
 Once the release's files are confirmed on GitHub (same SHA-256) and on Nexus Mods (the workflow run succeeded), delete the local ZIPs and the unpacked pack folders in `dat/release-<version>/`: a release takes about 17 GB. `gh release download <tag>` gets a ZIP back.
 
 ### Other packs (1.2.0)
-`"$PY" -B packs.py v1.2.0 <zip with the 2048 DATs> dat/release-v1.2.0` makes the 1024 DATs, the image ZIPs and the Mappy, FFXIDB and Ashita ZIPs, in 2048 and 1024 (about 3 minutes; the folder must not exist yet). Packs over 1900 MiB are split into `-part1`, `-part2`, because GitHub takes files up to 2 GiB. The PNGs are lossless from `done/` or `review/remapster-base/new/`; in v1.2.0 the 9 sharp maps came from their DATs. On Nexus Mods the 2048 DAT zip is the main file; `nexus.py` adds the other zips as optional files, each with a description, and posts the "New in" list of the release notes as the changelog. If the run fails after the main zip, start the workflow by hand with the tag: by default it uploads only the packs that are not there yet. Tick `changelog` only if it was not added. A pack that a release no longer has must be archived on Nexus by hand.
+`"$PY" -B packs.py v1.2.0 <zip with the 2048 DATs> dat/release-v1.2.0` makes the 1024 DATs, the image ZIPs and the Mappy, FFXIDB and Ashita ZIPs, in 2048 and 1024 (about 3 minutes; the folder must not exist yet). Packs over 1900 MiB are split into `-part1`, `-part2`, because GitHub takes files up to 2 GiB. The PNGs are lossless from `done/`; in v1.2.0 the 9 sharp maps came from their DATs. On Nexus Mods the 2048 DAT zip is the main file; `nexus.py` adds the other zips as optional files, each with a description, and posts the "New in" list of the release notes as the changelog. If the run fails after the main zip, start the workflow by hand with the tag: by default it uploads only the packs that are not there yet. Tick `changelog` only if it was not added. A pack that a release no longer has must be archived on Nexus by hand.
 
 - FFXIDB file names follow [Remapster's scripts](https://github.com/AkadenTK/remapster_maps/tree/master/scripts): `<zone>_<map>.png` (into `Windower4/plugins/FFXIDB/map/maps/`). The map number is the one in the DAT's id; in the zones with only one map it is 0.
 - Mappy numbers floors its own way: mostly counted from 0, sometimes in another order than the game (Periqia). `mappy.json` gives our map for each Mappy name (zone in hex), matched on 2027-01-01 by comparing pictures with [Mappy's images](https://github.com/KenshiDRK/mappy--Kenshi-Version/tree/master/Maps) and, for the weak matches, by eye. Where Mappy has no image of its own for a map, or shows something else (combined floors, "NO MAP"), the pack has no file: 313 names for 310 maps.

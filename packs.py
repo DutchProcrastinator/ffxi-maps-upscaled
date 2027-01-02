@@ -18,10 +18,10 @@ def picture(m,dat):
     """The map as an image, with the DAT's transparency: lossless from a PNG that matches the DAT, else from the DAT."""
     im=F.decode(dat)[0]; a=im.getchannel('A'); top=a.getextrema()[1]; lossy=True
     seen=a.point(lambda v:255 if v else 0)
-    for p in(f'review/remapster-base/new/{m}.png',f'done/{m}.png'):
-        if not os.path.exists(p): continue
+    p=f'done/{m}.png'
+    if os.path.exists(p):
         big=Image.open(p).convert('RGB')
-        if big.size==im.size and sum(ImageStat.Stat(ImageChops.difference(big,im.convert('RGB')),seen).mean)/3<5: im=big.convert('RGBA'); lossy=False; break
+        if big.size==im.size and sum(ImageStat.Stat(ImageChops.difference(big,im.convert('RGB')),seen).mean)/3<5: im=big.convert('RGBA'); lossy=False
     im.putalpha(a.point(lambda v:min(255,round(v*255/top)))); return im,lossy
 def save(im,p): os.makedirs(os.path.dirname(p),exist_ok=True); im.save(p,compress_level=9)
 def one(job):

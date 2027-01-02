@@ -1,5 +1,6 @@
 # DECISIONS.md — Architecture Decision Log
 
+- [2027-01-02] The 35 [S] maps use their own upscale again, and the tools that rebuilt them on Remapster's drawing are removed — set by the owner. Replaces the 2026-12-27 choice to rebuild them; releases up to v1.2.0 keep the rebuilt ones.
 - [2027-01-02] Moop's three tower maps are replaced by our own upscales of XIVision's, without waiting for an answer; the permission request is closed — set by the owner after a side-by-side comparison: ours keep the numbered exits and the original look. Replaces the 2027-01-01 choice to wait.
 - [2027-01-01] Also make the areas Remapster covers, with our own method, and stop relying on Remapster's maps — set by the owner: it offers something different. Replaces the 2026-12-26 choice to make only what Remapster lacks. The released ZIPs still contain Remapster's work until these are done; Moop's three maps wait for Moop's answer.
 - [2027-01-01] The project is presented as an alternative to Remapster for its labels and original look, not as a pointer to Remapster — set by the owner: our maps have labels.
