@@ -1,5 +1,6 @@
 # DECISIONS.md — Architecture Decision Log
 
+- [2027-01-02] Moop's three tower maps are replaced by our own upscales of XIVision's, without waiting for an answer; the permission request is closed — set by the owner after a side-by-side comparison: ours keep the numbered exits and the original look. Replaces the 2027-01-01 choice to wait.
 - [2027-01-01] Also make the areas Remapster covers, with our own method, and stop relying on Remapster's maps — set by the owner: it offers something different. Replaces the 2026-12-26 choice to make only what Remapster lacks. The released ZIPs still contain Remapster's work until these are done; Moop's three maps wait for Moop's answer.
 - [2027-01-01] The project is presented as an alternative to Remapster for its labels and original look, not as a pointer to Remapster — set by the owner: our maps have labels.
 - [2027-01-01] Wait for Moop's answer on the permission request. Yes: discuss whether to swap in Moop's Western Altepa Desert and Quicksand Caves 1. No: take Moop's three maps (Lilac, Marguerite and Dahlia Towers) out and find, make or upscale replacements — set by the owner.

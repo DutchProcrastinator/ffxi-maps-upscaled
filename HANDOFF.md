@@ -14,9 +14,8 @@
 - **Comparing with Remapster (2027-01-01):** Remapster 0.7.0.1 beta covers the maps this project was made for; the owner keeps the project as the original-look alternative. README, INSTALL.md and the repository description present ours as the labeled, original-look alternative (compared three maps: Remapster's have place names and exits, no monster, teleport or quest labels). Installed: overlay `remapster-maps` first in XIPivot, so it hides ours in the map window (put `ffxi-maps-upscaled` first to see ours), and the `remapster` addon in `scripts/init.txt`. FFXIDB removed from Windower's autoload. Backups: `*.bak-2027-01-01`. Not seen in-game.
 - **Installed in the game:** XIPivot overlays `remapster-maps,remapster,XiView,ffxi-maps-upscaled` (undo: `settings.xml.bak-2026-12-27`) and `Windower4/plugins/FFXIDB/map/maps/` on 2048 (folder was empty before). `drive_c/Mappy/` is a test folder with 1024 PNGs; delete it to undo. XIVision is off, but keep its folder: `maplist.py` and `maps.py extract` read it.
 - Vana'diel Atlas was added to the README credits after the v1.2.0 release, so the released ZIPs lack it until the next one. An old Atlas pack (`ffxiatlasmaps-forpivot.zip`) was compared with XIVision on 2027-01-01: 698 of 699 maps identical, nothing to take from it.
-- No permission was found for the other borrowed maps; take a map out if its maker (or Remapster) asks. Moop was asked on 2027-01-01 (https://github.com/Moop-HorizonXI/FFXI-HD-hunting-maps/issues/3; their repo has no license); no answer yet.
+- No permission was found for the borrowed maps; take a map out if its maker (or Remapster) asks. Moop's three tower maps were replaced by our own on 2027-01-02 (built and installed, not seen in-game) and the request on Moop's repository was closed. The released v1.2.0 ZIPs still contain Moop's.
 
-- **Waiting for Moop** (owner's plan, `DECISIONS.md`): don't swap in or take out any of Moop's maps before the answer.
 
 ## Known small flaws (left as is)
 - `rom_285_40`: at the Bastok exit the player marker is outside the land; the game's own map is like that.
@@ -24,7 +23,7 @@
 - A thin line can fade under a text (`rom_282_127`); "??? Quest:" on `rom_285_41` has one color; mob circles on `rom_283_48` and `49` are smooth.
 
 ## Next Step
-**First:** the owner wants the graphics card run on the morning of 2027-01-02: `./comfy.sh`, then `"$PY" -B run.py` (299 maps queued; see `TASKS.md`). Not started. `maps.json` now lists 674 maps, so `packs.py` only works once all of them are made.
+**First:** the run over the 299 maps was started on 2027-01-02 (`review/run.log`); check `run.py plan`, then the labels (see `TASKS.md`). `maps.json` lists 674 maps, so `packs.py` only works once all of them are made.
 
 Otherwise: Fix maps the owner or users report, then make a new release. Files: `WORKFLOW.md` (Steps, Release), `remapster.json`, `labels/<map>.json` with `placed/<map>.json`.
 

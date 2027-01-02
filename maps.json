@@ -1,7 +1,4 @@
 [
-{"map": "rom_18_16", "id": "m_194_02", "name": "Outer Horutoto Ruins", "source": "combined-2048"},
-{"map": "rom_18_17", "id": "m_194_03", "name": "Outer Horutoto Ruins", "source": "combined-2048"},
-{"map": "rom_18_19", "id": "m_194_04", "name": "Outer Horutoto Ruins", "source": "combined-2048"},
 {"map": "rom_17_24", "id": "m_100_00", "name": "West Ronfaure", "source": "xivision"},
 {"map": "rom_17_25", "id": "m_101_00", "name": "East Ronfaure", "source": "xivision"},
 {"map": "rom_17_26", "id": "m_102_00", "name": "La Theine Plateau", "source": "xivision"},
@@ -69,7 +66,10 @@
 {"map": "rom_18_13", "id": "m_190_01", "name": "King Ranperre's Tomb", "source": "xivision"},
 {"map": "rom_18_14", "id": "m_191_00", "name": "Dangruf Wadi", "source": "xivision"},
 {"map": "rom_18_15", "id": "m_194_01", "name": "Outer Horutoto Ruins", "source": "xivision"},
+{"map": "rom_18_16", "id": "m_194_02", "name": "Outer Horutoto Ruins", "source": "xivision"},
+{"map": "rom_18_17", "id": "m_194_03", "name": "Outer Horutoto Ruins", "source": "xivision"},
 {"map": "rom_18_18", "id": "m_192_01", "name": "Inner Horutoto Ruins", "source": "xivision"},
+{"map": "rom_18_19", "id": "m_194_04", "name": "Outer Horutoto Ruins", "source": "xivision"},
 {"map": "rom_18_20", "id": "m_193_15", "name": "Ordelle's Caves", "source": "xivision"},
 {"map": "rom_18_21", "id": "m_193_01", "name": "Ordelle's Caves", "source": "xivision"},
 {"map": "rom_18_22", "id": "m_193_02", "name": "Ordelle's Caves", "source": "xivision"},

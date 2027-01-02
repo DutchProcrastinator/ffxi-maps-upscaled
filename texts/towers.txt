@@ -1,0 +1,21 @@
+# rom_18_16
+T HORUTOTO RUINS
+T ~Lilac Tower~
+b Bomb King
+b Doppelganger Dio
+b Doppelganger Gog
+S East Sarutabaruta
+s East Sarutabaruta
+# rom_18_17
+T HORUTOTO RUINS
+T ~Marguerite Tower~
+s East Sarutabaruta
+S East Sarutabaruta
+s Magical Gizmos
+# rom_18_19
+T HORUTOTO RUINS
+T ~Dahlia Tower~
+s West Sarutabaruta
+S West Sarutabaruta
+s Door
+s (Windurst M6-1)

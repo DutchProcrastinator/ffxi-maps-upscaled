@@ -1,16 +1,8 @@
 # Maps
 
-Made by `maplist.py`; don't edit by hand. 671 maps to upscale, 3 sharp ones to install as they are. This is the work list, not what is released. Left out are 61 placeholders ("NO MAP", "Dummy Map").
+Made by `maplist.py`; don't edit by hand. 674 maps to upscale. This is the work list, not what is released. Left out are 61 placeholders ("NO MAP", "Dummy Map").
 
-## 1. Already sharp (Moop): install, no upscale (3)
-
-| Map | Id | Area | Source |
-|---|---|---|---|
-| rom_18_16 | m_194_02 | Outer Horutoto Ruins | combined-2048 |
-| rom_18_17 | m_194_03 | Outer Horutoto Ruins | combined-2048 |
-| rom_18_19 | m_194_04 | Outer Horutoto Ruins | combined-2048 |
-
-## 2. Labeled maps: upscale (428)
+## 1. Labeled maps: upscale (431)
 
 | Map | Id | Area | Source |
 |---|---|---|---|
@@ -81,7 +73,10 @@ Made by `maplist.py`; don't edit by hand. 671 maps to upscale, 3 sharp ones to i
 | rom_18_13 | m_190_01 | King Ranperre's Tomb | xivision |
 | rom_18_14 | m_191_00 | Dangruf Wadi | xivision |
 | rom_18_15 | m_194_01 | Outer Horutoto Ruins | xivision |
+| rom_18_16 | m_194_02 | Outer Horutoto Ruins | xivision |
+| rom_18_17 | m_194_03 | Outer Horutoto Ruins | xivision |
 | rom_18_18 | m_192_01 | Inner Horutoto Ruins | xivision |
+| rom_18_19 | m_194_04 | Outer Horutoto Ruins | xivision |
 | rom_18_20 | m_193_15 | Ordelle's Caves | xivision |
 | rom_18_21 | m_193_01 | Ordelle's Caves | xivision |
 | rom_18_22 | m_193_02 | Ordelle's Caves | xivision |
@@ -443,7 +438,7 @@ Made by `maplist.py`; don't edit by hand. 671 maps to upscale, 3 sharp ones to i
 | rom_337_37 | m_289_00 | Escha - Ru'Aun | xivision |
 | rom_342_69 | m_291_01 | Reisenjima | xivision |
 
-## 3. The game's own maps, no labeled version: upscale (243)
+## 2. The game's own maps, no labeled version: upscale (243)
 
 | Map | Id | Area | Source |
 |---|---|---|---|

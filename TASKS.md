@@ -6,9 +6,8 @@
 ## Immediate Next Steps
 0. The 299 maps without Remapster (`DECISIONS.md`). The map list and `src/`, `game/` are ready. Next, when the graphics card is free: `comfy.sh`, then `run.py` (about 80 minutes; finishes 45 maps, plain upscale of 254). Then: labels and icons for the 254 (`detect.py`, `locate.py`), `run.py` again; put the 35 [S] maps back on their own upscale instead of Remapster's drawing; release.
 1. The owner tests the maps while playing; fix the ones that look wrong and make a new release.
-2. No permission was found for the borrowed maps from XIVision and XICombinedMaps (no license): take a map out if its maker asks. Vana'diel Atlas (the origin of many XIVision maps) is credited in `README.md`; its FAQ, seen only as a search summary, allows reuse with a credit and link. The released ZIPs get that credit with the next release. Moop was asked for permission on 2027-01-01 (https://github.com/Moop-HorizonXI/FFXI-HD-hunting-maps/issues/3); no answer yet.
+2. No permission was found for the borrowed maps from XIVision and XICombinedMaps (no license): take a map out if its maker asks. Vana'diel Atlas (the origin of many XIVision maps) is credited in `README.md`; its FAQ, seen only as a search summary, allows reuse with a credit and link. The released ZIPs get that credit with the next release. Moop's three maps are replaced by our own (2027-01-02); the released v1.2.0 ZIPs still contain Moop's.
 
-3. Waiting for Moop (issue link above). Yes: discuss swapping in Moop's `rom_282_127` (Western Altepa Desert) and `rom_283_58` (Quicksand Caves 1), both much sharper than our upscales; labels differ somewhat from the current ones. No: replace Moop's three tower maps. Moop's conquest map `ROM/17/23` is not looked at.
 
 ## Active Bugs / Blockers
 - Jugner Forest [S] (`rom_285_34`): lines run through the legend at the bottom left and "Claws of the Griffon" is partly broken up. Seen in the installed map, not in-game.
